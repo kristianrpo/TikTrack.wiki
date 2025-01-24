@@ -7,7 +7,7 @@ Welcome to the _____ wiki!
 <br/>
 <br/>
 
-______ is ______. The project was developed by: [Kristian Restrepo][1], [Evelyn Zapata][2], [Sebastian Jimenez][3]. 
+______ is ______. The project was developed by: [Kristian Restrepo][1], [Evelyn Zapata][2], [Sebastian Jimenez][3], [Paulina Cerón][4]. 
 
 </div>
 
@@ -16,3 +16,4 @@ ______ is ______. The project was developed by: [Kristian Restrepo][1], [Evelyn 
 [1]: https://github.com/kristianrpo
 [2]: https://github.com/EvelynZapata20
 [3]: https://github.com/Sebastian-jimenez30
+[4]: https://github.com/pauliceron
