@@ -22,7 +22,7 @@ To improve the development workflow, As an additional tool to support the review
 These notifications are sent to the inbox of the reviewer's, ensuring that reviewers are immediately informed when they need to review code or when the pull request is finalized. This automation keeps the team updated without manual intervention, enhancing communication and efficiency during the review process.
 
 <div align="center">
-<img src= "https://github.com/user-attachments/assets/291e69fb-7600-45fe-90af-9a1a3372e468" width = "800px" />
+<img src= "https://i.imgur.com/YCaBt36.png" width = "800px" />
 </div>
 
 
