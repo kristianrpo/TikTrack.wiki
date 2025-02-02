@@ -20,7 +20,7 @@ Attached Evidence:
 
 - **MoSCoW** requirement elicitation process based on the initial brainstorming.
 <div align="center">
-<img src = "https://github.com/user-attachments/assets/16d389c7-1590-41a9-8da1-eb57efeee31f" width=800 alt="Brainstorming"/>
+<img src = "https://github.com/user-attachments/assets/16d389c7-1590-41a9-8da1-eb57efeee31f" width=800 alt="MoSCoW diagram"/>
 
 <a href="https://miro.com/welcomeonboard/Z2xlRExSODBrWTdKRGFtRXBHeE0xK0hXS1JBa0EzTWNrUDlRSTFRYnBEcEpueWxFZjlCY2NrWWpIbC9JcG5zV2M0YkJ0OUwyNFB0YWhDc1RLN2FkWXBpTnZaSUF6Y1JLYUFaMktYMlh4cGlrbXlOVXNPZUsySitqM1VYSlZNWXAhZQ==?share_link_id=579818863276"> You can find the MoSCoW technique diagram here </a>
 
@@ -28,10 +28,19 @@ Attached Evidence:
 
 - Call duration and list of participants.
 <div align="center">
-<img src = "https://github.com/user-attachments/assets/c4756c41-3a8d-456a-9324-af747de28dc5" width=800 alt="Brainstorming"/>
+<img src = "https://github.com/user-attachments/assets/c4756c41-3a8d-456a-9324-af747de28dc5" width=800 alt="Call and participants information"/>
 </div>
 
 ## 2.2. Background exploration
+### 2.2.1. HypeAuditor
+HypeAuditor is a marketing intelligence and analytics platform focused on influencers and social media. Unlike our application, HypeAuditor requires influencers to register on the platform, making them available for businesses seeking partnerships for advertising campaigns. In contrast, our application utilizes influencer scrapping, allowing real-time access to up-to-date information. Additionally, HypeAuditor operates on a global scale and filters influencers by country, whereas our application, TikTrack, is designed exclusively for influencers in Colombia, with the ability to filter them by specific cities. It is also important to clarify that HypeAuditor gathers information from multiple platforms, such as Instagram and TikTok, whereas our platform exclusively utilizes data from TikTok.
+
+<div align="center">
+<img src = "https://github.com/user-attachments/assets/990cc650-ca88-4855-9958-565ff249dc2c" width=800 alt="HypeAuditor landing page"/>
+<img src = "https://github.com/user-attachments/assets/72b0492f-ccd0-4595-8698-6404dfd57c68" width=800 alt="HypeAuditor list influencers"/>
+<img src = "https://github.com/user-attachments/assets/d4bf8be2-8178-42e7-b48b-ca8ec11cca5c" width=800 alt="HypeAuditor detail influencer"/>
+</div>
+
 # 3. User story mapping and product backlog
 ## 3.1. Story mapping
 ## 3.2. Backlog
