@@ -41,7 +41,7 @@ HypeAuditor is a marketing intelligence and analytics platform focused on influe
 <img src = "https://github.com/user-attachments/assets/d4bf8be2-8178-42e7-b48b-ca8ec11cca5c" width=800 alt="HypeAuditor detail influencer"/>
 </div>
 
-### 2.2.2 Upfluence
+### 2.2.2. Upfluence
 Upfluence is an influencer marketing platform that enables brands to discover, analyze, and manage collaborations with content creators on social media platforms like Instagram, TikTok, YouTube, and Twitch. The platform facilitates communication with influencers directly through its system, which may reduce credibility for some influencers who prefer to be contacted via the brand’s official social media account.
 
 In contrast, TikTrack allows direct integration with a company’s official TikTok account, enabling businesses to send messages with a single click from their verified profile. Additionally, our application will also offer a comparison feature, allowing users to analyze and compare metrics for up to five influencers simultaneously.
@@ -50,10 +50,21 @@ In contrast, TikTrack allows direct integration with a company’s official TikT
 <img src = "https://github.com/user-attachments/assets/85c32111-a616-42a0-a42c-0dd143f4c95a" width=800 alt="Upfluence list influencers"/>
 <img src = "https://github.com/user-attachments/assets/a02ad358-0d11-4cf8-8732-54215beb70fa" width=800 alt="Upfluence detail influencer"/>
 <img src = "https://github.com/user-attachments/assets/3290a934-0f85-4739-82df-a042ed0f5062" width=800 alt="Upfluence comparison"/>
+</div>
 
+### 2.2.3. Social Blade
+Social Blade is a platform for analyzing statistics and account growth on social media platforms like YouTube, TikTok, Instagram, and Twitter. It allows users to track followers, views, estimated earnings, and growth projections for content creators and brands.
+
+However, this platform does not support automatic messaging to influencers, whether through templates or manually written messages. Additionally, it does not offer features to save or like influencers for future reference. It also does not allow filtering influencers by cities within Colombia.
+
+<div align="center">
+<img src = "https://github.com/user-attachments/assets/b2a19447-577e-4bb2-8972-429e52c28d2e" width=800 alt="Social Blade landing page"/>
+<img src = "https://github.com/user-attachments/assets/d93188b5-b42c-4317-9b5a-6f191331219e" width=800 alt="Social blade list user platforms"/>
+<img src = "https://github.com/user-attachments/assets/5e25dd25-97f0-4ab9-ab33-3ce1e0688576" width=800 alt="Social blade detail influencer"/>
 </div>
 
 # 3. User story mapping and product backlog
+
 ## 3.1. Story mapping
 ## 3.2. Backlog
 ## 3.3. Sprint #1 planning
