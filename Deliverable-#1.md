@@ -33,7 +33,7 @@ Attached Evidence:
 
 ## 2.2. Background exploration
 ### 2.2.1. HypeAuditor
-HypeAuditor is a marketing intelligence and analytics platform focused on influencers and social media. Unlike our application, HypeAuditor requires influencers to register on the platform, making them available for businesses seeking partnerships for advertising campaigns. In contrast, our application utilizes influencer scrapping, allowing real-time access to up-to-date information. Additionally, HypeAuditor operates on a global scale and filters influencers by country, whereas our application, TikTrack, is designed exclusively for influencers in Colombia, with the ability to filter them by specific cities. It is also important to clarify that HypeAuditor gathers information from multiple platforms, such as Instagram and TikTok, whereas our platform exclusively utilizes data from TikTok.
+[HypeAuditor](https://hypeauditor.com/) is a marketing intelligence and analytics platform focused on influencers and social media. Unlike our application, HypeAuditor requires influencers to register on the platform, making them available for businesses seeking partnerships for advertising campaigns. In contrast, our application utilizes influencer scrapping, allowing real-time access to up-to-date information. Additionally, HypeAuditor operates on a global scale and filters influencers by country, whereas our application, TikTrack, is designed exclusively for influencers in Colombia, with the ability to filter them by specific cities. It is also important to clarify that HypeAuditor gathers information from multiple platforms, such as Instagram and TikTok, whereas our platform exclusively utilizes data from TikTok.
 
 <div align="center">
 <img src = "https://github.com/user-attachments/assets/bc998830-471b-4ae1-9a7a-946ca9d4efa4" width=800 alt="HypeAuditor landing page"/>
@@ -42,7 +42,7 @@ HypeAuditor is a marketing intelligence and analytics platform focused on influe
 </div>
 
 ### 2.2.2. Upfluence
-Upfluence is an influencer marketing platform that enables brands to discover, analyze, and manage collaborations with content creators on social media platforms like Instagram, TikTok, YouTube, and Twitch. The platform facilitates communication with influencers directly through its system, which may reduce credibility for some influencers who prefer to be contacted via the brand’s official social media account.
+[Upfluence](https://www.upfluence.com/) is an influencer marketing platform that enables brands to discover, analyze, and manage collaborations with content creators on social media platforms like Instagram, TikTok, YouTube, and Twitch. The platform facilitates communication with influencers directly through its system, which may reduce credibility for some influencers who prefer to be contacted via the brand’s official social media account.
 
 In contrast, TikTrack allows direct integration with a company’s official TikTok account, enabling businesses to send messages with a single click from their verified profile. Additionally, our application will also offer a comparison feature, allowing users to analyze and compare metrics for up to five influencers simultaneously.
 <div align="center">
@@ -53,7 +53,7 @@ In contrast, TikTrack allows direct integration with a company’s official TikT
 </div>
 
 ### 2.2.3. Social Blade
-Social Blade is a platform for analyzing statistics and account growth on social media platforms like YouTube, TikTok, Instagram, and Twitter. It allows users to track followers, views, estimated earnings, and growth projections for content creators and brands.
+[Social Blade](https://socialblade.com/) is a platform for analyzing statistics and account growth on social media platforms like YouTube, TikTok, Instagram, and Twitter. It allows users to track followers, views, estimated earnings, and growth projections for content creators and brands.
 
 However, this platform does not support automatic messaging to influencers, whether through templates or manually written messages. Additionally, it does not offer features to save or like influencers for future reference. It also does not allow filtering influencers by cities within Colombia.
 
