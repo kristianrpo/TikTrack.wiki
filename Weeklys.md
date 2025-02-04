@@ -18,9 +18,16 @@ This meeting set the foundation for TickTrack's development, aligning the team o
 
 ## Checkpoint
 In the meeting, each team member solved the agile methodology questions:
+
 - What did I do?
+Each team member worked on the requirements elicitation process during the meeting.
+
 - What am I going to do?
+Since the requirements have been assigned, each team member is responsible for providing a detailed description of their assigned requirement, defining the acceptance criteria, and researching similar projects. Additionally, maintaining clear and continuous communication within the team is essential.
+
 - What are the obstacles in my way?
+As we are still in the early stages of the project, we lack sufficient information regarding the client's specific needs, access to certain resources, or potential progress made on the client’s side.
+
 ### Kristian
 ### Evelyn
 ### Sebastian
