@@ -78,10 +78,10 @@ It is important to clarify that all team members are developers of the applicati
 * TikTrack  
 Platform developed to connect Magneto with local TikTok influencers, aiming to amplify the reach of job offers in lesser-known or hard-to-access cities.
 
-* Magneto  
+**Magneto**  
 A Colombian platform that allows job searching and posting across various labor sectors. It streamlines recruitment and selection processes using advanced technology and artificial intelligence.
 
-* Influencer  
+**Influencer**  
 A content creator on social media (in this case, TikTok) who has the ability to influence the decisions and behaviors of their audience due to their reach, engagement, and credibility.
 
 * Engagement  
