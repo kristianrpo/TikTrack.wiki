@@ -72,6 +72,28 @@ It is important to clarify that all team members are developers of the applicati
 
 
 ## 1.4. Description of the interaction process
+To describe the interaction process, flow diagrams were made for each of the important elements of the application, one focused on the user and two focused on the operation of the system, which can be seen in the following points.
+### 1.4.1. TikTrack Application
+<div align="center">
+<img src = "https://github.com/user-attachments/assets/8f970376-5866-4919-b33b-07dd699bd64c" width=900 alt="Flowchart TikTrack Application"/>
+
+<a href="https://miro.com/welcomeonboard/Z2xlRExSODBrWTdKRGFtRXBHeE0xK0hXS1JBa0EzTWNrUDlRSTFRYnBEcEpueWxFZjlCY2NrWWpIbC9JcG5zV2M0YkJ0OUwyNFB0YWhDc1RLN2FkWXBpTnZaSUF6Y1JLYUFaMktYMlh4cGlrbXlOVXNPZUsySitqM1VYSlZNWXAhZQ==?share_link_id=579818863276"> If you want to detail the relations between components, you can find the flowchart here </a>
+</div>
+
+### 1.4.2. TikTrack Scraper System
+<div align="center">
+<img src = "https://github.com/user-attachments/assets/feaab342-c4e0-42b5-beb2-ba61708011d7" width=900 alt="Flowchart Scraper System #1"/>
+<img src = "https://github.com/user-attachments/assets/a9125d8d-e392-4c76-a4a2-68584ecbb18b" width=900 alt="Flowchart Scraper System #2"/>
+
+<a href="https://github.com/user-attachments/assets/1bb39a77-cb38-4b48-91dc-67e0e05f31b7"> If you want to detail the relations between components, you can find the flowchart here </a>
+</div>
+
+### 1.4.3. TikTrack Classification System
+<div align="center">
+<img src = "https://github.com/user-attachments/assets/feaab342-c4e0-42b5-beb2-ba61708011d7" width=900 alt="Flowchart Classification System"/>
+
+<a href="https://miro.com/welcomeonboard/Z2xlRExSODBrWTdKRGFtRXBHeE0xK0hXS1JBa0EzTWNrUDlRSTFRYnBEcEpueWxFZjlCY2NrWWpIbC9JcG5zV2M0YkJ0OUwyNFB0YWhDc1RLN2FkWXBpTnZaSUF6Y1JLYUFaMktYMlh4cGlrbXlOVXNPZUsySitqM1VYSlZNWXAhZQ==?share_link_id=579818863276"> If you want to detail the relations between components, you can find the flowchart here </a>
+</div>
 
 ## 1.5. Glossary of terms
 
