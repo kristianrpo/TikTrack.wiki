@@ -96,10 +96,10 @@ An action taken by TikTrack users or supervisors to flag misclassified influence
 - **Filters:**  
 A set of parameters applied in TikTrack to efficiently search and classify influencers. Examples of filters include geographic location, engagement level, audience reach, and type of content published.
 
--  **Message Templates**  
+-  **Message Templates:**  
 Predefined texts in TikTrack that administrators can use to send messages to influencers. These templates can be customized according to the needs of each campaign.
 
-- **Reach**  
+- **Reach:**  
 The number of people who can view an influencer's content. In TikTrack, reach is a key metric for selecting suitable influencers.
 
 - **Local Audience:**  
