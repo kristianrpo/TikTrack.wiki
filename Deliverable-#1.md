@@ -30,7 +30,7 @@ By implementing TikTrack, Magneto will significantly expand the reach of its job
 <tr>
     <td>Sebastian Jimenez Mercado</td>
     <td>asjimenezm@eafit.edu.co</td>
-    <td>Product designer</td>
+    <td>Product Designer</td>
 </tr>
 <tr>
     <td>Kristian Restrepo Osorio</td>
