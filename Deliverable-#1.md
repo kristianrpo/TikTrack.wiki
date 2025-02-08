@@ -75,25 +75,25 @@ It is important to clarify that all team members are developers of the applicati
 
 ## 1.5. Glossary of terms
 
-* TikTrack  
+- **TikTrack**  
 Platform developed to connect Magneto with local TikTok influencers, aiming to amplify the reach of job offers in lesser-known or hard-to-access cities.
 
-**Magneto**  
+- **Magneto**  
 A Colombian platform that allows job searching and posting across various labor sectors. It streamlines recruitment and selection processes using advanced technology and artificial intelligence.
 
-**Influencer**  
+- **Influencer**  
 A content creator on social media (in this case, TikTok) who has the ability to influence the decisions and behaviors of their audience due to their reach, engagement, and credibility.
 
-* Engagement  
+- **Engagement**  
 A measure of audience interaction with an influencer's content on TikTok. It includes metrics such as likes, comments, shares, and views, indicating the level of connection with their followers.
 
-* Metrics  
+- **Metrics**  
 Quantifiable data used to measure an influencer's performance, such as the number of followers, engagement rate, reach, and audience demographics.
 
-* Report  
+- **Report**  
 An action taken by TikTrack users or supervisors to flag misclassified influencers or those who do not meet the established criteria. These reports are reviewed by supervisors, who can remove incorrect influencers.
 
-* Filters  
+- **Filters**  
 A set of parameters applied in TikTrack to efficiently search and classify influencers. Examples of filters include geographic location, engagement level, audience reach, and type of content published.
 
 * Message Templates  
