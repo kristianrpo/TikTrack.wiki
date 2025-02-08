@@ -1,4 +1,5 @@
 # Customer Agreements
+On this page you can find certain agreements that were made with the magneto organization for the creation of the TikTrack application.
 ## Evidence
 - Video meeting #1
 - Video meeting #2
