@@ -54,6 +54,25 @@ It is important to clarify that all team members are developers of the applicati
 <a href="https://miro.com/welcomeonboard/Z2xlRExSODBrWTdKRGFtRXBHeE0xK0hXS1JBa0EzTWNrUDlRSTFRYnBEcEpueWxFZjlCY2NrWWpIbC9JcG5zV2M0YkJ0OUwyNFB0YWhDc1RLN2FkWXBpTnZaSUF6Y1JLYUFaMktYMlh4cGlrbXlOVXNPZUsySitqM1VYSlZNWXAhZQ==?share_link_id=579818863276"> You can find the context diagram here </a>
 </div>
 
+### **Entities Description**
+
+- **User (Magneto Worker - Recruiter or Marketing Analyst):** A Magneto employee who uses TikTrack to expand the reach of job offers in lesser-known cities through local influencers. Their interaction flow with the platform allows them to register by sending their user information to the app, as well as manage said information, search for and request influencer information based on location and engagement metrics, send contact messages using predefined templates or writing their own texts, and report misclassified influencers to improve the system's quality.  
+
+- **Administrator (Magneto Manager or Supervisor):** A user with higher permissions within the platform. In addition to performing all the actions of a standard user, they have the ability to manage influencers by deleting those who have been reported as misclassified, ensuring that the information is accurate and relevant. They can also create and modify message templates to optimize recruiters’ communication with influencers, facilitating a more efficient and structured contact.  
+
+- **AI Model:** An intelligent component within TikTrack responsible for improving the quality of messages sent to influencers. It receives as input the messages written by users or supervisors. Its function is to analyze and enhance the message content, ensuring a clearer and more effective tone before sending it. Once processed, the TikTrack application returns an improved version of the message to the user so they can use it for influencer communication.  
+
+- **TikTok Application:** The platform from which TikTrack obtains information about influencers. TikTrack connects to TikTok through the **TikTrack Scraper System**, which extracts user data based on city hashtags or specific influencer names. This information is then sent to the **Influencer Classification System**, which analyzes and categorizes it according to engagement metrics and geographic relevance. Finally, the classified data is stored in the **TikTrack Database**, allowing users and supervisors to access and use it in their contact strategies.  
+
+- **TikTrack Database:** The central repository where all the information used by the platform is stored. It contains influencer data obtained from TikTok, user and supervisor information, as well as predefined message templates. It also records reports of misclassified influencers, allowing supervisors to review and delete them if necessary. Whenever a user requests information about an influencer or sends a message, the application accesses this database to retrieve the necessary information and complete the operation.  
+
+- **TikTrack Scraper System:** The module responsible for collecting TikTok user information based on filters such as city hashtags, engagement metrics, or specific influencer names. Its main function is to extract public data from TikTok and send it to the **Influencer Classification System** to determine whether a user meets the criteria of a relevant influencer. Additionally, this system allows updating the information of previously identified influencers when specific names are provided. Once the extraction process is complete, the collected information is transmitted to the **Influencer Classification System**, ensuring that TikTrack has accurate and updated data.  
+
+- **Influencer Classification System:** The module responsible for analyzing and categorizing the information obtained by the **Scraper System**. Its main function is to determine whether the extracted users meet the necessary characteristics to be considered influencers within TikTrack, evaluating metrics such as engagement, content type, and reach. Those who qualify as influencers are stored in the **TikTrack Database** for users and supervisors to access. Additionally, this system allows for information updates when the **Scraper System** retrieves new data from already identified influencers. It is also key in detecting misclassified influencers, allowing supervisors to remove incorrect records and improve the quality of information on the platform.
+
+
+
+
 ## 1.4. Description of the interaction process
 ## 1.5. Glossary of terms
 # 2. Determination of requirements
