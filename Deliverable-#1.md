@@ -1,6 +1,51 @@
 # 1. Project Overview
 ## 1.1. Description of the problem and its software solution
+Magneto, a leading platform for job posting and search in Colombia, faces a significant challenge in expanding the reach and visibility of its job listings in less well-known or hard-to-access cities. Despite leveraging advanced technology to streamline recruitment processes, many job opportunities fail to reach qualified candidates in these regions. This issue stems from:
+- `Low visibility in local markets:` Job postings on Magneto are not always accessible to candidates in small or remote cities, where digital platform usage may be limited, infrequent, or unknown.
+- `Difficulty in finding location-specific influencers:` In many cases, identifying influencers who are relevant to a specific region is challenging, limiting the effectiveness of job promotions in reaching local audiences.
+
+This challenge not only affects companies posting job vacancies on Magneto but also restricts job opportunities for candidates in underdeveloped regions, creating a cycle of low recruitment effectiveness.
+
+To address this issue, we propose the development of TikTrack, a platform that connects Magneto with local TikTok influencers to amplify the reach of job postings. The app’s core functionalities include:
+- `Influencer search and classification` based on location and key engagement metrics.
+- `Automated outreach mechanisms` to streamline the initial contact with influencers, saving time by utilizing AI for message refinement and templates to simplify message creation.
+- `A quality assurance system` to detect and filter misclassified influencers, ensuring relevant and effective collaborations.
+
+By implementing TikTrack, Magneto will significantly expand the reach of its job postings, allowing partner companies to connect with a broader audience and attract more candidates.
+
 ## 1.2. People and roles in the project
+
+<div align="center">
+<table>
+<tr>
+    <th> Name </th>
+    <th> Email Address </th>
+    <th> Role </th>
+</tr>
+<tr>
+    <td>Paulina Cerón Mancipe </td>
+    <td>pceronm@eafit.edu.co</td>
+    <td>Scrum Master</td>
+</tr>
+<tr>
+    <td>Sebastian Jimenez Mercado</td>
+    <td>asjimenezm@eafit.edu.co</td>
+    <td>Product designer</td>
+</tr>
+<tr>
+    <td>Kristian Restrepo Osorio</td>
+    <td>krestrepoo@eafit.edu.co</td>
+    <td>Architect</td>
+</tr>
+<tr>
+    <td>Evelyn Zapata Tobón</td>
+    <td>eazapatat@eafit.edu.co</td>
+    <td>Tester</td>
+</tr>
+</table>
+It is important to clarify that all team members are developers of the application.
+</div>
+
 ## 1.3. Target public and context
 ## 1.4. Description of the interaction process
 ## 1.5. Glossary of terms
