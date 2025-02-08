@@ -54,8 +54,6 @@ It is important to clarify that all team members are developers of the applicati
 <a href="https://miro.com/welcomeonboard/Z2xlRExSODBrWTdKRGFtRXBHeE0xK0hXS1JBa0EzTWNrUDlRSTFRYnBEcEpueWxFZjlCY2NrWWpIbC9JcG5zV2M0YkJ0OUwyNFB0YWhDc1RLN2FkWXBpTnZaSUF6Y1JLYUFaMktYMlh4cGlrbXlOVXNPZUsySitqM1VYSlZNWXAhZQ==?share_link_id=579818863276"> You can find the context diagram here </a>
 </div>
 
-### **Entities Description**
-
 - **User (Magneto Worker - Recruiter or Marketing Analyst):** A Magneto employee who uses TikTrack to expand the reach of job offers in lesser-known cities through local influencers. Their interaction flow with the platform allows them to register by sending their user information to the app, as well as manage said information, search for and request influencer information based on location and engagement metrics, send contact messages using predefined templates or writing their own texts, and report misclassified influencers to improve the system's quality.  
 
 - **Administrator (Magneto Manager or Supervisor):** A user with higher permissions within the platform. In addition to performing all the actions of a standard user, they have the ability to manage influencers by deleting those who have been reported as misclassified, ensuring that the information is accurate and relevant. They can also create and modify message templates to optimize recruiters’ communication with influencers, facilitating a more efficient and structured contact.  
