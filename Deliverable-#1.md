@@ -75,55 +75,55 @@ It is important to clarify that all team members are developers of the applicati
 
 ## 1.5. Glossary of terms
 
-- **TikTrack**  
+- **TikTrack:**  
 Platform developed to connect Magneto with local TikTok influencers, aiming to amplify the reach of job offers in lesser-known or hard-to-access cities.
 
-- **Magneto**  
+- **Magneto:**  
 A Colombian platform that allows job searching and posting across various labor sectors. It streamlines recruitment and selection processes using advanced technology and artificial intelligence.
 
-- **Influencer**  
+- **Influencer:**  
 A content creator on social media (in this case, TikTok) who has the ability to influence the decisions and behaviors of their audience due to their reach, engagement, and credibility.
 
-- **Engagement**  
+- **Engagement:**  
 A measure of audience interaction with an influencer's content on TikTok. It includes metrics such as likes, comments, shares, and views, indicating the level of connection with their followers.
 
-- **Metrics**  
+- **Metrics:**  
 Quantifiable data used to measure an influencer's performance, such as the number of followers, engagement rate, reach, and audience demographics.
 
-- **Report**  
+- **Report:**  
 An action taken by TikTrack users or supervisors to flag misclassified influencers or those who do not meet the established criteria. These reports are reviewed by supervisors, who can remove incorrect influencers.
 
-- **Filters**  
+- **Filters:**  
 A set of parameters applied in TikTrack to efficiently search and classify influencers. Examples of filters include geographic location, engagement level, audience reach, and type of content published.
 
-* Message Templates  
+-  **Message Templates**  
 Predefined texts in TikTrack that administrators can use to send messages to influencers. These templates can be customized according to the needs of each campaign.
 
-* Reach  
+- **Reach**  
 The number of people who can view an influencer's content. In TikTrack, reach is a key metric for selecting suitable influencers.
 
-* Local Audience  
+- **Local Audience:**  
 A group of people located in a specific region (city or geographic area) who follow an influencer on TikTok. TikTrack focuses on influencers with local audiences to promote job offers in those areas.
 
-* TikTrack Database  
+- **TikTrack Database:**  
 The central repository where all information used by TikTrack is stored, including influencer data, metrics, messages, and reports.
 
-* Scraper System  
+- **Scraper System:**  
 The TikTrack module responsible for collecting user information from TikTok based on filters such as city hashtags, engagement metrics, or specific influencer names. Its main function is to extract public TikTok data and send it to the Influencer Classification System to determine whether a user meets the criteria of a relevant influencer. It also allows updating information on previously identified influencers when specific names are provided.
 
-* Influencer Classification System  
+- **Influencer Classification System:**  
 A TikTrack component that analyzes the information gathered by the Scraper System and determines whether a user meets the criteria to be considered an influencer within the platform. It evaluates metrics such as engagement, content type, and reach. Those who qualify as influencers are stored in the TikTrack database for use by users and supervisors. Additionally, this system enables information updates when the Scraper System retrieves new data on already identified influencers. It also plays a key role in detecting misclassified influencers, allowing supervisors to remove incorrect records and improve the quality of information on the platform.
 
-* Supervisor (Magneto Administrator)  
+- **Supervisor (Magneto Administrator):**  
 A user with advanced permissions in TikTrack who, in addition to performing the functions of a recruiter, can manage reported influencers and create message templates.
 
-* Recruiter (Magneto User)  
+- **Recruiter (Magneto User):**  
 A Magneto worker who uses TikTrack to find local influencers and contact them to promote job offers in less explored regions.
 
-* Message Optimization  
+- **Message Optimization:**  
 A process carried out by the AI Model within TikTrack, which improves the wording of messages sent by users to influencers to ensure clarity and effectiveness.
 
-* Data Storage  
+- **Data Storage:**  
 The process through which the extracted and classified information in TikTrack is saved in the TikTrack Database, allowing access by recruiters and supervisors.
 
 # 2. Determination of requirements
