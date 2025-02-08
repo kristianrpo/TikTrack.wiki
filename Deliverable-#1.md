@@ -49,7 +49,7 @@ It is important to clarify that all team members are developers of the applicati
 ## 1.3. Target public and context
 
 <div align="center">
-<img src = "https://github.com/user-attachments/assets/debd23da-596c-4be1-865a-b21f8b876ee7" width=900 alt="Context Diagram"/>
+<img src = "https://github.com/user-attachments/assets/2eca9cb2-473f-4fbc-855e-ba12f0cb3aa0" width=900 alt="Context Diagram"/>
 
 <a href="https://miro.com/welcomeonboard/Z2xlRExSODBrWTdKRGFtRXBHeE0xK0hXS1JBa0EzTWNrUDlRSTFRYnBEcEpueWxFZjlCY2NrWWpIbC9JcG5zV2M0YkJ0OUwyNFB0YWhDc1RLN2FkWXBpTnZaSUF6Y1JLYUFaMktYMlh4cGlrbXlOVXNPZUsySitqM1VYSlZNWXAhZQ==?share_link_id=579818863276"> You can find the context diagram here </a>
 </div>
