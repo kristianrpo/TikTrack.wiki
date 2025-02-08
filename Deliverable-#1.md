@@ -1,8 +1,8 @@
 # 1. Project Overview
 ## 1.1. Description of the problem and its software solution
 Magneto, a leading platform for job posting and search in Colombia, faces a significant challenge in expanding the reach and visibility of its job listings in less well-known or hard-to-access cities. Despite leveraging advanced technology to streamline recruitment processes, many job opportunities fail to reach qualified candidates in these regions. This issue stems from:
-- `Low visibility in local markets:` Job postings on Magneto are not always accessible to candidates in small or remote cities, where digital platform usage may be limited, infrequent, or unknown.
-- `Difficulty in finding location-specific influencers:` In many cases, identifying influencers who are relevant to a specific region is challenging, limiting the effectiveness of job promotions in reaching local audiences.
+- **Low visibility in local markets:** Job postings on Magneto are not always accessible to candidates in small or remote cities, where digital platform usage may be limited, infrequent, or unknown.
+- **Difficulty in finding location-specific influencers:** In many cases, identifying influencers who are relevant to a specific region is challenging, limiting the effectiveness of job promotions in reaching local audiences.
 
 This challenge not only affects companies posting job vacancies on Magneto but also restricts job opportunities for candidates in underdeveloped regions, creating a cycle of low recruitment effectiveness.
 
@@ -47,6 +47,13 @@ It is important to clarify that all team members are developers of the applicati
 </div>
 
 ## 1.3. Target public and context
+
+<div align="center">
+<img src = "https://github.com/user-attachments/assets/debd23da-596c-4be1-865a-b21f8b876ee7" width=900 alt="Context Diagram"/>
+
+<a href="https://miro.com/welcomeonboard/Z2xlRExSODBrWTdKRGFtRXBHeE0xK0hXS1JBa0EzTWNrUDlRSTFRYnBEcEpueWxFZjlCY2NrWWpIbC9JcG5zV2M0YkJ0OUwyNFB0YWhDc1RLN2FkWXBpTnZaSUF6Y1JLYUFaMktYMlh4cGlrbXlOVXNPZUsySitqM1VYSlZNWXAhZQ==?share_link_id=579818863276"> You can find the context diagram here </a>
+</div>
+
 ## 1.4. Description of the interaction process
 ## 1.5. Glossary of terms
 # 2. Determination of requirements
