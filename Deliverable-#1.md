@@ -214,6 +214,51 @@ However, this platform does not support automatic messaging to influencers, whet
 ## 3.3. Sprint #1 planning
 # 4. Architecture design
 ## 4.1. Scope
+## 1.1. Scope of the TikTrack MVP
+
+The development of the TikTrack MVP (Minimum Viable Product) will focus on implementing the essential functionalities that validate the platform's value proposition and its impact on expanding the reach of Magneto's job offers through TikTok influencers. While the complete solution envisions a platform with multiple advanced automation and artificial intelligence capabilities, the MVP will be limited to critical functionalities that allow testing the concept and receiving early user feedback.
+
+*Features included in the MVP:
+
+- **User registration and login**
+
+  - Implementation of basic authentication for users and supervisors.
+  - Account management (creation, editing, and deletion of profiles).
+
+- **Search and visualization of influencers**
+
+  - Influencer search system based on names and city hashtags.
+  - Visualization of detailed influencer information obtained from TikTok.
+
+- **Initial classification of influencers**
+
+  - Integration of the TikTok scraper to extract public user information based on location hashtags and influencer names.
+  - Basic influencer classification system based on engagement metrics.
+
+- **Interaction with influencers**
+
+  - Sending messages to influencers through the platform, with the option to use predefined templates.
+
+- **Reporting and validation system for influencers**
+
+  - Users can report misclassified influencers or those not interested in collaborations.
+  - Supervisors can view and manage these reports, with the option to mark influencers as inactive.
+
+- **Basic message management**
+
+  - Creation and sending of personalized messages or predefined templates.
+  - Storage of sent messages for future reference.
+
+*Features not included in the MVP:*
+
+- Full implementation of the AI model to improve messages.
+- Comparison of metrics between influencers.
+- Advanced creation and customization of templates by supervisors.
+
+The MVP will serve as a functional first version of TikTrack, allowing its effectiveness to be evaluated and key information to be gathered for future iterations. Based on the results obtained, improvements and additional functionalities to be developed in later versions will be defined.
+
+
+
 ## 4.2. System dimensions and non-functional requirements
 ## 4.3. Domain modeling
 ## 4.4. System components diagram
