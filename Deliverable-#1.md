@@ -214,11 +214,10 @@ However, this platform does not support automatic messaging to influencers, whet
 ## 3.3. Sprint #1 planning
 # 4. Architecture design
 ## 4.1. Scope
-## 1.1. Scope of the TikTrack MVP
 
 The development of the TikTrack MVP (Minimum Viable Product) will focus on implementing the essential functionalities that validate the platform's value proposition and its impact on expanding the reach of Magneto's job offers through TikTok influencers. While the complete solution envisions a platform with multiple advanced automation and artificial intelligence capabilities, the MVP will be limited to critical functionalities that allow testing the concept and receiving early user feedback.
 
-*Features included in the MVP:
+**Features included in the MVP:**
 
 - **User registration and login**
 
@@ -249,7 +248,7 @@ The development of the TikTrack MVP (Minimum Viable Product) will focus on imple
   - Creation and sending of personalized messages or predefined templates.
   - Storage of sent messages for future reference.
 
-*Features not included in the MVP:*
+**Features not included in the MVP:**
 
 - Full implementation of the AI model to improve messages.
 - Comparison of metrics between influencers.
