@@ -248,11 +248,6 @@ The development of the TikTrack MVP (Minimum Viable Product) will focus on imple
   - Creation and sending of personalized messages or predefined templates.
   - Storage of sent messages for future reference.
 
-**Features not included in the MVP:**
-
-- Full implementation of the AI model to improve messages.
-- Comparison of metrics between influencers.
-- Advanced creation and customization of templates by supervisors.
 
 The MVP will serve as a functional first version of TikTrack, allowing its effectiveness to be evaluated and key information to be gathered for future iterations. Based on the results obtained, improvements and additional functionalities to be developed in later versions will be defined.
 
