@@ -280,6 +280,44 @@ The MVP will serve as a functional first version of TikTrack, allowing its effec
 
 
 ## 4.2. System dimensions and non-functional requirements
+
+**System Dimensions**  
+To estimate the size and capacity that TikTrack will need to handle, the following aspects are considered:  
+
+- **Expected number of users:**  
+  - There is no exact information on the number of users that Magneto may potentially provide, but it is estimated to be approximately **20 users**, including Magneto workers and supervisors.  
+
+- **Expected system requests:**  
+  - Each user is estimated to perform between **5 and 20 influencer searches per session**.  
+  - In a high-load scenario, the system must handle between **20 and 50 requests per second** for database queries and message processing.  
+
+- **Expected response time:**  
+  - **Internal database queries:** <500ms per request.  
+  - **Influencer search and filtering:** <2s under normal conditions.  
+  - **AI-optimized message generation:** <5s depending on the model or integration used.  
+
+**Non-Functional Requirements**  
+
+ **Security:**  
+- Implementation of authentication and authorization to protect access.  
+- Encryption of sensitive data (users, messages, credentials).  
+- Protection against SQL injection, XSS, and CSRF attacks.  
+- Monitoring and detection of suspicious access.  
+
+ **Scalability:**  
+- Use of a service-based or modular architecture, allowing components to scale independently.  
+- Optimized database with indexes and cache to reduce query times.  
+
+ **Accessibility:**  
+- Keyboard navigation options and support for screen readers.  
+- Responsive design, ensuring compatibility with mobile devices and tablets.  
+
+ **Usability:**  
+- Intuitive platform with a simple and optimized navigation flow to minimize the learning curve.  
+- Message and notification system that guides users through each step of the process.  
+- Usability testing with real users to improve the experience.  
+
+
 ## 4.3. Domain modeling
 
 <div align="center">
