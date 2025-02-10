@@ -210,8 +210,34 @@ However, this platform does not support automatic messaging to influencers, whet
 # 3. User story mapping and product backlog
 
 ## 3.1. Story mapping
+![TickTrack - Story Mapping](https://github.com/user-attachments/assets/f97a1551-743a-42fb-9c56-5901bace7927)
 ## 3.2. Backlog
+To access TikTrack's backlog and review the user stories along with their respective epics (milestones), you can visit the following link:
+🔗 [Product Backlog](https://github.com/users/kristianrpo/projects/3/views/1)
+
+The user stories have been organized into the following epics (milestones):
+- Account management
+- Data management
+- Influencers communication
+- Influencers management
+- Report management
+
 ## 3.3. Sprint #1 planning
+The user stories in the backlog are organized and detailed by Sprint, ensuring structured execution and tracking.
+
+Each user story includes:
+- A comprehensive list of tasks to be completed
+- Clearly defined acceptance criteria for validation
+- Effort estimation to assess workload and complexity
+- Assigned responsible to ensure accountability
+
+You can access the detailed Sprint 1 backlog through the following link: 
+🔗 [Sprint 1 - Backlog](https://github.com/users/kristianrpo/projects/3/views/1?VerticalGroupedBy%5BcolumnId%5D=165359054&filterQuery=iteration%3A%22Iteration+1%22+)
+
+![image](https://github.com/user-attachments/assets/1095d2c5-2f22-4fb1-ac3b-2b9ce5569089)
+![image](https://github.com/user-attachments/assets/2a12ff59-b3a1-4909-a8ef-dd195f3032e3)
+
+
 # 4. Architecture design
 ## 4.1. Scope
 
