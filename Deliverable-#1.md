@@ -104,7 +104,7 @@ Platform developed to connect Magneto with local TikTok influencers, aiming to a
 A Colombian platform that allows job searching and posting across various labor sectors. It streamlines recruitment and selection processes using advanced technology and artificial intelligence.
 
 - **Influencer:**  
-A content creator on social media (in this case, TikTok) who has the ability to influence the decisions and behaviors of their audience due to their reach, engagement, and credibility.
+Digital profile with a significant presence and a high level of reach and influence due to their reach, engagement, and credibility; whether as an individual, company, or brand.
 
 - **Engagement:**  
 A measure of audience interaction with an influencer's content on TikTok. It includes metrics such as likes, comments, shares, and views, indicating the level of connection with their followers.
@@ -281,6 +281,15 @@ The MVP will serve as a functional first version of TikTrack, allowing its effec
 
 ## 4.2. System dimensions and non-functional requirements
 ## 4.3. Domain modeling
+
+<div align="center">
+<img src = "https://github.com/user-attachments/assets/7f490023-0442-4ea0-8e87-131a4d0873e7" width=900 alt="Domain modeling"/>
+
+<a href="https://miro.com/app/board/uXjVLlMbMCE=/?moveToWidget=3458764616615033618&cot=14"> You can find the flowchart here </a>
+</div>
+
+The domain model represents how the elements of the solution interact within the domain. This model structures communication, reporting, and moderation to ensure smooth platform operation.
+
 ## 4.4. System components diagram
 # 5. Prototype acceptance tests
 ## 5.1. User Story Table
