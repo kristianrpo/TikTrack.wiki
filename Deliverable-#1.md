@@ -343,7 +343,7 @@ A **supervisor** reviews reports and can deactivate influencers if necessary.
 <a href="https://miro.com/app/board/uXjVLlMbMCE=/?moveToWidget=3458764616733369052&cot=14"> You can find the model here </a>
 </div>
 
-This diagram represents the web application system TicTrack divided into three main components: Client, Server, and Data Management.
+This diagram represents the web application system TikTrack divided into three main components: Client, Server, and Data Management.
 
 The Client section includes the Web App Frontend, which allows users to register, search for influencers, send messages, and manage reports and profiles. It communicates with the backend via HTTP requests and HTTPS responses.
 
