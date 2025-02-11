@@ -354,3 +354,14 @@ The Data Management section consists of Data Extraction (interacting with the Ti
 This architecture ensures a structured and efficient flow of data between users, the backend system, and external sources. Given the initial point of the development, this diagram represents a general view of the components that are needed for the solution, and is subject to change.
 # 5. Prototype acceptance tests
 ## 5.1. User Story Table
+
+| Case ID | Scenario | Testing steps | Expected result | 
+|--------------------|---------------------------------------------|---------------|------------|
+| US01-C01 | A TikTok user meets the predefined thresholds for being classified as an influencer | 1. Retrieve the user's follower count and engagement metrics. 2. Compare the retrieved metrics against the predefined thresholds for influencers. 3. Classify the user as an "Influencer" if they meet the required thresholds. | The user is successfully classified as an "Influencer" and stored in the database |
+| US01-C02 | A user has been classified as an influencer, and their details must be saved in the database | 1. Classify a TikTok user as an influencer. 2. Finalize the evaluation process. 3. Store the specific data in the database| The influencer's information is correctly stored in the database, and the data can be retrieved for future use |
+| US11-C01 | The user wants to see available filters when searching for influencers | 1. Navigate to the influencer search page. 2. View the search interface. 3. Verify that filter options such as follower count, engagement rate, and city are visible. | The influencer search page displays filter options for follower count, engagement rate, and city |
+| US11-C02 | The user applies one or multiple filters to refine the search results | 1. Navigate to the influencer search page. 2. Select one or multiple filters (e.g., follower count and engagement rate). 3. Perform the search. 4.Verify that only influencers matching the selected filters are displayed. | The search results show only influencers that meet all selected filter criteria |
+| US11-C03 | The user applies a filter but no influencers match the selected criteria | 1. Navigate to the influencer search page. 2. Select one or multiple filters (e.g., follower count and engagement rate). 3. Perform the search. 4.Verify that the message "No influencers found with the selected filters." is displayed | A message appears stating, "No influencers found with the selected filters." when no matching influencers are found|
+
+
+
