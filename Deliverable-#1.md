@@ -336,5 +336,21 @@ A **report** is created by users to report misclasified influencers, or not inte
 A **supervisor** reviews reports and can deactivate influencers if necessary.
 
 ## 4.4. System components diagram
+
+<div align="center">
+<img src = "https://github.com/user-attachments/assets/ffc4a182-003f-42ce-beea-e64f135fdbc7" width=900 alt="Components modeling"/>
+
+<a href="https://miro.com/app/board/uXjVLlMbMCE=/?moveToWidget=3458764616733369052&cot=14"> You can find the model here </a>
+</div>
+
+This diagram represents the web application system TicTrack divided into three main components: Client, Server, and Data Management.
+
+The Client section includes the Web App Frontend, which allows users to register, search for influencers, send messages, and manage reports and profiles. It communicates with the backend via HTTP requests and HTTPS responses.
+
+The Server hosts the Web App Backend, which manages users, messages, influencer profiles, reports, and notifications. It also includes a search engine for influencers and an authentication module for secure access. Additionally, a data analytics module processes information for insights, scrapping and reporting.
+
+The Data Management section consists of Data Extraction (interacting with the TikTok API) and Data Storage (storing data in the App Database). API calls are made between these components and the backend for data retrieval and processing.
+
+This architecture ensures a structured and efficient flow of data between users, the backend system, and external sources. Given the inital point of the development, this diagram represents a general view of the components that are needed for the solution, and is subject to change.
 # 5. Prototype acceptance tests
 ## 5.1. User Story Table
