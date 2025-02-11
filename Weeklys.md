@@ -48,3 +48,66 @@ Since the requirements have been assigned, i am responsible for providing a deta
 
 - What are the obstacles in my way?
 As we are still in the early stages of the project, we lack sufficient information regarding the client's specific needs, access to certain resources, or potential progress made on the client’s side.
+
+# February 08th
+## Evidence
+
+|![image](https://github.com/user-attachments/assets/e0e0f153-211f-408f-ad2c-73512d48a950)| ![image](https://github.com/user-attachments/assets/9f1019d8-a29f-4e44-9b2e-dcecda2d5d31) |
+|----|----|
+
+## General description
+Before beginning the estimation process, the team finalized adjustments to several key diagrams, including flow diagrams and context diagrams. Additionally, a **story mapping** session was conducted to align the team's understanding of the requirements and their dependencies.
+
+Following this, the team proceeded with the evaluation of **20 requirements**, using the **T-shirt sizing methodology** to estimate effort. This approach scales the complexity of each task, aligning it with Fibonacci-based **story points** to ensure consistency in estimation.
+
+The equivalence between T-shirt sizes and story points can be observed in the following table:
+
+| **T-shirt Size** | **Difficulty Level** | **Description** | **Equivalent Story Points** |
+|-----------------|----------------------|----------------|----------------------------|
+| XS | Very Easy | Small UI changes, minor code adjustments | 1 - 2 SP |
+| S  | Easy | Adding a form field, modifying a simple query | 3 SP |
+| M  | Moderate | Creating a basic API, business logic adjustments | 5 SP |
+| L  | Difficult | Integration with an external API, major code refactoring | 8 SP |
+| XL | Very Difficult | Advanced algorithm implementation, performance optimization | 13 SP |
+| XXL | Extremely Complex | New system architecture, large-scale data migration | 21+ SP |
+
+Each **team member assigned a T-shirt size** to each requirement. Evelyn and Kristian actively participated in the real-time estimation meeting, while Sebastián and Paulina provided their input asynchronously.
+
+After all votes were cast, the results were consolidated, determining the final story point assignment for each requirement in the **GitHub backlog**. The final story points were assigned based on the most frequently chosen T-shirt size from the team.
+
+At the end of the session, an **update on progress** was shared with the team, and tasks were distributed accordingly. Each member committed to specific action points, which will be further detailed in the upcoming **checkpoint review**.
+
+## Checkpoint
+In the meeting, each team member solved the agile methodology questions:
+
+### Kristian
+- What did I do?
+I worked on the first section, which included contributing to the creation of the context and flow diagrams, and defined the acceptance criteria for my assigned requirements.
+- What am I going to do?
+I will review the first and second sections. Additionally, I will work with Evelyn to prepare the presentation slides.
+- What are the obstacles in my way?
+Ensuring the first and second sections are aligned for consistency before finalizing the review.
+
+### Evelyn
+' What did I do?
+I worked on the first part of section 3, which included defining the acceptance criteria for my assigned requirements and helping improve some requirements with Paulina.
+- What am I going to do?
+I will finish section 3, including completing the story mapping and adding tasks for each requirement to the backlog. I will also work with Kristian to create the presentation slides.
+- What are the obstacles in my way?
+Making sure all tasks are detailed correctly in the backlog. Coordinating with Kristian to finalize the slides efficiently.
+
+### Sebastián
+- What did I do?
+I worked on the first section and defined the acceptance criteria for my assigned requirements.
+- What am I going to do?
+I will work on the first part of section 4 and contribute to creating a mockup of the system.
+- What are the obstacles in my way?
+I need to ensure the requirements for section 4 are well-defined before proceeding, and aligning with Paulina’s work on section 4 will be important.
+
+### Paulina
+- What did I do?
+I worked on my assigned requirements and collaborated with Evelyn to refine some of them.
+- What am I going to do?
+I will work on the second part of section 4 and contribute to creating the system mockup alongside Sebastián.
+- What are the obstacles in my way?
+Making sure that section 4 is fully detailed and ensuring alignment with Sebastián’s work for consistency in the mockup.
