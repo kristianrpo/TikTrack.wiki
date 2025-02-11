@@ -321,12 +321,19 @@ To estimate the size and capacity that TikTrack will need to handle, the followi
 ## 4.3. Domain modeling
 
 <div align="center">
-<img src = "https://github.com/user-attachments/assets/7f490023-0442-4ea0-8e87-131a4d0873e7" width=900 alt="Domain modeling"/>
+<img src = "https://github.com/user-attachments/assets/13037465-5ae9-4fae-8a00-07fe6c479835" width=900 alt="Domain modeling"/>
 
-<a href="https://miro.com/app/board/uXjVLlMbMCE=/?moveToWidget=3458764616615033618&cot=14"> You can find the flowchart here </a>
+<a href="https://miro.com/app/board/uXjVLlMbMCE=/?moveToWidget=3458764616615033618&cot=14"> You can find the model here </a>
 </div>
 
 The domain model represents how the elements of the solution interact within the domain. This model structures communication, reporting, and moderation to ensure smooth platform operation.
+
+A **user** searches for influencers, sends messages, and can generate reports if issues arise.
+A **message** is written by users and received by influencers as part of their interaction.
+An **influencer** receives messages from users and is evaluated by the classification system. 
+The **classification system** determines if a social media profile qualifies as influencer.
+A **report** is created by users to report misclasified influencers, or not interested influencers.
+A **supervisor** reviews reports and can deactivate influencers if necessary.
 
 ## 4.4. System components diagram
 # 5. Prototype acceptance tests
