@@ -338,7 +338,7 @@ A **supervisor** reviews reports and can deactivate influencers if necessary.
 ## 4.4. System components diagram
 
 <div align="center">
-<img src = "https://github.com/user-attachments/assets/ffc4a182-003f-42ce-beea-e64f135fdbc7" width=900 alt="Components modeling"/>
+<img src = "https://github.com/user-attachments/assets/f648c6e0-b66f-483f-82c7-589b6ad51961" width=900 alt="Components modeling"/>
 
 <a href="https://miro.com/app/board/uXjVLlMbMCE=/?moveToWidget=3458764616733369052&cot=14"> You can find the model here </a>
 </div>
@@ -351,6 +351,6 @@ The Server hosts the Web App Backend, which manages users, messages, influencer 
 
 The Data Management section consists of Data Extraction (interacting with the TikTok API) and Data Storage (storing data in the App Database). API calls are made between these components and the backend for data retrieval and processing.
 
-This architecture ensures a structured and efficient flow of data between users, the backend system, and external sources. Given the inital point of the development, this diagram represents a general view of the components that are needed for the solution, and is subject to change.
+This architecture ensures a structured and efficient flow of data between users, the backend system, and external sources. Given the initial point of the development, this diagram represents a general view of the components that are needed for the solution, and is subject to change.
 # 5. Prototype acceptance tests
 ## 5.1. User Story Table
