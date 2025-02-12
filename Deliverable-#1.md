@@ -95,6 +95,11 @@ To describe the interaction process, flow diagrams were made for each of the imp
 <a href="https://miro.com/welcomeonboard/Z2xlRExSODBrWTdKRGFtRXBHeE0xK0hXS1JBa0EzTWNrUDlRSTFRYnBEcEpueWxFZjlCY2NrWWpIbC9JcG5zV2M0YkJ0OUwyNFB0YWhDc1RLN2FkWXBpTnZaSUF6Y1JLYUFaMktYMlh4cGlrbXlOVXNPZUsySitqM1VYSlZNWXAhZQ==?share_link_id=579818863276"> If you want to detail the relations between components, you can find the flowchart here </a>
 </div>
 
+### 1.4.4 Interface MockUps
+
+<a href="https://app.visily.ai/projects/0e49213a-c39d-4771-bf5f-58dce6c42409/boards/1616223/presenter?play-mode=All+screens"> Check here the interactive interface MockUp </a>
+</div>
+
 ## 1.5. Glossary of terms
 
 - **TikTrack:**  
@@ -362,6 +367,15 @@ This architecture ensures a structured and efficient flow of data between users,
 | US11-C01 | The user wants to see available filters when searching for influencers | 1. Navigate to the influencer search page. 2. View the search interface. 3. Verify that filter options such as follower count, engagement rate, and city are visible. | The influencer search page displays filter options for follower count, engagement rate, and city |
 | US11-C02 | The user applies one or multiple filters to refine the search results | 1. Navigate to the influencer search page. 2. Select one or multiple filters (e.g., follower count and engagement rate). 3. Perform the search. 4.Verify that only influencers matching the selected filters are displayed. | The search results show only influencers that meet all selected filter criteria |
 | US11-C03 | The user applies a filter but no influencers match the selected criteria | 1. Navigate to the influencer search page. 2. Select one or multiple filters (e.g., follower count and engagement rate). 3. Perform the search. 4.Verify that the message "No influencers found with the selected filters." is displayed | A message appears stating, "No influencers found with the selected filters." when no matching influencers are found|
+| US03-C01| The user wants to see a list of influencers with their key details| 1. Navigate to the influencers listing page. 2. Wait for the page to load. 3.Verify that each influencer entry displays the determined details| The influencers listing page displays a list of influencers with their profile picture, name, follower count, and EVR. |
+| US02-C01| The user wants to view detailed information about an influencer.| 1. Navigate to the influencer listing page. 2. Click on an influencer’s profile to open the detail page. 3. Verify that the page displays the determined account information, including performance metrics| The influencer detail page displays all relevant account information and performance metrics.|
+| US10-C01|  The user searches for influencers using the search bar. | 1. Navigate to the influencer management page. 2. Locate the search bar at the top of the page. 3. Enter a valid search term (e.g., an influencer’s name or username). 4. Press "Enter" or click the search button. | The system displays a list of influencers matching the search term, showing relevant profile details |
+| US11-C02| The user searches for an influencer that does not exist in the system. | 1. Navigate to the influencer management page. 2.Locate the search bar. 3. Enter a search term that does not match any influencer (e.g., a random or nonexistent name). 4. Press "Enter" or click the search button.| The system displays a message indicating that no influencers match the search criteria |
+ 
+ 
+ 
+
+ 
 
 
 
