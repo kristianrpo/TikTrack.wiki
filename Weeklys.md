@@ -115,7 +115,7 @@ Making sure that section 4 is fully detailed and ensuring alignment with Sebasti
 #February 15th
 ## Evidence
 
-![image](https://github.com/user-attachments/assets/69c1b113-d3ba-4757-89d3-9d467a9489b4) 
+|![image](https://github.com/user-attachments/assets/69c1b113-d3ba-4757-89d3-9d467a9489b4)|
 
 https://github.com/kristianrpo/TikTrack/wiki/Sprint-Retrospective
 
