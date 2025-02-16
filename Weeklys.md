@@ -115,8 +115,9 @@ Making sure that section 4 is fully detailed and ensuring alignment with Sebasti
 #February 15th
 ## Evidence
 
-![image](https://github.com/user-attachments/assets/69c1b113-d3ba-4757-89d3-9d467a9489b4) | 
+|![image](https://github.com/user-attachments/assets/69c1b113-d3ba-4757-89d3-9d467a9489b4) | https://github.com/kristianrpo/TikTrack/wiki/Sprint-Retrospective|
 
+|----|----|
 
 ## General description
 The February 15th meeting of the TikTrack software project focused on refining and preparing the delivery corresponding to Sprint 0. During the session, the team adjusted various key aspects of the project to ensure a clear and well-structured presentation to the client and the supervising professor. Work was done on improving prototypes, clarifying user stories, and other essential elements of the delivery.
