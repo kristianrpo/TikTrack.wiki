@@ -326,7 +326,7 @@ To estimate the size and capacity that TikTrack will need to handle, the followi
 ## 4.3. Domain modeling
 
 <div align="center">
-<img src = "https://github.com/user-attachments/assets/13037465-5ae9-4fae-8a00-07fe6c479835" width=900 alt="Domain modeling"/>
+<img src = "https://github.com/user-attachments/assets/3e4cf738-a666-4e0b-8362-217e538d9079" alt="Domain modeling"/>
 
 <a href="https://miro.com/app/board/uXjVLlMbMCE=/?moveToWidget=3458764616615033618&cot=14"> You can find the model here </a>
 </div>
