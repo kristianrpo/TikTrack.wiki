@@ -131,7 +131,7 @@ I plan to work on defining the project architecture and also research and prepar
 - What are the obstacles in my way? 
 Handling technologies that are not well known to me, such as Next.js, FastAPI, TailwindCSS, Node.js, and React.What are the obstacles in my way? Handling technologies that are not well known to me, such as Next.js, FastAPI, TailwindCSS, Node.js, and React.
 
-###Evelyn
+### Evelyn
 - What did I do? 
 I prepared for the presentation, ensured that the backlog was in order, and separated user stories by sprint to better structure the planning.
 - What am I going to do? 
@@ -147,7 +147,7 @@ I plan to prepare and work on the user story that allows users or supervisors to
 - What are the obstacles in my way? 
 Handling technologies that are not well known to me, such as Next.js, FastAPI, TailwindCSS, Node.js, and React.
 
-###Sebastián
+### Sebastián
 - What did I do? 
 I prepared for the presentation and made changes to the prototype to better align it with the client's needs.
 - What am I going to do? 
