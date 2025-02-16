@@ -1,4 +1,4 @@
-#Sprint 0
+# Sprint 0
 ## 1. Retrospective Objective
 This document summarizes the lessons learned, challenges, and improvements identified during Sprint 0 of the TikTrack project. The ceremony took place on 15/02/2025.
 
