@@ -342,20 +342,34 @@ A **supervisor** creates templates messages, reviews reports and can deactivate 
 ## 4.4. System components diagram
 
 <div align="center">
-<img src = "https://github.com/user-attachments/assets/f648c6e0-b66f-483f-82c7-589b6ad51961" width=900 alt="Components modeling"/>
+<img src = "https://github.com/user-attachments/assets/492b5628-c49e-4785-a2da-a2414bc29457" width=900 alt="Components modeling"/>
 
 <a href="https://miro.com/app/board/uXjVLlMbMCE=/?moveToWidget=3458764616733369052&cot=14"> You can find the model here </a>
 </div>
 
-This diagram represents the web application system TikTrack divided into three main components: Client, Server, and Data Management.
+This diagram represents the TikTrack web application system, structured into three main components: Client, Server, and Data Management.
 
-The Client section includes the Web App Frontend, which allows users to register, search for influencers, send messages, and manage reports and profiles. It communicates with the backend via HTTP requests and HTTPS responses.
+The Client section consists of the Web App Frontend, which enables users to register, search for influencers, send messages, and manage reports and profiles. It communicates with the backend via HTTP requests and responses.
 
-The Server hosts the Web App Backend, which manages users, messages, influencer profiles, reports, and notifications. It also includes a search engine for influencers and an authentication module for secure access. Additionally, a data analytics module processes information for insights, scrapping and reporting.
+The Server hosts the Web App Backend, which is responsible for user management, influencer searches, messaging, and report generation. It includes:
+- User Management, which handles user profiles and authentication.
+- Influencer Search Engine, which retrieves influencer data.
+- Messaging Service, which processes user messages.
+- Report Service, which generates and manages reports.
 
-The Data Management section consists of Data Extraction (interacting with the TikTok API) and Data Storage (storing data in the App Database). API calls are made between these components and the backend for data retrieval and processing.
+Additionally, the Server integrates external services:
+- A Web Scraping Service that extracts influencer data.
+- An AI Message Enhancement API that optimizes messages before sending.
 
-This architecture ensures a structured and efficient flow of data between users, the backend system, and external sources. Given the initial point of the development, this diagram represents a general view of the components that are needed for the solution, and is subject to change.
+The Data Management section contains three databases:
+- Users Database (storing user profiles and authentication data).
+- Influencers Database (storing scraped influencer data for searches).
+- Templates Database (storing predefined message templates).
+The Web App Backend interacts with the databases via direct SQL queries, ensuring efficient data retrieval and storage.
+
+This architecture ensures a structured and efficient flow of data between users, the backend system, and external sources such as TikTok. Since this is an early-stage development diagram, it provides a high-level overview of the necessary components and remains subject to future modifications.
+
+
 # 5. Prototype acceptance tests
 ## 5.1. User Story Table
 
