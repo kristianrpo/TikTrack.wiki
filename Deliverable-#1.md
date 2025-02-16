@@ -95,7 +95,7 @@ To describe the interaction process, flow diagrams were made for each of the imp
 <a href="https://miro.com/welcomeonboard/Z2xlRExSODBrWTdKRGFtRXBHeE0xK0hXS1JBa0EzTWNrUDlRSTFRYnBEcEpueWxFZjlCY2NrWWpIbC9JcG5zV2M0YkJ0OUwyNFB0YWhDc1RLN2FkWXBpTnZaSUF6Y1JLYUFaMktYMlh4cGlrbXlOVXNPZUsySitqM1VYSlZNWXAhZQ==?share_link_id=579818863276"> If you want to detail the relations between components, you can find the flowchart here </a>
 </div>
 
-### 1.4.4 Interface MockUps
+### 1.4.4. Interface MockUps
 
 <a href="https://app.visily.ai/projects/0e49213a-c39d-4771-bf5f-58dce6c42409/boards/1616223/presenter?play-mode=All+screens"> Check here the interactive interface MockUp </a>
 </div>
@@ -333,12 +333,11 @@ To estimate the size and capacity that TikTrack will need to handle, the followi
 
 The domain model represents how the elements of the solution interact within the domain. This model structures communication, reporting, and moderation to ensure smooth platform operation.
 
-A **user** searches for influencers, sends messages, and can generate reports if issues arise.
-A **message** is written by users and received by influencers as part of their interaction.
-An **influencer** receives messages from users and is evaluated by the classification system. 
-The **classification system** determines if a social media profile qualifies as influencer.
-A **report** is created by users to report misclasified influencers, or not interested influencers.
-A **supervisor** reviews reports and can deactivate influencers if necessary.
+A **user** searches for influencers, create messages, and can generate reports if issues arise.
+A **message** is written by users and supervisors, and is received by influencers as part of their interaction.
+An **influencer** has reports by users, is desactivated by supervisors and receives messages. 
+A **report** is created by users to report misclasified influencers, or not interested influencers and is reviewed by supervisors.
+A **supervisor** creates templates messages, reviews reports and can deactivate influencers if necessary.
 
 ## 4.4. System components diagram
 
