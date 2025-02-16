@@ -2,9 +2,8 @@
 On this page you can find certain agreements that were made with the magneto organization for the creation of the TikTrack application.
 ## Evidence
 - [Video meeting #1](https://drive.google.com/file/d/1COix0kH9YGePbjrxqbddnEbvJiPknhG5/view?usp=sharing)
-- Video meeting #2
 
-## Meeting #1 with Miguel Valencia - Magneto Representative
+## Meeting with Miguel Valencia - Magneto Representative
 
 A meeting was held with Magneto's representative, Miguel Valencia, at which the proposed solution to the problem presented was discussed. All the proposed functionalities were accepted, and some agreements were reached on certain of them.
 
@@ -48,4 +47,4 @@ A meeting was held with Magneto's representative, Miguel Valencia, at which the 
   It was confirmed that **Python and Node.js** are used in Magneto’s technology stack.
 
 - **Change of Magneto Representative**:  
-  It was mentioned that the Magneto representative for projects **will change to Cami Herrera**.
+  It was mentioned that the Magneto representative for projects **will change to Camilo Herrera**.
