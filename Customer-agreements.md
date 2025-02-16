@@ -1,7 +1,7 @@
 # Customer Agreements
 On this page you can find certain agreements that were made with the magneto organization for the creation of the TikTrack application.
 ## Evidence
-- [Video meeting #1](https://drive.google.com/file/d/1COix0kH9YGePbjrxqbddnEbvJiPknhG5/view?usp=sharing)
+- [Video meeting](https://drive.google.com/file/d/1COix0kH9YGePbjrxqbddnEbvJiPknhG5/view?usp=sharing)
 
 ## Meeting with Miguel Valencia - Magneto Representative
 
@@ -48,3 +48,5 @@ A meeting was held with Magneto's representative, Miguel Valencia, at which the 
 
 - **Change of Magneto Representative**:  
   It was mentioned that the Magneto representative for projects **will change to Camilo Herrera**.
+
+It's important to clarify that for the sprint, we only had one meeting with our client, but it was sufficient to define all the aspects we needed to know. We tried to schedule another meeting, but Miguel Valencia never responded. Therefore, from now on, we will communicate only with Camilo Herrera (related to future sprints).
