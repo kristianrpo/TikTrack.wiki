@@ -8,7 +8,7 @@ This document summarizes the lessons learned, challenges, and improvements ident
 - **Kristian Restrepo Osorio** - Architect  
 - **Evelyn Zapata Tobón** - Tester  
 
-## 3. General Reflection on Sprint 0
+## 3. General Reflection on Sprint
 Sprint 0 focused on defining the project, roles, target audience, requirements, and architecture. A common understanding of the problem and the proposed solution was achieved, laying a solid foundation for the development of the MVP.
 
 ## 4. What Went Well ✅
