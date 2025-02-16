@@ -89,7 +89,7 @@ I will review the first and second sections. Additionally, I will work with Evel
 Ensuring the first and second sections are aligned for consistency before finalizing the review.
 
 ### Evelyn
-' What did I do?
+- What did I do?
 I worked on the first part of section 3, which included defining the acceptance criteria for my assigned requirements and helping improve some requirements with Paulina.
 - What am I going to do?
 I will finish section 3, including completing the story mapping and adding tasks for each requirement to the backlog. I will also work with Kristian to create the presentation slides.
@@ -111,3 +111,46 @@ I worked on my assigned requirements and collaborated with Evelyn to refine some
 I will work on the second part of section 4 and contribute to creating the system mockup alongside Sebastián.
 - What are the obstacles in my way?
 Making sure that section 4 is fully detailed and ensuring alignment with Sebastián’s work for consistency in the mockup.
+
+#February 15th
+## Evidence
+
+## General description
+The February 15th meeting of the TikTrack software project focused on refining and preparing the delivery corresponding to Sprint 0. During the session, the team adjusted various key aspects of the project to ensure a clear and well-structured presentation to the client and the supervising professor. Work was done on improving prototypes, clarifying user stories, and other essential elements of the delivery.
+
+Additionally, the team conducted a sprint retrospective to evaluate areas for improvement and optimize the workflow for future deliveries. All team members participated in preparing the presentation and refining the delivery, ensuring the final result was as polished as possible.
+
+## Checkpoint
+During the meeting, each team member answered the agile methodology questions:
+
+### Kristian
+- What did I do? 
+I prepared for the presentation and refined the diagrams related to the project architecture.
+- What am I going to do? 
+I plan to work on defining the project architecture and also research and prepare the implementation of the influencer classification system.
+- What are the obstacles in my way? 
+Handling technologies that are not well known to me, such as Next.js, FastAPI, TailwindCSS, Node.js, and React.What are the obstacles in my way? Handling technologies that are not well known to me, such as Next.js, FastAPI, TailwindCSS, Node.js, and React.
+
+###Evelyn
+- What did I do? 
+I prepared for the presentation, ensured that the backlog was in order, and separated user stories by sprint to better structure the planning.
+- What am I going to do? 
+I plan to prepare and start implementing the scrapping functionality.
+- What are the obstacles in my way? 
+Handling technologies that are not well known to me, such as Next.js, FastAPI, TailwindCSS, Node.js, and React.
+
+### Paulina
+- What did I do? 
+I prepared for the presentation and managed the creation and refinement of the user story table.
+- What am I going to do? 
+I plan to prepare and work on the user story that allows users or supervisors to search for an influencer within the TikTrack platform.
+- What are the obstacles in my way? 
+Handling technologies that are not well known to me, such as Next.js, FastAPI, TailwindCSS, Node.js, and React.
+
+###Sebastián
+- What did I do? 
+I prepared for the presentation and made changes to the prototype to better align it with the client's needs.
+- What am I going to do? 
+I plan to prepare and work on the user story related to the login of user and supervisor accounts.
+- What are the obstacles in my way? 
+Handling technologies that are not well known to me, such as Next.js, FastAPI, TailwindCSS, Node.js, and React.
