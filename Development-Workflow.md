@@ -2,19 +2,14 @@
 The project follows a `branch-based workflow`. Each branch represents a specific `user story`, `feature`, `bug fix`, or other code changes. Developers will create separate branches for each task to ensure isolation and maintain clean code.
 
 # Branch Structure
-The main branch contains the `production-ready`, stable code. All merges into the main branch must undergo a `review process`. Each feature or task is developed in its own branch, `named` according to a `predefined convention` (you can see the convention below). Additionally, `commits` made within the branches must follow the established `commit conventions` to ensure clarity and consistency in the project's history.
+The staging branch contains the `production-ready`, stable code. All merges into the staging branch must undergo a `review process`. Each feature or task is developed in its own branch, `named` according to a `predefined convention` (you can see the convention below). Additionally, `commits` made within the branches must follow the established `commit conventions` to ensure clarity and consistency in the project's history.
+
+Once the staging brach is ready to deploy, we merge it into the main branch through the review process.
 
 # Code Review Process
-Before a branch can be merged into the main branch, it must `pass a code review`. A reviewer will ensure that `code guidelines`, `programming rules` and `best practices` are followed. The main branch is `protected`, meaning no direct commits or merges are allowed without review and approval. Once `approved`, the branch is merged into the `main branch`, ensuring a stable and functional codebase.
+Before a branch can be merged into the staging branch, it must `pass a code review`. A reviewer will ensure that `code guidelines`, `programming rules` and `best practices` are followed. The main branch is `protected`, meaning no direct commits or merges are allowed without review and approval. Once `approved`, the branch is merged into the `staging branch`, ensuring a stable and functional codebase.
 
-# Pull Request Template
-All pull requests `(PRs)` must adhere to a standardized PR template, which will appear automatically when creating a new PR. This template includes fields where developers must:
-
-- Provide a clear `description` of the changes made in the PR.
-- Fill out a `checklist` to ensure that the necessary best practices, coding guidelines and other aspects have been followed.
-- Add any `additional information` relevant to the PR, such as references to related issues, or screenshots.
-
-The template ensures consistency in the review process and provides reviewers with the necessary context to evaluate the code changes effectively.
+We need to do the same review process to merge changes from `staging` branch to `main` branch.
 
 # Automated Notifications With P.A.
 To improve the development workflow, As an additional tool to support the review process, a Power Automate workflow has been set up externally. This workflow sends notifications to Microsoft Teams when the following events occur:
