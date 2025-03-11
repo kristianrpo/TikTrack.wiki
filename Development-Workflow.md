@@ -19,6 +19,14 @@ These notifications are sent to the inbox of the reviewer's, ensuring that revie
 <div align="center">
 <img src= "https://i.imgur.com/YCaBt36.png" width = "800px" />
 </div>
+<div align="center">
+<img src= "https://github.com/user-attachments/assets/d723f07a-9bf8-46cc-9a73-e02681f29070" width = "800px" />
+</div>
+<div align="center">
+
+[If you want to download the flow, you can find it here](https://drive.google.com/file/d/1UHcKsUW0Kj09UZMfmoKe4JJCMBgPREK1/view?usp=sharing)
+
+</div>
 
 
 
