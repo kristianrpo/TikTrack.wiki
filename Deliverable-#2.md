@@ -9,6 +9,7 @@
 ### 8.1. Naming
 ### 8.2. Style guidelines -  Static code analyzers
 Our project uses different **linters and formatters** depending on the technology stack. Below is a brief summary of the tools implemented in each part of the project. For detailed information and references, please refer to the [Style guidelines](https://github.com/kristianrpo/TikTrack/wiki/Style-guidelines) full documentation.
+
 #### 8.2.1. **TikTrack (Next.js)**
 - **Linter: ESLint** (configured with Next.js defaults, Airbnb style guide, and JavaScript Standard Style)
   - Detects issues such as unused variables, incorrect syntax, and accessibility best practices.
@@ -23,16 +24,21 @@ Our project uses different **linters and formatters** depending on the technolog
   - Strictly enforces Python formatting rules.
   - Automatically reformats code for consistency.
   - Execution: `black .`
+- **Linter: Ruff** (fast and modern linter for Python)
+  - Detects potential errors, unused imports, and style inconsistencies.
+  - Offers both linting and optional code formatting.
+  - Follows conventions from `PEP 8`, `PEP 257`, and `PEP 484` (type hints), along with common Python best practices.
+  - Execution: `ruff check .`
+  - To auto-format: `ruff format .`
 
 For more details and reference links, visit the [Style guidelines](https://github.com/kristianrpo/TikTrack/wiki/Style-guidelines) page.
 
 #### 8.2.3. **Why We Chose These Formatters**
 We selected these linters and formatters to ensure **code quality, consistency, and maintainability** across our projects. Each tool was chosen based on:
-- **Industry standards and best practices**: ESLint follows JavaScript standards, Prettier enforces widely accepted formatting rules, and Black adheres to PEP 8 for Python.
-- **Automation and efficiency**: Prettier and Black allow automatic formatting, reducing the cognitive load on developers and maintaining a uniform style.
+- **Industry standards and best practices**: ESLint follows JavaScript standards, Prettier enforces widely accepted formatting rules, and Black adheres to PEP 8 for Python. Ruff extends this with additional static analysis capabilities.
+- **Automation and efficiency**: Prettier and Black allow automatic formatting, reducing the cognitive load on developers and maintaining a uniform style, while Ruff offers fast linting and optional formatting in a single tool.
 - **Improved collaboration**: Consistent formatting and linting help developers work together without unnecessary code style disputes.
-- **Error prevention**: ESLint helps detect and prevent bugs early, enforcing coding best practices in our Next.js project.
-
+- **Error prevention**: ESLint helps detect and prevent bugs early, enforcing coding best practices in our Next.js project. Ruff enhances Python code quality with fast and accurate linting, detecting deeper issues such as unused variables, type errors, and performance concerns.
 
 ### 8.3. Programming rules
 ### 8.4. Branching, commits convention and development workflow
