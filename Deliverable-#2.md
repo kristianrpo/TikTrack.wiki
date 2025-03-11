@@ -1,4 +1,4 @@
-# 1. Update of the architecture proposed in the previous sprint.
+# 1. Update of the architecture proposed in the previous sprint
 # 2. Backlog
 # 3. Sprint ceremonies
 # 4. Business Plan (first version)
