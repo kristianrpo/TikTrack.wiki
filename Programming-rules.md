@@ -111,5 +111,3 @@ The project follows a structured architecture in Python.
 
 #### Utils Layer
 - Stores general utility functions and helpers for the application.
-
-By following these structured layers, the Influencer Management System maintains scalability, maintainability, and clear separation of concerns.
