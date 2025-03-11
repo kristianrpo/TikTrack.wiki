@@ -14,7 +14,6 @@ This section describes the recommended naming conventions in both **TypeScript (
 
 **camelCase**
 
-**Used for:**
 - Variables and functions.
 
 **Example:**
@@ -25,7 +24,6 @@ function getAge() { /* ... */ }
 
 **PascalCase**
 
-**Used for:**
 - Classes and interfaces.
 - Types and enumerations.
 
@@ -40,7 +38,6 @@ enum Status { Active, Inactive, Pending }
 
 **UPPER_CASE (Snake Case)**
 
-**Used for:**
 - Global constants.
 
 **Example:**
@@ -52,7 +49,6 @@ const MAX_TIME = 30;
 
 **snake_case**
 
-**Used for:**
 - Variables and functions.
 
 **Example:**
@@ -64,7 +60,6 @@ def get_age():
 
 ** PascalCase **
 
-**Used for:**
 - Class names.
 
 **Example:**
@@ -75,7 +70,6 @@ class User:
 
 ** UPPER_SNAKE_CASE **
 
-**Used for:**
 - Global constants.
 
 **Example:**
