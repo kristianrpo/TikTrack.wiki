@@ -46,7 +46,7 @@ const MAX_TIME = 30;
 ```
 
 
-#### References
+#### 8.1.4. References
 - [TypeScript Naming Conventions - Andreea Anichiti](https://gist.github.com/anichitiandreea/e1d466022d772ea22db56399a7af576b)
 
 
