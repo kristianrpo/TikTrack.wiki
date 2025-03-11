@@ -68,7 +68,7 @@ class User:
     pass
 ```
 
-** UPPER_SNAKE_CASE **
+**UPPER_SNAKE_CASE**
 
 - Global constants.
 
