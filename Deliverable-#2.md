@@ -6,7 +6,7 @@
 # 6. Test cases
 # 7. Bug report
 # 8. Checklist software quality
-### 8.1 Naming
+### 8.1. Naming
 ### 8.2. Style guidelines -  Static code analyzers
 Our project uses different **linters and formatters** depending on the technology stack. Below is a brief summary of the tools implemented in each part of the project. For detailed information and references, please refer to the [Style guidelines](https://github.com/kristianrpo/TikTrack/wiki/Style-guidelines) full documentation.
 #### 8.2.1. **TikTrack (Next.js)**
