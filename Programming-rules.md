@@ -70,7 +70,7 @@ The project follows Clean Architecture in Next.js.
 
 ---
 
-## Influencer Management Application (Python)
+## Influencer Management System (FastAPI)
 
 ### Architecture
 The project follows a structured architecture in Python.
@@ -112,4 +112,4 @@ The project follows a structured architecture in Python.
 #### Utils Layer
 - Stores general utility functions and helpers for the application.
 
-By following these structured layers, the Influencer Management Application maintains scalability, maintainability, and clear separation of concerns.
+By following these structured layers, the Influencer Management System maintains scalability, maintainability, and clear separation of concerns.
