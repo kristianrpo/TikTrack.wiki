@@ -87,22 +87,39 @@ We selected these linters and formatters to ensure **code quality, consistency, 
 - **Improved collaboration**: Consistent formatting and linting help developers work together without unnecessary code style disputes.
 - **Error prevention**: ESLint helps detect and prevent bugs early, enforcing coding best practices in our Next.js project. Ruff enhances Python code quality with fast and accurate linting, detecting deeper issues such as unused variables, type errors, and performance concerns.
 
-### 8.3. Programming rules
-This project follows Clean Architecture in Next.js, ensuring a structured, maintainable, and scalable codebase. Below is a high-level overview of the key principles:
+### 8.3. Programming Rules
+
+This project follows Clean Architecture in both **Next.js (TikTrack Application)** and **Python (Influencer Management Application)**, ensuring a structured, maintainable, and scalable codebase. Below is a high-level overview of the key principles for each application.
 
 #### 8.3.1. Core Principles
-- **TypeScript Best Practices**: Follows naming conventions and avoids `any`. Types must be explicitly defined for all variables, function parameters, and return values.
-- **Class-Based Methodology**: Use cases, controllers, utilities, and entities are structured as classes.
-- **Encapsulation**: Use getters and setters instead of direct attribute access.
+- **TikTrack Application (Next.js)**
+  - **TypeScript Best Practices**: Follows naming conventions and avoids `any`. Types must be explicitly defined for all variables, function parameters, and return values.
+  - **Class-Based Methodology**: Use cases, controllers, utilities, and entities are structured as classes.
+  - **Encapsulation**: Use getters and setters instead of direct attribute access.
+
+- **Influencer Management Application (Python)**
+  - **Python Best Practices**: Follows [PEP 8](https://peps.python.org/pep-0008/) naming conventions.
+  - **Structured Layers**: Clear separation between database, routes, schemas, services, use cases, and utilities.
+  - **Minimal Dependency**: Schemas and use cases should not have unnecessary dependencies on other layers.
 
 #### 8.3.2. Architecture Layers
-- **Application**: Implements use cases, which interact only with repository and service interfaces, not directly with the database.
-- **Domain**: Defines entities, which are independent and contain their attributes, getters, setters, and methods.
-- **Infrastructure**: Handles database connections, schemas, and concrete implementations of repositories and services.
-- **Interface Adapters**: Contains controllers that handle requests, invoke use cases, and return structured responses.
-- **Shared**: Stores utility functions and reusable helper classes.
 
-#### 8.3.3. Frontend Structure
+- **TikTrack Application (Next.js)**
+  - **Application**: Implements use cases, which interact only with repository and service interfaces, not directly with the database.
+  - **Domain**: Defines entities, which are independent and contain their attributes, getters, setters, and methods.
+  - **Infrastructure**: Handles database connections, schemas, and concrete implementations of repositories and services.
+  - **Interface Adapters**: Contains controllers that handle requests, invoke use cases, and return structured responses.
+  - **Shared**: Stores utility functions and reusable helper classes.
+
+- **Influencer Management Application (Python)**
+  - **Databases**: Manages Redis and JSON storage.
+  - **Routes**: Defines API endpoints that delegate execution to use cases.
+  - **Schemas**: Defines application models (e.g., Influencers) with no dependencies.
+  - **Services**: Manages external service integrations.
+  - **Use Cases**: Handles business logic and database interactions.
+  - **Utils**: Stores general helper functions.
+
+#### 8.3.3. Frontend Structure (TikTrack Application - Next.js)
 - Pages are in `/app`, using internationalization for dynamic text.
 - Controllers fetch and return data; pages only render this data.
 - Business logic must not reside in frontend pages.
