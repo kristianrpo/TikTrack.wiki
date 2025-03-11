@@ -1,4 +1,4 @@
-## Linters and Code Formatting in Our Project
+## Linters and Code Formatting
 
 Our project is divided into two parts, and the linters used for static code analysis differ between them. Below, you will find details on how we have implemented linters and formatters in each part of our project.
 
