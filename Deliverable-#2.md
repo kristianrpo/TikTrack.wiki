@@ -208,7 +208,7 @@ Our branch workflow is based on three main levels:
 3. **Development branches** → Used to implement new features, bug fixes, or other improvements.
 
 #### 8.4.5. **Integration Process**
-- All development is done in individual branches (`feature/`, `fix/`, `refactor/`, etc.).
+- All development is done in individual branches (`feat/`, `fix/`, `refactor/`, etc.).
 - These branches are progressively merged into `staging`, where testing occurs.
 - Once a stable version is achieved, `staging` is merged into `main` for production deployment.
 
