@@ -28,7 +28,12 @@ Our project uses different **linters and formatters** depending on the technolog
 
 For more details and reference links, visit the [Style guidelines](https://github.com/kristianrpo/TikTrack/wiki/Style-guidelines) page.
 
-
+#### 8.2.2.3. **Why We Chose These Formatters**
+We selected these linters and formatters to ensure **code quality, consistency, and maintainability** across our projects. Each tool was chosen based on:
+- **Industry standards and best practices**: ESLint follows JavaScript standards, Prettier enforces widely accepted formatting rules, and Black adheres to PEP 8 for Python.
+- **Automation and efficiency**: Prettier and Black allow automatic formatting, reducing the cognitive load on developers and maintaining a uniform style.
+- **Improved collaboration**: Consistent formatting and linting help developers work together without unnecessary code style disputes.
+- **Error prevention**: ESLint helps detect and prevent bugs early, enforcing coding best practices in our Next.js project.
 
 
 ### 8.2.3. Programming rules
