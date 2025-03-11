@@ -4,10 +4,10 @@ The project follows a `branch-based workflow`. Each branch represents a specific
 # Branch Structure
 The staging branch contains the `production-ready`, stable code. All merges into the staging branch must undergo a `review process`. Each feature or task is developed in its own branch, `named` according to a `predefined convention` (you can see the convention below). Additionally, `commits` made within the branches must follow the established `commit conventions` to ensure clarity and consistency in the project's history.
 
-Once the staging brach is ready to deploy, we merge it into the main branch through the review process.
+Once the staging branch is ready to deploy, we merge it into the main branch through the review process.
 
 # Code Review Process
-Before a branch can be merged into the staging branch, it must `pass a code review`. A reviewer will ensure that `code guidelines`, `programming rules` and `best practices` are followed. The main branch is `protected`, meaning no direct commits or merges are allowed without review and approval. Once `approved`, the branch is merged into the `staging branch`, ensuring a stable and functional codebase.
+Before a branch can be merged into the staging branch, it must `pass a code review`. A reviewer will ensure that `code guidelines`, `programming rules` and `best practices` are followed. The staging branch is `protected`, meaning no direct commits or merges are allowed without review and approval. Once `approved`, the branch is merged into the `staging branch`, ensuring a stable and functional codebase.
 
 We need to do the same review process to merge changes from `staging` branch to `main` branch.
 
