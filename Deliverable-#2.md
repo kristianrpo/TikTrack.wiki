@@ -6,3 +6,9 @@
 # 6. Test cases
 # 7. Bug report
 # 8. Checklist software quality
+## 8.1. Static code analyzers
+## 8.2. Standards
+### 8.2.1 Naming
+### 8.2.2 Logical architecture
+### 8.2.3 Branching and development workflow
+
