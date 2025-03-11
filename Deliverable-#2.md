@@ -9,9 +9,9 @@
 ### 8.1. Naming
 This section describes the recommended naming conventions in TypeScript to ensure consistency and code readability.
 
-#### camelCase
+#### 8.1.1. camelCase
 
-##### Used for:
+**Used for:**
 - Variables and functions.
 
 **Example:**
@@ -20,9 +20,9 @@ let fullName = "John Doe";
 function getAge() { /* ... */ }
 ```
 
-#### PascalCase
+#### 8.1.2. PascalCase
 
-##### Used for:
+**Used for:**
 - Classes and interfaces.
 - Types and enumerations.
 
@@ -35,9 +35,9 @@ type Coordinate = { x: number; y: number; };
 enum Status { Active, Inactive, Pending }
 ```
 
-#### UPPER_CASE (Snake Case)
+#### 8.1.3. UPPER_CASE (Snake Case)
 
-##### Used for:
+**Used for:**
 - Global constants.
 
 **Example:**
