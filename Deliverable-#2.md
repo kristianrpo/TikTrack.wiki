@@ -107,7 +107,7 @@ This project follows Clean Architecture in Next.js, ensuring a structured, maint
 - Controllers fetch and return data; pages only render this data.
 - Business logic must not reside in frontend pages.
 
-For a detailed breakdown of each rule and its implementation, refer to the full [Programming Rules]() document.
+For a detailed breakdown of each rule and its implementation, refer to the full [Programming Rules](https://github.com/kristianrpo/TikTrack/wiki/Programming-rules) document.
 
 
 
