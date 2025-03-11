@@ -7,6 +7,53 @@
 # 7. Bug report
 # 8. Checklist software quality
 ### 8.1. Naming
+This section describes the recommended naming conventions in TypeScript to ensure consistency and code readability.
+
+#### camelCase
+
+##### Used for:
+- Variables and functions.
+
+**Example:**
+```typescript
+let fullName = "John Doe";
+function getAge() { /* ... */ }
+```
+
+#### PascalCase
+
+##### Used for:
+- Classes and interfaces.
+- Types and enumerations.
+
+**Example:**
+```typescript
+class User { /* ... */ }
+interface Service { /* ... */ }
+
+type Coordinate = { x: number; y: number; };
+enum Status { Active, Inactive, Pending }
+```
+
+#### UPPER_CASE (Snake Case)
+
+##### Used for:
+- Global constants.
+
+**Example:**
+```typescript
+const MAX_TIME = 30;
+```
+
+
+#### References
+- [TypeScript Naming Conventions - Andreea Anichiti](https://gist.github.com/anichitiandreea/e1d466022d772ea22db56399a7af576b)
+
+
+
+
+
+
 ### 8.2. Style guidelines -  Static code analyzers
 Our project uses different **linters and formatters** depending on the technology stack. Below is a brief summary of the tools implemented in each part of the project. For detailed information and references, please refer to the [Style guidelines](https://github.com/kristianrpo/TikTrack/wiki/Style-guidelines) full documentation.
 
