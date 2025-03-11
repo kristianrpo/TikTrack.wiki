@@ -10,5 +10,6 @@
 ## 8.2. Standards
 ### 8.2.1. Naming
 ### 8.2.2. Style guidelines
-### 8.2.3. Branching, commits convention and development workflow
+### 8.2.3. Programming rules
+### 8.2.4. Branching, commits convention and development workflow
 
