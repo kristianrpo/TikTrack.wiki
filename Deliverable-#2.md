@@ -7,10 +7,12 @@
 # 7. Bug report
 # 8. Checklist software quality
 ### 8.1. Naming
-This section describes the recommended naming conventions in TypeScript to ensure consistency and code readability.
 
-#### 8.1.1. camelCase
+This section describes the recommended naming conventions in both **TypeScript (TikTrack Application)** and **Python (Influencer Management Application)** to ensure consistency and code readability.
 
+#### 8.1.1. TypeScript Naming Conventions (TikTrack Application)
+
+##### camelCase
 **Used for:**
 - Variables and functions.
 
@@ -20,8 +22,7 @@ let fullName = "John Doe";
 function getAge() { /* ... */ }
 ```
 
-#### 8.1.2. PascalCase
-
+##### PascalCase
 **Used for:**
 - Classes and interfaces.
 - Types and enumerations.
@@ -35,8 +36,7 @@ type Coordinate = { x: number; y: number; };
 enum Status { Active, Inactive, Pending }
 ```
 
-#### 8.1.3. UPPER_CASE (Snake Case)
-
+##### UPPER_CASE (Snake Case)
 **Used for:**
 - Global constants.
 
@@ -45,10 +45,45 @@ enum Status { Active, Inactive, Pending }
 const MAX_TIME = 30;
 ```
 
+#### 8.1.2. Python Naming Conventions (Influencer Management Application)
+
+##### snake_case
+**Used for:**
+- Variables and functions.
+
+**Example:**
+```python
+full_name = "John Doe"
+def get_age():
+    pass
+```
+
+##### PascalCase
+**Used for:**
+- Class names.
+
+**Example:**
+```python
+class User:
+    pass
+```
+
+##### UPPER_SNAKE_CASE
+**Used for:**
+- Global constants.
+
+**Example:**
+```python
+MAX_TIME = 30
+```
+
+Following these naming conventions ensures clarity, maintainability, and adherence to best practices in both projects.
+
+
 
 #### 8.1.4. References
 - [TypeScript Naming Conventions - Andreea Anichiti](https://gist.github.com/anichitiandreea/e1d466022d772ea22db56399a7af576b)
-
+- [PEP 8 – Style Guide for Python Code](https://peps.python.org/pep-0008/)
 
 
 
