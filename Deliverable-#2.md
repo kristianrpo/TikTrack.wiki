@@ -13,6 +13,7 @@ This section describes the recommended naming conventions in both **TypeScript (
 #### 8.1.1. TypeScript Naming Conventions (TikTrack Application)
 
 **camelCase**
+
 **Used for:**
 - Variables and functions.
 
@@ -23,6 +24,7 @@ function getAge() { /* ... */ }
 ```
 
 **PascalCase**
+
 **Used for:**
 - Classes and interfaces.
 - Types and enumerations.
@@ -37,6 +39,7 @@ enum Status { Active, Inactive, Pending }
 ```
 
 **UPPER_CASE (Snake Case)**
+
 **Used for:**
 - Global constants.
 
@@ -48,6 +51,7 @@ const MAX_TIME = 30;
 #### 8.1.2. Python Naming Conventions (Influencer Management Application)
 
 **snake_case**
+
 **Used for:**
 - Variables and functions.
 
@@ -59,6 +63,7 @@ def get_age():
 ```
 
 ** PascalCase **
+
 **Used for:**
 - Class names.
 
@@ -69,6 +74,7 @@ class User:
 ```
 
 ** UPPER_SNAKE_CASE **
+
 **Used for:**
 - Global constants.
 
