@@ -6,12 +6,10 @@
 # 6. Test cases
 # 7. Bug report
 # 8. Checklist software quality
-## 8.1. Static code analyzers
-## 8.2. Standards
-### 8.2.1. Naming
-### 8.2.2. Style guidelines
+### 8.1 Naming
+### 8.2. Style guidelines -  Static code analyzers
 Our project uses different **linters and formatters** depending on the technology stack. Below is a brief summary of the tools implemented in each part of the project. For detailed information and references, please refer to the [Style guidelines](https://github.com/kristianrpo/TikTrack/wiki/Style-guidelines) full documentation.
-#### 8.2.2.1. **TikTrack (Next.js) Implementation**
+#### 8.2.1. **TikTrack (Next.js)**
 - **Linter: ESLint** (configured with Next.js defaults, Airbnb style guide, and JavaScript Standard Style)
   - Detects issues such as unused variables, incorrect syntax, and accessibility best practices.
   - Provides warnings but does not auto-correct issues.
@@ -20,7 +18,7 @@ Our project uses different **linters and formatters** depending on the technolog
   - Automatically formats code for indentation, spacing, line wrapping, and quotes.
   - Execution: `npm run format`
 
-#### 8.2.2.2. **Influencers Management System (Fast API) Implementation**
+#### 8.2.2. **Influencers Management System (Fast API)**
 - **Formatter: Black** (follows PEP 8 and PEP 257)
   - Strictly enforces Python formatting rules.
   - Automatically reformats code for consistency.
@@ -28,7 +26,7 @@ Our project uses different **linters and formatters** depending on the technolog
 
 For more details and reference links, visit the [Style guidelines](https://github.com/kristianrpo/TikTrack/wiki/Style-guidelines) page.
 
-#### 8.2.2.3. **Why We Chose These Formatters**
+#### 8.2.3. **Why We Chose These Formatters**
 We selected these linters and formatters to ensure **code quality, consistency, and maintainability** across our projects. Each tool was chosen based on:
 - **Industry standards and best practices**: ESLint follows JavaScript standards, Prettier enforces widely accepted formatting rules, and Black adheres to PEP 8 for Python.
 - **Automation and efficiency**: Prettier and Black allow automatic formatting, reducing the cognitive load on developers and maintaining a uniform style.
@@ -36,11 +34,11 @@ We selected these linters and formatters to ensure **code quality, consistency, 
 - **Error prevention**: ESLint helps detect and prevent bugs early, enforcing coding best practices in our Next.js project.
 
 
-### 8.2.3. Programming rules
-### 8.2.4. Branching, commits convention and development workflow
+### 8.3. Programming rules
+### 8.4. Branching, commits convention and development workflow
 In our development workflow, we follow **branch-based workflow** and the **conventional naming strategy** for both branches and commits. This approach helps maintain code organization and improves the traceability of changes in the repository.
 
-#### 8.2.4.1. **Branch Naming**
+#### 8.4.1. **Branch Naming**
 Proper branch naming is essential to easily identify its purpose. The naming structure is based on the **type of work being performed** (e.g., `feat`, `fix`, `refactor`), followed by a brief description indicating its function.
 
 **Format:**  
@@ -55,7 +53,7 @@ refactor/database-structure
 ```
 For more details on branch naming, refer to the [development workflow](https://github.com/kristianrpo/TikTrack/wiki/Development-Workflow) section in this wiki.
 
-#### 8.2.4.2. **Commit Naming**
+#### 8.4.2. **Commit Naming**
 We follow the **conventional commits** standard, which provides clear rules for naming commits, making it easier to navigate the repository history. The structure follows the same pattern as branch naming:
 
 **Format:**  
@@ -70,17 +68,17 @@ refactor: update database structure
 ```
 For more information on how to apply this convention, refer to the [development workflow](https://github.com/kristianrpo/TikTrack/wiki/Development-Workflow) section.
 
-#### 8.2.4.3. **Justification for This Strategy**
+#### 8.4.3. **Justification for This Strategy**
 We chose this methodology because our current stakeholder, **Magneto**, follows this strategy as a best practice for remote repositories. Additionally, it is an easy-to-adopt and widely used industry standard. This convention was previously implemented in projects within the innovation area, reinforcing its efficiency and consistency within the team.
 
-#### 8.2.4.4. **Branch Workflow and Merge Rules**
+#### 8.4.4. **Branch Workflow and Merge Rules**
 Our branch workflow is based on three main levels:
 
 1. **`main`** → Production branch.
 2. **`staging`** → Pre-production branch where changes are tested before release.
 3. **Development branches** → Used to implement new features, bug fixes, or other improvements.
 
-#### 8.2.4.5. **Integration Process**
+#### 8.4.5. **Integration Process**
 - All development is done in individual branches (`feature/`, `fix/`, `refactor/`, etc.).
 - These branches are progressively merged into `staging`, where testing occurs.
 - Once a stable version is achieved, `staging` is merged into `main` for production deployment.
