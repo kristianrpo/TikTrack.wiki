@@ -20,7 +20,7 @@ Our project uses different **linters and formatters** depending on the technolog
   - Automatically formats code for indentation, spacing, line wrapping, and quotes.
   - Execution: `npm run format`
 
-#### 8.2.2.2. **Influencers Management System (Python) Implementation**
+#### 8.2.2.2. **Influencers Management System (Fast API) Implementation**
 - **Formatter: Black** (follows PEP 8 and PEP 257)
   - Strictly enforces Python formatting rules.
   - Automatically reformats code for consistency.
