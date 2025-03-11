@@ -10,6 +10,27 @@
 ## 8.2. Standards
 ### 8.2.1. Naming
 ### 8.2.2. Style guidelines
+Our project uses different **linters and formatters** depending on the technology stack. Below is a brief summary of the tools implemented in each part of the project. For detailed information and references, please refer to the [Style guidelines](https://github.com/kristianrpo/TikTrack/wiki/Style-guidelines) full documentation.
+#### 8.2.2.1. **TikTrack (Next.js) Implementation**
+- **Linter: ESLint** (configured with Next.js defaults, Airbnb style guide, and JavaScript Standard Style)
+  - Detects issues such as unused variables, incorrect syntax, and accessibility best practices.
+  - Provides warnings but does not auto-correct issues.
+  - Execution: `npm run lint`
+- **Formatter: Prettier** (follows Airbnb, StandardJS, and Prettier's default styles)
+  - Automatically formats code for indentation, spacing, line wrapping, and quotes.
+  - Execution: `npm run format`
+
+#### 8.2.2.2. **Influencers Management System (Python) Implementation**
+- **Formatter: Black** (follows PEP 8 and PEP 257)
+  - Strictly enforces Python formatting rules.
+  - Automatically reformats code for consistency.
+  - Execution: `black .`
+
+For more details and reference links, visit the [Style guidelines](https://github.com/kristianrpo/TikTrack/wiki/Style-guidelines) page.
+
+
+
+
 ### 8.2.3. Programming rules
 ### 8.2.4. Branching, commits convention and development workflow
 In our development workflow, we follow **branch-based workflow** and the **conventional naming strategy** for both branches and commits. This approach helps maintain code organization and improves the traceability of changes in the repository.
@@ -63,7 +84,7 @@ This workflow aligns with **Magneto’s** structure, where `staging` functions a
 
 In addition, a review process was defined, an automation was created with power automate to notify reviewers what to review and some other aspects of these standards were detailed. If you want you can find this on the [development workflow](https://github.com/kristianrpo/TikTrack/wiki/Development-Workflow) page. 
 
-Here, you can find some referents of this strategy:
+In the detailed page, you can find some references, and here you can find others related to this strategy:
 - [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
 - [Branching and Commits Practices](https://medium.com/@shinjithkanhangad/git-good-best-practices-for-branch-naming-and-commit-messages-a903b9f08d68)
 
