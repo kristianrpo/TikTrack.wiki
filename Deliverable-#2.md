@@ -90,19 +90,19 @@ We selected these linters and formatters to ensure **code quality, consistency, 
 ### 8.3. Programming rules
 This project follows Clean Architecture in Next.js, ensuring a structured, maintainable, and scalable codebase. Below is a high-level overview of the key principles:
 
-#### Core Principles
+#### 8.3.1. Core Principles
 - **TypeScript Best Practices**: Follows naming conventions and avoids `any`. Types must be explicitly defined for all variables, function parameters, and return values.
 - **Class-Based Methodology**: Use cases, controllers, utilities, and entities are structured as classes.
 - **Encapsulation**: Use getters and setters instead of direct attribute access.
 
-#### Architecture Layers
+#### 8.3.2. Architecture Layers
 - **Application**: Implements use cases, which interact only with repository and service interfaces, not directly with the database.
 - **Domain**: Defines entities, which are independent and contain their attributes, getters, setters, and methods.
 - **Infrastructure**: Handles database connections, schemas, and concrete implementations of repositories and services.
 - **Interface Adapters**: Contains controllers that handle requests, invoke use cases, and return structured responses.
 - **Shared**: Stores utility functions and reusable helper classes.
 
-#### Frontend Structure
+#### 8.3.3. Frontend Structure
 - Pages are in `/app`, using internationalization for dynamic text.
 - Controllers fetch and return data; pages only render this data.
 - Business logic must not reside in frontend pages.
