@@ -2,8 +2,46 @@
 # 2. Backlog
 # 3. Sprint ceremonies
 # 4. Business Plan (first version)
-# 5. Usability test
+# 5. Usability Test  
+
+
 # 6. Test cases
+## **Functional Test Case: Viewing Influencer Details**  
+
+### **Test Case ID:** TC-001  
+
+### **Title:** Verify that influencer details are displayed correctly.  
+
+### **Preconditions:**  
+- The user must be logged into the application.  
+- The influencer must have a valid profile with data.  
+- The user must navigate to the influencer's detail page.  
+
+### **Test Steps:**  
+1. Open the application and log in.  
+2. Search for an influencer and navigate to their detail page.  
+3. Wait for the page to load.  
+4. Verify that the following details are displayed:  
+   - Username  
+   - Profile name  
+   - Profile picture  
+   - Bio/Description  
+   - Followers count  
+   - Engagement visualization rate  
+   - Average likes, comments, shares, and saves (based on the last 20 posts).  
+
+### **Expected Result:**  
+All influencer details mentioned above should be correctly displayed.  
+
+### **Actual Result:**  
+✅ The test was successfully executed. The influencer details were displayed as expected without any issues.  
+
+### **Status:**  
+✅ **Pass**  
+
+### **Evidences:**  
+<img src="https://github.com/user-attachments/assets/02019c24-9cfe-4a04-a3e3-e6f47298efe3" width="300"/>
+
 # 7. Bug report
 # 8. Checklist software quality
 ### 8.1. Naming
