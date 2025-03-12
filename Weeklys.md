@@ -112,7 +112,7 @@ I will work on the second part of section 4 and contribute to creating the syste
 - What are the obstacles in my way?
 Making sure that section 4 is fully detailed and ensuring alignment with Sebastián’s work for consistency in the mockup.
 
-#February 15th
+# February 15th
 ## Evidence
 
 |![image](https://github.com/user-attachments/assets/69c1b113-d3ba-4757-89d3-9d467a9489b4)|
