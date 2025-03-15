@@ -1,4 +1,25 @@
 # 1. Update of the architecture proposed in the previous sprint
+Given the concrete implementation of the functionalities of the release, there were certain changes with respect to the architecture/diagrams of the previous release. Here you can find the complete updated diagrams.
+## 1.1. Context Diagram
+<div align="center">
+<img src = "https://github.com/user-attachments/assets/2e8b04df-8b30-4190-b41f-729fb30e4991" alt= "Context Diagram"  width=1000/>
+<br/>
+<a href = "https://miro.com/app/board/uXjVIQ2tw6I=/"> If you want to see the chart with better quality, you can click here</a>
+</div>
+
+## 1.2. Flowchart Influencers Management System
+<div align="center">
+<img src = "https://github.com/user-attachments/assets/0aff90a1-bd7c-47d3-9bbd-965c72673010" alt= "Context Diagram"/ width=1000>
+</div>
+<div align="center">
+<img src = "https://github.com/user-attachments/assets/35370f7f-a7c6-4f63-8f73-ee9a787c6e22" alt= "Context Diagram"  width=1000/>
+</div>
+<div align="center">
+<img src = "https://github.com/user-attachments/assets/d7516725-5699-4326-895b-5601bdfc4228" alt= "Context Diagram"  width=1000/>
+<br/>
+<a href = "https://miro.com/app/board/uXjVIQ2tw6I=/"> If you want to see the chart with better quality, you can click here</a>
+</div>
+
 # 2. Backlog
 # 3. Sprint ceremonies
 # 4. Business Plan (first version)
