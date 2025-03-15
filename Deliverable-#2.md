@@ -70,9 +70,9 @@ Evaluate the user experience in the **TikTrack** platform, ensuring that the int
 ## **Test Execution Evidence**  
 Attached is evidence of the test execution, including form results and test session notes:  
 
-- [https://forms.office.com/r/UfKg6iCVpD]  
-- [https://eafit-my.sharepoint.com/:x:/g/personal/asjimenezm_eafit_edu_co/Ecp9ynSand5Dhn6LbF272RMBKjUe6MiNdeBHnnZSi-mm3g?e=7bZXfr]  
-- [https://eafit-my.sharepoint.com/:v:/g/personal/asjimenezm_eafit_edu_co/ETBKMBpbJ2lFkd32GLE8vfIBGeK2kq3zv7mi95_Fa0Sk9w?e=Lf5jqe&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D]  
+- <a href="https://forms.office.com/r/UfKg6iCVpD">Survey conducted</a>  
+- <a href="https://eafit-my.sharepoint.com/:x:/g/personal/asjimenezm_eafit_edu_co/Ecp9ynSand5Dhn6LbF272RMBKjUe6MiNdeBHnnZSi-mm3g?e=7bZXfr">Survey results</a>  
+- <a href="https://eafit-my.sharepoint.com/:v:/g/personal/asjimenezm_eafit_edu_co/ETBKMBpbJ2lFkd32GLE8vfIBGeK2kq3zv7mi95_Fa0Sk9w?e=Lf5jqe&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Evidence of completion of the test</a>
 
 ## **Action Plan**  
 
