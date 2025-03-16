@@ -57,3 +57,60 @@ Sprint 0 focused on defining the project, roles, target audience, requirements, 
 
 ## 8. Conclusion
 Sprint 0 successfully established a strong foundation for TikTrack. The identified improvements will be implemented in the next sprint to optimize team efficiency and project execution.
+
+
+# Sprint 1
+
+## **1. Retrospective Objective**
+This document summarizes the lessons learned, challenges, and improvements identified during **Sprint 1** of the **TikTrack project**. The ceremony took place on **14/03/2025**.
+
+## **2. Participants**
+- **Paulina Cerón Mancipe** - Scrum Master  
+- **Sebastian Jimenez Mercado** - Product Designer  
+- **Kristian Restrepo Osorio** - Architect  
+- **Evelyn Zapata Tobón** - Tester  
+
+## **3. General Reflection on Sprint**
+Sprint 1 focused on developing the core functionalities of **TikTrack**, resulting in a **Minimum Viable Product (MVP)** with essential features implemented. The team successfully merged individual contributions without major conflicts, but improvements in communication, time management, and adherence to development guidelines are needed to optimize future sprints.
+
+## **4. What Went Well**
+- **Successful implementation of core features** – The majority of the planned **user stories** for the sprint were completed, leading to a functional **MVP**.  
+- **Smooth integration of team contributions** – Merging functionalities was done without major issues, demonstrating **good coordination** in code management.  
+- **User-friendly and intuitive interfaces** – The **UI/UX** was well received, ensuring an easy-to-use platform.  
+- **Efficient task execution within time constraints** – Despite some challenges, the team delivered most of the planned features on time.  
+
+## **5. Areas for Improvement**
+- **Communication within the team** – Some members did not clearly communicate the challenges they faced, leading to last-minute rushes.  
+- **Time management** – Some functionalities were left incomplete, highlighting the need for **better task prioritization and estimation**.  
+- **Consistency in coding standards** – Some team members made mistakes related to **naming conventions, coding guidelines, and development flow**, requiring additional rework.  
+- **Improving user experience (UX) in certain areas** – Specifically, **the user profile section** needs refinement for better usability.  
+
+## **6. Feedback from Each Member**
+
+### **Kristian Restrepo Osorio (Architect)**
+- **Positive:** Most user stories were completed, and functionality was successfully merged.  
+- **To Improve:** Communication within the team should be more transparent to avoid last-minute issues.  
+- **Comments:**  
+  _"It is necessary for each team member to communicate challenges early to ensure we assist each other and avoid last-minute delays. Additionally, everyone should carefully follow coding guidelines to minimize unnecessary revisions."_  
+
+### **Anderson Sebastian Jimenez Mercado (Product Designer)**
+- **Positive:** A well-designed **MVP** with an **intuitive UI/UX** was delivered.  
+- **To Improve:** The user experience in **the profile section** needs to be improved, and unfinished functionalities must be completed.  
+- **Comments:**  
+  _"Good balance between time and execution, but improvements in UX are needed, particularly in the user profile. Also, we need better time estimation for remaining tasks."_  
+
+### **Evelyn Alejandra Zapata Tobón (Tester)**
+- **Positive:** The **MVP** was completed with most core functionalities implemented.  
+- **To Improve:** Better **time management** and **more efficient communication** are needed to meet deadlines.  
+- **Comments:**  
+  _"We need to organize our timelines and tasks more effectively for the next sprint. Also, pending corrections from Sprint 1 should be addressed as soon as possible to ensure a smooth workflow moving forward."_  
+
+## **7. Action Items for the Next Sprint**
+- **Enhance communication:** Encourage team members to discuss blockers early instead of waiting until the deadline.  
+- **Optimize time management:** Define more **realistic deadlines** and allocate buffer time for last-minute adjustments.  
+- **Ensure adherence to coding standards:** Review and enforce **naming conventions, best practices, and development workflows** to reduce rework.  
+- **Refine user experience (UX):** Improve **the profile section** to enhance usability and design.  
+- **Resolve pending functionalities early:** Fix any **incomplete features** from Sprint 1 before moving on to new developments.  
+
+## **8. Conclusion**
+Sprint 1 successfully delivered an **MVP** with core functionalities in place. However, improvements in **team communication, time estimation, and adherence to guidelines** will be critical for the success of the upcoming sprint. By addressing these challenges, the team can work more efficiently and deliver even better results in **Sprint 2**.  
