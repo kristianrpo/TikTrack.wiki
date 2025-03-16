@@ -249,9 +249,9 @@ The **functional testing process** followed these key steps:
 3. **Test Execution:**  
    - Tests were run within the application.  
    - A **status** was assigned to each test:  
-     - ✅ **Passed** – Test met expectations.  
-     - ❌ **Failed** – Test failed due to defects.  
-     - 🟡 **In Progress** – Actively being tested. 
+     - **Passed** – Test met expectations.  
+     - **Failed** – Test failed due to defects.  
+     - **In Progress** – Actively being tested. 
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/bfcd49d6-3740-420b-acb3-edd884409a23" alt="Test Evidence" width=1000>
