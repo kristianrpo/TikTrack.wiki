@@ -20,71 +20,33 @@ Given the concrete implementation of the functionalities of the release, there w
 <a href = "https://miro.com/app/board/uXjVIQ2tw6I=/"> If you want to see the chart with better quality, you can click here</a>
 </div>
 
+## 1.3. Componentes Diagram
+<div align="center">
+<img src = "https://github.com/user-attachments/assets/6263c95d-4b3c-4819-934d-d8cb7884a53e" alt= "Componentes Diagram"/ width=1000>
+<br/>
+<a href = "https://miro.com/app/board/uXjVLlMbMCE=/"> If you want to see the chart with better quality, you can click here</a>
+</div>
+
+## 1.4. Class Diagram
+<div align="center">
+<img src = "https://github.com/user-attachments/assets/60706f1c-e09a-4e8d-89c1-fa94d04bb213" alt= "Class Diagram"/ width=1000>
+<br/>
+<a href = "https://miro.com/app/board/uXjVLlMbMCE=/"> If you want to see the chart with better quality, you can click here</a>
+</div>
+
+
 # 2. Backlog
+In this sprint, we successfully accomplished the MVP requirements related to influencer scraping and visualization, account management, and message management. However, we still have pending tasks, including filtering and searching functionality (currently in development), incorporating TikTok accounts when sending messages, and implementing role-based access control in the account management section.
+<div align="center">
+<img src = "https://github.com/user-attachments/assets/ff3bf0e8-67ec-4727-ab00-ad3bd5b6ce14" alt= "Backlog" width=1000>
+<br/>
+<a href = "https://miro.com/app/board/uXjVLlMbMCE=/"> If you want access to the backlog project, you can click here</a>
+</div>
+
+
 # 3. Sprint ceremonies
 # 4. Business Plan (first version)
-# 5. Usability Test 
-
-
-## **Functional Prototype**  
-The functional prototype corresponds to the current version of the **TikTrack** platform.  
-
-## **Usability Testing Report**  
-
-### **Test Summary**  
-
-**Objective:**  
-Evaluate the user experience in the **TikTrack** platform, ensuring that the interface is intuitive, efficient, and meets the expected workflows.  
-
-**Methodology:**  
-- **Remote tests** were conducted using **ngrok** to expose the local server.  
-- **6 users** were evaluated (team members and external participants).  
-- A **feedback form** was used to collect structured responses.  
-- **Execution time, errors, and usability perception** were measured.  
-
-### **Evaluated Tasks**  
-- Registration and login.  
-- Viewing user profile information.  
-- Browsing the list of influencers.  
-- Viewing an influencer's profile.  
-- Creating message templates.  
-
-### **Test Results**  
-
-| Task                          | Average Time  | Success (%) | Common Errors                                            |  
-|--------------------------------|--------------|-------------|---------------------------------------------------------|  
-| Registration and login        | 1m 30s       | 100%        | None                                                    |  
-| Browsing influencers          | 45s          | 100%        | None                                                    |  
-| Viewing profile               | 30s          | 100%        | None                                                    |  
-| Creating templates            | 1m 10s       | 75%         | Personalization button not working, CRUD operations complexity in templates |  
-
-### **Key User Feedback**  
-- "The interface is intuitive and easy to use."  
-- "I had trouble understanding how to edit a message template."  
-- "I should not be able to register messages if I am not logged in."  
-
-### **Areas for Improvement**  
-- **Editing message templates:** Some users showed confusion when trying to modify an already created template.  
-- **Role management:** Functionality restrictions based on roles should be included.  
-
-## **Test Execution Evidence**  
-Attached is evidence of the test execution, including form results and test session notes:  
-
-- <a href="https://forms.office.com/r/UfKg6iCVpD">Survey conducted</a>  
-- <a href="https://eafit-my.sharepoint.com/:x:/g/personal/asjimenezm_eafit_edu_co/Ecp9ynSand5Dhn6LbF272RMBKjUe6MiNdeBHnnZSi-mm3g?e=7bZXfr">Survey results</a>  
-- <a href="https://eafit-my.sharepoint.com/:v:/g/personal/asjimenezm_eafit_edu_co/ETBKMBpbJ2lFkd32GLE8vfIBGeK2kq3zv7mi95_Fa0Sk9w?e=Lf5jqe&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Evidence of completion of the test</a>
-
-## **Action Plan**  
-
-### **Critical Improvements (Next Sprint)**  
-- Make template operation management more intuitive.  
-- Include functionality restrictions based on roles.  
-
-## **Conclusion**  
-The usability tests for Sprint 1 demonstrated that the platform **is intuitive and functional** in its main features. However, **necessary improvements in message template editing** were identified, which will be implemented in the next sprint to optimize the user experience.  
-
-
-
+# 5. Usability Test  
 
 
 # 6. Test cases
