@@ -230,41 +230,45 @@ MVP development will be organized into sprints, starting with essential function
 
 
 # 6. Test cases
-## **Functional Test Case: Viewing Influencer Details**  
+As part of the **TikTrack Application** development, we conducted **functionality tests** to validate core system features and ensure that they work as expected. These tests were documented and tracked using **GitHub Projects**, where each test case follows a structured format.
 
-### **Test Case ID:** TC-001  
+### **Approach to Functional Testing**
+The **functional testing process** followed these key steps:
 
-### **Title:** Verify that influencer details are displayed correctly.  
+1. **Requirement Analysis:**  
+   - Reviewed the **functional requirements** to define test cases.  
+   - Ensured that test cases align with the **acceptance criteria** stated in each feature request.  
 
-### **Preconditions:**  
-- The user must be logged into the application.  
-- The influencer must have a valid profile with data.  
-- The user must navigate to the influencer's detail page.  
+2. **Test Case Design:**  
+   - Each test was structured with:  
+     - **Preconditions** (requirements before execution)  
+     - **Step-by-step instructions** for reproducibility  
+     - **Expected results**  
+     - **Evidences** (screenshots/logs)  
 
-### **Test Steps:**  
-1. Open the application and log in.  
-2. Search for an influencer and navigate to their detail page.  
-3. Wait for the page to load.  
-4. Verify that the following details are displayed:  
-   - Username  
-   - Profile name  
-   - Profile picture  
-   - Bio/Description  
-   - Followers count  
-   - Engagement visualization rate  
-   - Average likes, comments, shares, and saves (based on the last 20 posts).  
+3. **Test Execution:**  
+   - Tests were run within the application.  
+   - A **status** was assigned to each test:  
+     - ✅ **Passed** – Test met expectations.  
+     - ❌ **Failed** – Test failed due to defects.  
+     - 🟡 **In Progress** – Actively being tested. 
 
-### **Expected Result:**  
-All influencer details mentioned above should be correctly displayed.  
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/bfcd49d6-3740-420b-acb3-edd884409a23" alt="Test Evidence" width=1000>
 
-### **Actual Result:**  
-✅ The test was successfully executed. The influencer details were displayed as expected without any issues.  
+For more details, you can view the **testing board** here:  
+**[TikTrack Tests Board](https://github.com/users/kristianrpo/projects/4/views/5)** 
+</div>
+ 
+### **Example Functional Test Execution**
+One example of a **completed functional test** is:  
+<div align="center">
+ <img src="https://github.com/user-attachments/assets/6e204801-62bf-4841-938e-8580ca595601" alt="Test Evidence" width=1000>
+</div>
 
-### **Status:**  
-✅ **Pass**  
-
-### **Evidences:**  
-<img src="https://github.com/user-attachments/assets/02019c24-9cfe-4a04-a3e3-e6f47298efe3" width="300"/>
+### **Next Steps**
+**Continuous Testing:**  
+- **Regression testing** will be conducted after major updates to ensure stability.  
 
 # 7. Bug report
 # 8. Checklist software quality
