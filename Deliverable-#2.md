@@ -46,6 +46,186 @@ In this sprint, we successfully accomplished the MVP requirements related to inf
 
 # 3. Sprint ceremonies
 # 4. Business Plan (first version)
+## 4.1 Executive Summary
+### 4.1.1Business Description
+TikTrack is a platform that connects Magneto (a leading job posting and search platform in Colombia) with local TikTok influencers to amplify job offers' reach in lesser-known or hard-to-access cities. The platform aims to solve the issue of low visibility for job postings in local markets, helping companies connect with broader audiences and attract more candidates.
+
+### 4.1.2 Founders/Management Team
+
+The team consists of:
+Paulina Cerón Mancipe (Scrum Master)
+Sebastian Jiménez Mercado (Product Designer)
+Kristian Restrepo Osorio (Architect)
+Evelyn Zapata Tobón (Tester)
+All team members are also developers of the application.
+These team members have extensive experience in developing comprehensive web applications across various business contexts. Additionally, their prior collaborations with Magneto have provided them with a deep understanding of the company's ecosystem, enabling them to tailor solutions effectively.
+
+### 4.1.3 Products/Services
+
+TikTrack offers:
+
+- Search and classification of influencers based on location and key engagement metrics.
+- Automated contact mechanisms to streamline initial communication with influencers.
+- A quality assurance system to detect and filter out misclassified influencers.
+
+### 4.1.4 Target Market
+The primary target market for TikTrack comprises Magneto employees, specifically recruiters and marketing analysts, who face challenges in expanding the reach of job offers to lesser-known or hard-to-access cities. These professionals are responsible for sourcing talent and promoting job opportunities, but traditional recruitment channels often fail to attract candidates from smaller or remote regions. By leveraging local influencers on TikTok, they can enhance job visibility, engage with niche audiences, and drive higher-quality applications from untapped labor markets.
+
+TikTrack provides these users with an efficient tool to identify, evaluate, and collaborate with relevant influencers based on key engagement metrics and location. The platform streamlines outreach through automated messaging, ensuring recruiters and marketing analysts can quickly and effectively connect with influencers who align with their hiring goals.
+
+The estimated initial user base consists of approximately 20 Magneto employees who will adopt TikTrack as part of their recruitment and marketing strategies.
+### 4.1.5 Competition
+TikTrack stands out by offering a highly specialized solution tailored to the needs of recruiters and marketing analysts looking to expand job offer visibility in underserved regions. Under this enviorment, 3 main platforms where identified: Social Blade, Hype Auditor, and Upfluence. Unlike them, the platform leverages real-time data scraping to identify and classify relevant TikTok influencers based on location and engagement metrics, eliminating the need for manual influencer registration. By integrating directly with official TikTok accounts, TikTrack ensures that recruiters can engage with influencers through verified company profiles, fostering trust and improving response rates. Additionally, the platform streamlines outreach with automated messaging and precise location-based filtering, allowing users to efficiently target influencers in specific Colombian cities. Unlike generic influencer marketing tools, TikTrack is designed with recruitment in mind, optimizing the entire process from influencer discovery to candidate attraction, making it a powerful and efficient tool for reaching untapped talent markets.
+
+### 4.1.6 Short- and Long-Term Goals
+
+Short-term goal: Develop an MVP (Minimum Viable Product) with essential functionalities, such as scrapping influencers, filter them and reaching out, to validate the value proposition.
+
+Long-term goal: Expand automation and artificial intelligence capabilities to improve efficiency for Magneto, alongside the actual integration to the Magneto Platform.
+## 4.2 Business Description
+
+### 4.2.1 History and Background
+
+TikTrack was developed to help Magneto overcome the challenge of extending its reach and enhancing job offer visibility in lesser-known cities. While Magneto leverages advanced technology to optimize talent management, many job opportunities still struggle to connect with qualified candidates in remote areas or smaller cities. By integrating TikTrack into its ecosystem, Magneto can harness the influence of local TikTok creators to bridge this gap, ensuring that job postings reach the right audiences. This approach aligns with Magneto’s commitment to making human talent the key driver of organizational growth by leveraging innovative solutions to attract and engage candidates in underserved regions.
+
+### 4.2.2 Mission and Vision
+
+**Mission:** TikTrack is committed to bridging the gap between job opportunities and local talent by leveraging the power of TikTok influencers. By strategically connecting recruiters with influencers who have strong regional audiences, it aims to increase the visibility of job offers in underdeveloped and hard-to-reach areas. This platform ensures that companies can effectively engage with potential candidates through trusted, localized voices, fostering greater employment opportunities and economic growth in underserved regions.  
+
+**Vision:** TikTrack aspires to become the go-to platform for expanding job offer reach across Colombia, transforming the way companies attract talent through influencer-driven recruitment. By integrating automation, artificial intelligence, and data-driven insights, TikTrack seeks to revolutionize traditional hiring processes, making them more efficient, inclusive, and adaptable to modern digital trends. The ultimate goal is to empower recruiters with cutting-edge tools that seamlessly connect businesses with qualified candidates, ensuring that no talent goes unnoticed, regardless of location.   
+
+### 4.2.3 Core Values
+
+Innovation: The importance to seek creative solutions for complex problems.
+
+Inclusion: By facilitating job opportunities for less visible communities.
+
+Efficiency: The optimization of communication processes between recruiters and influencers.
+
+Quality: Maintaining high standards in influencer selection and classification.
+
+These values also align with Magneto's mission, reinforcing the commitment to integrating human talent into organizations. TikTrack supports Magneto’s goal of making human skills a driving force for organizational growth.
+
+## 4.3 Market Analysis
+
+### 4.3.1 Market Research
+
+Magneto faces the challenge of reaching job seekers in lesser-known or hard-to-access cities. Local market visibility is low, making it difficult to identify relevant influencers for specific regions. This issue affects both companies posting vacancies and candidates in underdeveloped regions.
+
+Market Segmentation
+
+Primary Users:
+
+- Magneto employees (recruiters or marketing analysts)
+
+- Magneto administrators/supervisors
+
+Indirect Users:
+
+- TikTok influencers with local audiences
+
+- Job seekers in lesser-known cities
+
+### 4.3.2 Target Customers
+
+The primary customers are Magneto employees who need to expand job offer reach. As it's stated on the [Outbound people page](https://www.outboundpeople.com/retos-reclutamiento/), one of the main challenges that recruitiers face is attracting the right candidates, pointing that TikTrack could reduce the gap that exists when talking about application processes and finding the target for the jobs. The estimated initial user base is around 20 employees, including recruiters and supervisors. 
+
+### 4.3.3 Competitive Analysis
+
+TikTrack offers competitive advantages over similar platforms:
+
+- HypeAuditor: Requires influencer registration and operates globally. TikTrack uses real-time scraping for up-to-date information and focuses exclusively on Colombian influencers with city-specific filtering.
+
+- Upfluence: Does not allow direct integration with official TikTok accounts. TikTrack facilitates direct messaging from the company’s verified profile, increasing credibility and providing influencer metric comparisons.
+
+- Social Blade: Does not support automated influencer messaging or filtering by Colombian cities. TikTrack includes these essential features.
+
+## 4.4 Product or Service
+
+### 4.4.1 Product/Service Description
+
+TikTrack is a web platform that connects Magneto with local TikTok influencers to expand job offer reach. The main functionalities include:
+
+- User registration and authentication.
+- Search and visualization of influencers by name and city hashtags.
+- Influencer classification based on engagement metrics.
+- Message sending to influencers using predefined or custom templates.
+- Reporting and validation system for misclassified influencers.
+
+### 4.4.2 Value Proposition
+
+- Expands job offer reach to lesser-explored regions.
+- Automates the search and contact process with relevant influencers.
+- Ensures collaboration quality through classification and verification systems.
+- Optimizes communication through message templates and AI-powered improvements.
+- Facilitates management and tracking of influencer interactions.
+
+### 4.4.3 Product Lifecycle
+MVP Phase: Implementation of essential features to validate the value proposition. Strategy: Focus on core functionalities, gather initial user feedback, and ensure smooth integration with Magneto’s existing systems.
+
+Growth Phase: Integration of advanced AI and automation capabilities based on user feedback. Strategy: Optimize user experience, enhance influencer classification accuracy, and introduce features that improve efficiency and engagement.
+
+Maturity Phase: Refinement of classification algorithms and potential expansion to other influencer platforms. Strategy: Strengthen market positioning, explore new partnerships, and ensure scalability to accommodate growing demand.
+
+Evolution Phase: Integration with result-tracking systems to measure recruitment impact. Strategy: Leverage data insights to refine processes, improve ROI for recruiters, and continuously adapt to industry trends to maintain relevance and effectiveness.
+
+## 4.5 Implementation
+
+### 4.5.1 Timeline
+
+MVP development will be organized into sprints, starting with essential functionalities:
+
+- Sprint 1 (Current): Architecture design, business plan, functional prototype, implementation of login/signup, basic scrapper integration.
+- Sprint 2: Basic influencer search, and data visualization.
+- Sprint 3: Reporting system, basic classification system, and messaging feature.
+- Sprint 4: Messaging improvement, improvements based on user feedback, and launch preparation.
+
+### 4.5.2 Key Milestones
+
+- Completion of functional prototype (Sprint 1)
+- Fully operational influencer search and classification system (Sprint 2)
+- Scraper integration with classification system (Sprint 3)
+- MVP launch with all essential functionalities (Sprint 4)
+- First evaluation of recruitment effectiveness (post-launch)
+
+### 4.5.3 Required Resources
+
+* Development team: 4 current team members (Scrum Master, Product Designer, Architect, Tester)
+
+* Technological infrastructure: Servers for web application, databases, and external services
+
+* Integrations: APIs for TikTok data scraping and AI-enhanced messaging
+
+* Development tools: Project management system, code repositories, static analysis tools
+
+* Previous information: Intellectual goods from Magneto's team.
+
+## 4.6 Risks and Contingencies
+
+### 4.6.1 Risk Analysis
+
+| **Risk**                          | **Probability** | **Impact** |
+|------------------------------------|---------------|------------|
+| TikTok API Restrictions: Changes in TikTok’s policies could limit data access. | Medium        | High       |
+| Classification System Accuracy: Errors in identifying relevant influencers. | Medium        | Medium     |
+| System Scalability: Performance issues as users and queries increase. | Low           | Medium     |
+| Influencer Resistance: Influencers may not be interested in collaboration. | Medium        | High       |
+| Regulatory Changes: Privacy or data protection laws could affect scraping. | Low           | High       |
+
+
+### 4.6.2 Contingency Strategies
+
+* For API restrictions: Develop multiple data collection methods and maintain an influencer buffer for continuity.
+
+* For classification accuracy: Implement a reporting system for continuous correction and periodic algorithm reviews.
+
+* For scalability: Design a modular architecture and optimize database indexing and caching.
+
+* For influencer resistance: Improve message templates to clearly communicate benefits and identify receptive influencers.
+
+* For regulatory changes: Continuously monitor laws and design the system with flexibility to adapt to new privacy requirements.
+
+
 # 5. Usability Test  
 
 
