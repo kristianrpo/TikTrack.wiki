@@ -282,7 +282,59 @@ MVP development will be organized into sprints, starting with essential function
 
 
 # 5. Usability Test  
+## Functional Prototype
+The functional prototype corresponds to the current version of the **TikTrack** platform.
 
+## Usability Testing Report
+
+### Test Summary
+#### Objective:
+Evaluate the user experience in the **TikTrack** platform, ensuring that the interface is intuitive, efficient, and meets the expected workflows.
+
+#### Methodology:
+
+- **Remote tests** were conducted using **ngrok** to expose the local server.
+- **6 users** were evaluated (team members and external participants).
+- A **feedback form** was used to collect structured responses.
+- **Execution time, errors, and usability perception** were measured.
+
+### Evaluated Tasks
+- Registration and login.
+- Viewing user profile information.
+- Browsing the list of influencers.
+- Viewing an influencer's profile.
+- Creating message templates.
+
+### Test Results
+| Task                  | Average Time | Success (%) | Common Errors                                      |
+|-----------------------|-------------|------------|--------------------------------------------------|
+| Registration and login | 1m 30s      | 100%       | None                                             |
+| Browsing influencers  | 45s         | 100%       | None                                             |
+| Viewing profile       | 30s         | 100%       | None                                             |
+| Creating templates    | 1m 10s      | 75%        | Personalization button not working, CRUD operations complexity in templates |
+
+### Key User Feedback
+- "The interface is intuitive and easy to use."
+- "I had trouble understanding how to edit a message template."
+- "I should not be able to register messages if I am not logged in."
+
+### Areas for Improvement
+- **Editing message templates:** Some users showed confusion when trying to modify an already created template.
+- **Role management:** Functionality restrictions based on roles should be included.
+
+## Test Execution Evidence
+Attached is evidence of the test execution, including form results and test session notes:
+- [Survey conducted](https://forms.office.com/r/UfKg6iCVpD)
+- [Survey results](https://eafit-my.sharepoint.com/:x:/g/personal/asjimenezm_eafit_edu_co/Ecp9ynSand5Dhn6LbF272RMBKjUe6MiNdeBHnnZSi-mm3g?e=7bZXfr)
+- [Evidence of completion of the test](https://eafit-my.sharepoint.com/:v:/g/personal/asjimenezm_eafit_edu_co/ETBKMBpbJ2lFkd32GLE8vfIBGeK2kq3zv7mi95_Fa0Sk9w?e=Lf5jqe&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+
+## Action Plan
+### Critical Improvements (Next Sprint)
+- Make template operation management more intuitive.
+- Include functionality restrictions based on roles.
+
+## Conclusion
+The usability tests for Sprint 1 demonstrated that the platform **is intuitive and functional** in its main features. However, **necessary improvements in message template editing** were identified, which will be implemented in the next sprint to optimize the user experience.
 
 # 6. Test cases
 As part of the **TikTrack Application** development, we conducted **functionality tests** to validate core system features and ensure that they work as expected. These tests were documented and tracked using **GitHub Projects** in **[TikTrack Tests Board](https://github.com/users/kristianrpo/projects/4/views/5)** , where each test case follows a structured format.
