@@ -282,30 +282,30 @@ MVP development will be organized into sprints, starting with essential function
 
 
 # 5. Usability Test  
-## Functional Prototype
+## 5.1. Functional Prototype
 The functional prototype corresponds to the current version of the **TikTrack** platform.
 
-## Usability Testing Report
+## 5.2. Usability Testing Report
 
-### Test Summary
-#### Objective:
+### 5.2.1. Test Summary
+#### 5.2.1.1. Objective:
 Evaluate the user experience in the **TikTrack** platform, ensuring that the interface is intuitive, efficient, and meets the expected workflows.
 
-#### Methodology:
+#### 5.2.1.2. Methodology:
 
 - **Remote tests** were conducted using **ngrok** to expose the local server.
 - **6 users** were evaluated (team members and external participants).
 - A **feedback form** was used to collect structured responses.
 - **Execution time, errors, and usability perception** were measured.
 
-### Evaluated Tasks
+### 5.2.2. Evaluated Tasks
 - Registration and login.
 - Viewing user profile information.
 - Browsing the list of influencers.
 - Viewing an influencer's profile.
 - Creating message templates.
 
-### Test Results
+### 5.2.3. Test Results
 | Task                  | Average Time | Success (%) | Common Errors                                      |
 |-----------------------|-------------|------------|--------------------------------------------------|
 | Registration and login | 1m 30s      | 100%       | None                                             |
@@ -313,27 +313,27 @@ Evaluate the user experience in the **TikTrack** platform, ensuring that the int
 | Viewing profile       | 30s         | 100%       | None                                             |
 | Creating templates    | 1m 10s      | 75%        | Personalization button not working, CRUD operations complexity in templates |
 
-### Key User Feedback
+### 5.2.4. Key User Feedback
 - "The interface is intuitive and easy to use."
 - "I had trouble understanding how to edit a message template."
 - "I should not be able to register messages if I am not logged in."
 
-### Areas for Improvement
+### 5.2.5. Areas for Improvement
 - **Editing message templates:** Some users showed confusion when trying to modify an already created template.
 - **Role management:** Functionality restrictions based on roles should be included.
 
-## Test Execution Evidence
+## 5.3. Test Execution Evidence
 Attached is evidence of the test execution, including form results and test session notes:
 - [Survey conducted](https://forms.office.com/r/UfKg6iCVpD)
 - [Survey results](https://eafit-my.sharepoint.com/:x:/g/personal/asjimenezm_eafit_edu_co/Ecp9ynSand5Dhn6LbF272RMBKjUe6MiNdeBHnnZSi-mm3g?e=7bZXfr)
 - [Evidence of completion of the test](https://eafit-my.sharepoint.com/:v:/g/personal/asjimenezm_eafit_edu_co/ETBKMBpbJ2lFkd32GLE8vfIBGeK2kq3zv7mi95_Fa0Sk9w?e=Lf5jqe&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
-## Action Plan
-### Critical Improvements (Next Sprint)
+## 5.4. Action Plan
+### 5.4.1. Critical Improvements (Next Sprint)
 - Make template operation management more intuitive.
 - Include functionality restrictions based on roles.
 
-## Conclusion
+## 5.5. Conclusion
 The usability tests for Sprint 1 demonstrated that the platform **is intuitive and functional** in its main features. However, **necessary improvements in message template editing** were identified, which will be implemented in the next sprint to optimize the user experience.
 
 # 6. Test cases
