@@ -339,7 +339,7 @@ The usability tests for Sprint 1 demonstrated that the platform **is intuitive a
 # 6. Test cases
 As part of the **TikTrack Application** development, we conducted **functionality tests** to validate core system features and ensure that they work as expected. These tests were documented and tracked using **GitHub Projects** in **[TikTrack Tests Board](https://github.com/users/kristianrpo/projects/4/views/5)** , where each test case follows a structured format.
 
-### **Approach to Functional Testing**
+## 6.1. **Approach to Functional Testing**
 The **functional testing process** followed these key steps:
 
 1. **Requirement Analysis:**  
@@ -364,13 +364,13 @@ The **functional testing process** followed these key steps:
   <img src="https://github.com/user-attachments/assets/bfcd49d6-3740-420b-acb3-edd884409a23" alt="Test Evidence" width=1000> 
 </div>
  
-### **Example Functional Test Execution**
+## 6.2. **Example Functional Test Execution**
 One example of a **completed functional test** is:  
 <div align="center">
  <img src="https://github.com/user-attachments/assets/6e204801-62bf-4841-938e-8580ca595601" alt="Test Evidence" width=700>
 </div>
 
-### **Next Steps**
+## 6.3. **Next Steps**
 **Continuous Testing:**  
 - **Regression testing** will be conducted after major updates to ensure stability.  
 
