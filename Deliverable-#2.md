@@ -47,7 +47,7 @@ In this sprint, we successfully accomplished the MVP requirements related to inf
 # **3. Sprint Ceremonies**  
 Since the delivery of Sprint 0 up until the delivery of Sprint 1, we carried out different ceremonies to ensure a successful sprint execution and improve the development of core functionalities.  
 
-## **Sprint 0 Retrospective**  
+## 3.1. **Sprint 0 Retrospective**  
 We conducted a Sprint 0 retrospective, where we concluded that:  
 _"Sprint 0 successfully established a strong foundation for TikTrack. The identified improvements will be implemented in the next sprint to optimize team efficiency and project execution."_  
 
@@ -55,10 +55,10 @@ For more details on the Sprint 0 retrospective, visit:
 🔗 **[Sprint Retrospective - Sprint 0](https://github.com/kristianrpo/TikTrack/wiki/Sprint-Retrospective#sprint-0)**  
 
 
-## **Weekly Meetings**  
+## 3.2. **Weekly Meetings**  
 Each week, we held a progress review meeting (some synchronous, others asynchronous) to ensure proper alignment and continuous development throughout Sprint 1.  
 
-### **Week 1 - Sprint Planning & Architecture Review**  
+### 3.2.1. **Week 1 - Sprint Planning & Architecture Review**  
 **Objective:** Define and review the requirements to be developed in Sprint 1.  
 - We revised and confirmed the user stories and story points, and verified the responsibilities of each team member.  
 - We finalized the architecture and technologies to be used, both for the main API (Next.js) and the external service (FastAPI).  
@@ -66,7 +66,7 @@ Each week, we held a progress review meeting (some synchronous, others asynchron
 🔗 **[Meeting Report - February 22nd](https://github.com/kristianrpo/TikTrack/wiki/Weeklys#february-22nd)**  
 
 
-### **Week 2 - Progress Review & Development Practices**  
+### 3.2.2. **Week 2 - Progress Review & Development Practices**  
 **Objective:** Discuss individual progress on requirements and validate development best practices.  
 - We reviewed each member’s progress, discussed challenges, and shared best coding practices.  
 - We set a deadline for requirements completion to allow time for integration and final adjustments.  
@@ -74,7 +74,7 @@ Each week, we held a progress review meeting (some synchronous, others asynchron
 🔗 **[Meeting Report - March 1st](https://github.com/kristianrpo/TikTrack/wiki/Weeklys#march-1st)**  
 
 
-### **Week 3 - Pre-MVP Evaluation & Testing Definition**  
+### 3.2.3. **Week 3 - Pre-MVP Evaluation & Testing Definition**  
 **Objective:** Align progress with the expected MVP and define essential test cases.  
 - We reviewed completed and pending functionalities to determine what we could present.  
 - We started defining functional and usability test case.  
@@ -83,7 +83,7 @@ Each week, we held a progress review meeting (some synchronous, others asynchron
 🔗 **[Meeting Report - March 8th](https://github.com/kristianrpo/TikTrack/wiki/Weeklys#march-8th)**  
 
 
-### **Week 4 - Sprint Retrospective 1**  
+### 3.2.4. **Week 4 - Sprint Retrospective 1**  
 **Objective:** Analyze Sprint 1's execution, identify areas for improvement, and plan for Sprint 2.  
 - We recognized successful aspects, such as the completion of core functionalities and effective merging of contributions.  
 - We identified areas to improve, including team communication, time management, and consistency in coding standards.  
@@ -97,7 +97,7 @@ Each week, we held a progress review meeting (some synchronous, others asynchron
 🔗 **[Sprint Retrospective - Sprint 1](https://github.com/kristianrpo/TikTrack/wiki/Sprint-Retrospective#sprint-1)**  
 
 
-## **Conclusion**  
+## 3.3. **Conclusion**  
 Throughout Sprint 1, we ensured continuous progress tracking through our weekly meetings and adapted to challenges effectively. The Sprint 1 Retrospective allowed us to reflect on our process and define concrete improvements for Sprint 2. By following these strategies, we aim to further enhance team efficiency and product development.  
 
 # 4. Business Plan (first version)
