@@ -65,7 +65,7 @@ The project follows Clean Architecture in Next.js.
 #### Page Rules
 - Each page must:
   - Define metadata (`title`, `description`).
-  - Exclusively call the **corresponding controller** to fetch data.
+  - Exclusively call the **corresponding controller through an endpoint** to fetch data.
   - Contain no business logic, only render the obtained data.
 
 ---
