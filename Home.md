@@ -24,7 +24,8 @@ With TikTrack unlock the power of local influence! Our platform connects busines
 - [Weeklys](https://github.com/kristianrpo/TikTrack/wiki/Weeklys)
 
 - [Deliverable #1](https://github.com/kristianrpo/TikTrack/wiki/Deliverable-%231)
-- [Deriverable #2](https://github.com/kristianrpo/TikTrack/wiki/Deliverable-%232)
+- [Deliverable #2](https://github.com/kristianrpo/TikTrack/wiki/Deliverable-%232)
+- [Deliverable #3](https://github.com/kristianrpo/TikTrack/wiki/Deliverable-%233)
 
 [1]: https://github.com/kristianrpo
 [2]: https://github.com/EvelynZapata20
