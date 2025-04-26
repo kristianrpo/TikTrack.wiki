@@ -170,9 +170,135 @@ After writing the message, you want to ensure it was sent correctly and that the
 **Task Objective**:  
 Verify if the user receives a clear confirmation that the message has been sent successfully, which is crucial for user experience.
 
-
-
 ## 2.5. Success criteria
+### 2.5.1. Task 1: Access the Influencers Section
+
+**Success Metrics:**
+
+- **Effectiveness (Success Rate):**
+  - **Success Rate**: Considered successful if the user accesses the influencer section without any issues or confusion.
+  - **Disaster Rate**: A failure occurs if the user cannot access the influencer section or takes unnecessary steps to do so (e.g., trying to log in again, going to the wrong section, etc.).
+  - **Goal**: 95% success rate.
+  - **Disaster Rate**: No more than 5% of users should have difficulty accessing the section.
+
+- **Efficiency (Average Time):**
+  - **Average Time**: The average time should be less than 30 seconds from when the user accesses the homepage until they reach the influencer section.
+  - **Goal**: Time should not exceed 20 seconds.
+  - **Proximity to Expert**: In the case of experts, this time should not exceed 10 seconds.
+
+- **Satisfaction (Questionnaires):**
+  - **Satisfaction Questions**: "Did you find it easy to access the influencers section?" and "Was there anything confusing when trying to access it?"
+  - **Goal**: At least 90% of users should be satisfied with the ease of access.
+
+### 2.5.2. Task 2: Search for Influencers by City
+
+**Success Metrics:**
+
+- **Effectiveness (Success Rate):**
+  - **Success Rate**: The user must be able to search for influencers in the correct city accurately.
+  - **Disaster Rate**: A failure occurs if the user selects the wrong city or does not find the correct results (e.g., being unable to apply the filter).
+  - **Goal**: 90-95% success rate.
+  - **Disaster Rate**: No more than 10% of users should have problems with the search.
+
+- **Efficiency (Average Time):**
+  - **Average Time**: The user should be able to complete the search in less than 2 minutes. This includes selecting the city and viewing the results.
+  - **Proximity to Expert**: Expert users should complete this task in 1 minute or less.
+
+- **Satisfaction (Questionnaires):**
+  - **Satisfaction Questions**: "Was it easy to find influencers in the city you searched for?" and "Did the search show you relevant results?"
+  - **Goal**: 80-90% of users should be satisfied with the quality of the search.
+
+### 2.5.3. Task 3: Apply Additional Filters (by Followers)
+
+**Success Metrics:**
+
+- **Effectiveness (Success Rate):**
+  - **Success Rate**: The user must be able to apply the filter without difficulties and obtain the correct results.
+  - **Disaster Rate**: A failure occurs if the user applies the filter incorrectly or if the results do not match the selected criteria.
+  - **Goal**: 95% success rate.
+  - **Disaster Rate**: Less than 5% of users should have problems applying filters.
+
+- **Efficiency (Average Time):**
+  - **Average Time**: The average time to apply a filter should be less than 1 minute.
+  - **Proximity to Expert**: Expert users should apply filters in less than 30 seconds.
+
+- **Satisfaction (Questionnaires):**
+  - **Satisfaction Questions**: "Was it easy to apply the follower filter?" and "Would you like to see more filter options?"
+  - **Goal**: 90% satisfaction with the ease and effectiveness of the filter.
+
+
+### 2.5.4. Task 4: Navigate through Search Results Pagination
+
+**Success Metrics:**
+
+- **Effectiveness (Success Rate):**
+  - **Success Rate**: The user must be able to navigate through the pages of results without errors or confusion.
+  - **Disaster Rate**: A failure occurs if the user cannot change pages, if the loading is too slow, or if the results do not update correctly.
+  - **Goal**: 95% success rate.
+  - **Disaster Rate**: Less than 5% of users should have issues navigating through the results.
+
+- **Efficiency (Average Time):**
+  - **Average Time**: The time to navigate between pages should not exceed 30 seconds.
+  - **Proximity to Expert**: An expert user should navigate between pages in less than 20 seconds.
+
+- **Satisfaction (Questionnaires):**
+  - **Satisfaction Questions**: "Was the pagination clear and fast?" and "Did you find it easy to navigate between pages?"
+  - **Goal**: 80% of users should be satisfied with the speed and ease of navigation.
+
+### 2.5.5. Task 5: Select an Influencer and View Profile Details
+
+**Success Metrics:**
+
+- **Effectiveness (Success Rate):**
+  - **Success Rate**: The user must be able to access the full influencer profile with all the details (statistics, TikTok video, etc.) without errors.
+  - **Disaster Rate**: A failure occurs if the profile does not load correctly or if the video cannot be played. Also, if the user is unsure how to access the profile details.
+  - **Goal**: 95% success rate.
+  - **Disaster Rate**: Less than 5% of users should have problems accessing the profiles.
+
+- **Efficiency (Average Time):**
+  - **Average Time**: The user should be able to review the profile in less than 2 minute.
+  - **Proximity to Expert**: Expert users should access and review the profile in less than 1 minute.
+
+- **Satisfaction (Questionnaires):**
+  - **Satisfaction Questions**: "Was it easy to find the influencer's information?" and "Are you satisfied with the details provided in the profile?"
+  - **Goal**: 90% satisfaction with the profile view.
+
+
+### 2.5.6. Task 6: Send a Message to an Influencer
+
+**Success Metrics:**
+
+- **Effectiveness (Success Rate):**
+  - **Success Rate**: The user must be able to send a message without difficulties (either using a template or writing their own message).
+  - **Disaster Rate**: A failure occurs if the user cannot send the message due to interface issues or if they forget to fill out important fields.
+  - **Goal**: 90% success rate.
+  - **Disaster Rate**: No more than 10% of users should have difficulties sending the message.
+
+- **Efficiency (Average Time):**
+  - **Average Time**: The user should send the message in less than 2 minutes.
+  - **Proximity to Expert**: Expert users should send the message in less than 1 minute.
+
+- **Satisfaction (Questionnaires):**
+  - **Satisfaction Questions**: "Was it easy to write and send the message?" and "Did you find it easy to choose a template or write your own message (improved with AI if selected)?"
+  - **Goal**: 80-90% satisfaction.
+
+### 2.5.7. Task 7: Confirm Message Sending Success
+
+**Success Metrics:**
+
+- **Effectiveness (Success Rate):**
+  - **Success Rate**: The user must receive a clear and confirming notification that the message was sent successfully.
+  - **Disaster Rate**: A failure occurs if the success notification does not appear or if the message was not sent correctly.
+  - **Goal**: 95% success rate.
+  - **Disaster Rate**: Less than 5% of users should experience issues with the confirmation of sending.
+
+- **Efficiency (Average Time):**
+  - **Average Time**: The success notification should appear in less than 20 seconds after clicking "Send".
+
+- **Satisfaction (Questionnaires):**
+  - **Satisfaction Questions**: "Was it clear that the message was sent correctly?" and "Was the notification useful for confirming the sending?"
+  - **Goal**: 90% satisfaction with the confirmation process.
+
 ## 2.6. Materials to be used
 ## 2.7. Analysis and reporting plan
 # 3. Automatic software testing
