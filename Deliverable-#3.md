@@ -300,6 +300,77 @@ Verify if the user receives a clear confirmation that the message has been sent 
   - **Goal**: 90% satisfaction with the confirmation process.
 
 ## 2.6. Materials to be used
+### 2.6.1. Written Instructions for Users (although the monitor will read them aloud)
+
+Even though the test monitor will read the instructions to the users, having them **written** as a reference is essential. The instructions should be clear and concise to ensure the user feels comfortable and knows what is expected of them. They should include:
+
+#### 2.6.1.1. **General Instructions:**
+- **Objective of the Test**: Briefly explain that the objective of the test is to evaluate the usability of the platform for searching influencers and establishing communication with them.
+- **Confidentiality**: Ensure that participants are aware that their data will remain confidential and that the recording is solely for evaluation purposes.
+- **Test Instructions**:
+  - "You will perform a series of tasks within the application. Each task represents an action you could perform as part of a marketing campaign to search for influencers."
+  - "Please think out loud while performing the tasks, as this will help us understand your thought process."
+  - "Don’t worry about making mistakes, the goal is to understand how you interact with the platform, not how to 'do it correctly.'"
+- **Estimated Time**: "The test will take approximately 10 minutes."
+
+#### 2.6.1.2. **Task-Specific Instructions:**
+- Clear instructions for each task the users need to complete, such as:
+  - "Please search for an influencer in Bogotá."
+  - "Apply the follower filter to find influencers with less than 50,000 followers."
+  - "Send a message to an influencer using a template or by writing a personalized message."
+  
+Having these written instructions, along with a script for the monitor, ensures that all participants receive the same guidelines.
+
+### 2.6.2. Questionnaires or Evaluation Forms to Measure Satisfaction and Usability
+
+At the end of the test, it is important to gather both qualitative and quantitative feedback to measure user satisfaction and the usability of the application. We will use:
+
+#### 2.6.2.1. **SUS (System Usability Scale) Questionnaire**
+SUS is a standardized scale with 10 questions that evaluates the overall usability of the application. The questions are answered on a scale from 1 to 5 (strongly disagree to strongly agree):
+
+**Example SUS questions:**
+- "I think I could learn to use this application quickly."
+- "The application was unnecessarily complex."
+- "I would like to use this application frequently."
+- "I found the application very difficult to use."
+
+**Goal**: A score of **80 or above** on the SUS scale is generally a good indicator that the application is usable.
+
+#### 2.6.2.2. **Specific Satisfaction Questionnaire**
+This questionnaire will include additional questions focused on satisfaction with specific tasks performed during the test, such as:
+- "Was the influencer search easy to perform?"
+- "How would you rate the ease of sending a message to an influencer?"
+- "Are you satisfied with the design and interface of the application?"
+- "Was there anything that frustrated you during the test?"
+
+**Satisfaction Scale**: 1 to 5, where 1 is very dissatisfied and 5 is very satisfied.
+
+### 2.6.3. Recording Equipment to Capture User Interaction
+
+Recording the user’s interaction is crucial for analyzing how users interact with the platform and identifying potential usability issues that may not be evident during live observation.
+
+**Screen Recording Software**  
+We will have recording software to capture what the user does on the screen, such as:
+- **OBS Studio** (free and open-source)
+- **Streamlabs**
+
+### 2.6.4. Pre-logged Account on the Platform and Landing Page
+
+The participant should have their account already logged in when the test begins, and they should not have to worry about registering or logging in, to avoid wasting time on that part of the process. For this:
+
+#### 2.6.4.1. **Account Setup**
+- **Pre-configured Accounts**: A set of accounts should be created for the participants or ensure all users have access to a test account that is already set up and ready to use.
+- **Direct Access to the Landing Page**: When the test starts, users should be taken directly to the platform’s landing page where they are already logged in.
+
+This ensures that the users can start the test quickly without spending time on the setup process.
+
+### 2.6.5. Computer with the Application Running
+
+The platform must be ready to use during the test, ensuring that the application is functioning correctly on the device used by the participants.
+
+- **Appropriate Device**: We will ensure that the computer or device meets the system requirements necessary to run the application without issues.
+- **Application Running**: Verify that the application is running smoothly without errors, no server crashes, and that access to all functionalities is enabled.
+
 ## 2.7. Analysis and reporting plan
 # 3. Automatic software testing
 # 4. Designed test cases
