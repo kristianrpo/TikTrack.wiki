@@ -87,6 +87,91 @@ In terms of tasks, it is expected to be a monitor-guided test with the following
 - **Expected Outcome**: The user should receive a success notification confirming that the message was sent correctly, without any issues.
 
 ## 2.4. Scenarios and context
+### 2.4.1. Scenario 1: Initial Access and Navigation
+
+**Context**:  
+You are a marketing student or professional looking for influencers to collaborate with in an influencer marketing campaign. You are on the main page of the application, where you have already logged in automatically.
+
+**Scenario Instructions**:  
+- Upon opening the application, access the homepage.
+- Explore the interface and find the way to navigate to the influencers page and start searching for influencers by location (for example, by city).
+
+### 2.4.2. Scenario 2: Search for Influencers by City
+
+**Context**:  
+You are working on a marketing campaign for a brand with a presence in several cities in Colombia. Your task is to find local influencers for collaboration.
+
+**Scenario Instructions**:  
+- Use the filters to find influencers in a specific city in Colombia (for example, Medellín).
+- Verify if the search results correspond to the city you selected.
+
+**Task Objective**:  
+Evaluate if users can perform a simple and efficient search for influencers by city.
+
+### 2.4.3. Scenario 3: Apply Additional Filters (by Followers)
+
+**Context**:  
+You have a limited budget for your marketing campaign and need to find influencers with a minimum number of followers. This will help you decide whom to contact based on their reach.
+
+**Scenario Instructions**:  
+- After searching for influencers in Medellín, use the follower count filter to find those with less than 50,000 followers.
+- Ensure that the search results adjust according to the applied filter.
+
+**Task Objective**:  
+Verify that the system allows applying additional filters efficiently and that the results are accurate according to the selected criteria.
+
+### 2.4.4. Scenario 4: Navigation through Results and Pagination
+
+**Context**:  
+You are looking for influencers to contact in a city and want to see a wide list of options. You may need to navigate through several pages of results.
+
+**Scenario Instructions**:  
+- Navigate between the pages of results to see more influencer options, as the first few results don't meet all your needs.
+- Ensure that the page navigation is smooth and there are no delays when loading new results.
+
+**Task Objective**:  
+Evaluate the ease of navigation between result pages and the speed of the system when loading new information.
+
+### 2.4.5. Scenario 5: Select an Influencer and View Profile Details
+
+**Context**:  
+You’ve filtered the results and found an influencer that seems suitable for your campaign. You now want to view more details about their profile to decide if you want to contact them.
+
+**Scenario Instructions**:  
+- Click on an influencer from the result list to view their full profile.
+- Review the information about their account, statistics, and the TikTok video that appears on their profile.
+- Evaluate if the information is clearly presented and if the video is easy to view.
+
+**Task Objective**:  
+Verify if the interface displays clear and useful information about the influencer and if the video is easy to view and play.
+
+### 2.4.6. Scenario 6: Send a Message to an Influencer
+
+**Context**:  
+You’ve reviewed the influencer's profile and decided they are a good fit for your campaign. Now you need to contact them to propose a collaboration.
+
+**Scenario Instructions**:  
+- Scroll to the contact section of the influencer’s profile and click on “Send Message”.
+- Choose a predefined message template or write a personalized message for the influencer.
+- Ensure that the interface is clear and easy to use for sending the message.
+
+**Task Objective**:  
+Evaluate if the messaging feature is accessible and easy for users who need to contact an influencer.
+
+### 2.4.7. Scenario 7: Confirm Message Sending Success
+
+**Context**:  
+After writing the message, you want to ensure it was sent correctly and that the process was satisfactory.
+
+**Scenario Instructions**:  
+- After clicking "Send", check if you receive a success notification.
+- The notification should confirm that the message was sent successfully.
+
+**Task Objective**:  
+Verify if the user receives a clear confirmation that the message has been sent successfully, which is crucial for user experience.
+
+
+
 ## 2.5. Success criteria
 ## 2.6. Materials to be used
 ## 2.7. Analysis and reporting plan
