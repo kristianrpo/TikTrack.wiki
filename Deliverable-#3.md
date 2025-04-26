@@ -369,7 +369,7 @@ This ensures that the users can start the test quickly without spending time on 
 The platform must be ready to use during the test, ensuring that the application is functioning correctly on the device used by the participants.
 
 - **Appropriate Device**: We will ensure that the computer or device meets the system requirements necessary to run the application without issues.
-- **Application Running**: Verify that the application is running smoothly without errors, no server crashes, and that access to all functionalities is enabled.
+- **Application Running**: We will verify that the application is running smoothly without errors, no server crashes, and that access to all functionalities is enabled.
 
 ## 2.7. Analysis and reporting plan
 # 3. Automatic software testing
