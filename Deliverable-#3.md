@@ -372,5 +372,30 @@ The platform must be ready to use during the test, ensuring that the application
 - **Application Running**: We will verify that the application is running smoothly without errors, no server crashes, and that access to all functionalities is enabled.
 
 ## 2.7. Analysis and reporting plan
+
+After completing the usability test, data will be collected and analyzed to evaluate the effectiveness, efficiency, and satisfaction of the users while interacting with the platform.
+
+### 2.7.1. Data Collection:
+- **Quantitative Data**:
+  - Success rate and disaster rate for each task.
+  - Average time to complete each task compared to expert performance.
+  - Satisfaction ratings gathered through the SUS questionnaire and specific satisfaction surveys.
+
+- **Qualitative Data**:
+  - Observations of user behavior during tasks.
+  - User comments and feedback during and after the test.
+
+### 2.7.2. Analysis Approach:
+- Measure the success rates and disaster rates to identify areas of confusion or difficulty.
+- Analyze task completion times to detect any inefficiencies in the interface or flow.
+- Review satisfaction scores to assess the overall user experience.
+- Identify common usability issues and prioritize them based on frequency and impact.
+
+### 2.7.3. Reporting:
+- A summary of the main findings will be created, highlighting strengths, weaknesses, and critical usability problems.
+- Recommendations for improvements will be suggested based on user performance and feedback.
+- The final report will include visual aids such as charts or tables for better clarity and will be shared with the development and design teams for action.
+
+
 # 3. Automatic software testing
 # 4. Designed test cases
