@@ -339,3 +339,202 @@ I completed the refinement of usability test cases.
 I will finish some tasks and refine the designs of the requirements I already created for this sprint.  
 - **What are the obstacles in my way?**
 I may need to refactor some parts of the project.  
+
+---
+# March 21st
+## Evidence
+<div align="center">
+<img src = "https://github.com/user-attachments/assets/9518f213-0785-4f5f-869f-a1c86405abfa" alt= "Form" width=800>
+</div>
+
+
+## General description
+The March 21st meeting of the TikTrack software project focused on:
+- Reviewing individual progress on assigned user stories.
+- Identifying the initial technical and integration challenges faced.
+- Planning adjustments and task refinements for the next stages of Sprint 2.
+
+## Checkpoint
+Each team member answered the agile methodology checkpoint questions:
+
+### Kristian
+- **What did I do?**  
+I implemented the invalid influencer management module, allowing supervisors to mark influencers as invalid and later restore them if necessary.  
+- **What am I going to do?**  
+I will refine the recovery system for invalid influencers and continue ensuring database updates are reflected correctly on the platform.  
+- **What are the obstacles in my way?**  
+Minor inconsistencies between UI and database status updates need to be polished.
+
+### Evelyn
+- **What did I do?**  
+I worked on the influencer comparison functionality, including selection limits and the dynamic comparison table. I also began the messaging system to contact influencers via TikTok.  
+- **What am I going to do?**  
+I will finish validating edge cases for influencer comparison and complete the messaging feature flow.  
+- **What are the obstacles in my way?**  
+Some integration challenges could arise when passing messages to TikTok’s interface.
+
+### Paulina
+- **What did I do?**  
+I started developing the search and filter functionality for influencer discovery, refining search criteria and filter options.  
+- **What am I going to do?**  
+I will implement the search execution logic and handle the no-results scenarios in both search and filter views.  
+- **What are the obstacles in my way?**  
+Pending adjustments on filter integration and performance optimizations for large influencer datasets.
+
+### Sebastián
+- **What did I do?**  
+I developed the user management panel, allowing administrators to view user details and prepared the edit and deactivate options through a modal.  
+- **What am I going to do?**  
+I will refine password handling for updates and improve password validation for greater security.  
+- **What are the obstacles in my way?**  
+Handling password rehashing after updates has presented some technical challenges that I need to address.
+
+---
+# March 28th
+## Evidence
+<div align="center">
+<img src = "https://github.com/user-attachments/assets/d90cb8c4-68a3-4690-86b3-d5d7ee6113a7" alt= "Form" width=800>
+</div>
+
+
+## General description
+The March 28th meeting of the TikTrack software project focused on:
+- Tracking the resolution of technical challenges identified in previous weeks.
+- Validating partial feature completions and planning final adjustments.
+- Emphasizing early detection of integration issues to prevent last-minute delays.
+
+## Checkpoint
+Each team member answered the agile methodology checkpoint questions:
+
+### Kristian
+- **What did I do?**  
+I finalized the invalid influencer management system, including the ability to mark and restore influencers from the invalid section.  
+- **What am I going to do?**  
+I will focus on reinforcing data consistency checks between the database and frontend interfaces.  
+- **What are the obstacles in my way?**  
+Ensuring real-time updates without inconsistencies still requires fine-tuning.
+
+### Evelyn
+- **What did I do?**  
+I completed the influencer comparison feature, allowing selection between 2 and 5 influencers and generating the comparison table. I also made progress on the message sending feature.  
+- **What am I going to do?**  
+I will polish validation flows for the messaging system to ensure a seamless user experience.  
+- **What are the obstacles in my way?**  
+Minor issues remain regarding user feedback when the message field is empty or incomplete.
+
+### Paulina
+- **What did I do?**  
+I progressed significantly on the influencer search and filter functionality, including basic search logic and initial filter setup.  
+- **What am I going to do?**  
+I will finish implementing combined search and filter functionality and handle empty state scenarios.  
+- **What are the obstacles in my way?**  
+Handling simultaneous filter and search operations efficiently is proving more complex than expected.
+
+### Sebastián
+- **What did I do?**  
+I completed the user management view for admins, including modals for editing user data and deactivating accounts.  
+- **What am I going to do?**  
+I will strengthen password validation rules and standardize error handling in user updates.  
+- **What are the obstacles in my way?**  
+Ensuring secure password handling after updates still requires additional safeguards.
+
+---
+# April 4th
+## Evidence
+<div align="center">
+<img src = "https://github.com/user-attachments/assets/974e0bec-8874-4f8c-a509-92e05020c28b" alt= "Form" width=800>
+</div>
+
+
+
+## General description
+The April 4th meeting of the TikTrack software project focused on:
+- Finalizing the majority of the functionalities planned for Sprint 2.
+- Identifying only minor adjustments and refinements pending before closing the sprint.
+- Highlighting significant improvements in communication, code consistency, and task delivery.
+
+## Checkpoint
+Each team member answered the agile methodology checkpoint questions:
+
+### Kristian
+- **What did I do?**  
+I ensured that the invalid influencer management flow is fully integrated and stable across the platform.  
+- **What am I going to do?**  
+I will perform final tests and validate edge cases related to influencer status updates.  
+- **What are the obstacles in my way?**  
+No major blockers at this point, only minor polish and validation tasks.
+
+### Evelyn
+- **What did I do?**  
+I completed testing of the influencer comparison feature and finalized the TikTok messaging feature with validation for empty fields and successful redirects.  
+- **What am I going to do?**  
+I will review and improve user feedback for error and success scenarios.  
+- **What are the obstacles in my way?**  
+Small UI inconsistencies during error handling need refinement.
+
+### Paulina
+- **What did I do?**  
+I finished implementing the influencer search and filter functionalities, including handling no-results scenarios.  
+- **What am I going to do?**  
+I will conduct final functional validations and polish filter responsiveness.  
+- **What are the obstacles in my way?**  
+Minor performance adjustments needed when combining multiple filters simultaneously.
+
+### Sebastián
+- **What did I do?**  
+I finalized the user management panel, ensuring the edit and deactivate user functionalities are working properly, and improved password validation for updates.  
+- **What am I going to do?**  
+I will focus on early self-testing of user flows before formal QA.  
+- **What are the obstacles in my way?**  
+No significant blockers, only minor improvements to the UX during the edit process.
+
+---
+# April 11th
+## Evidence
+<div align="center">
+<img src = "https://github.com/user-attachments/assets/bd982c99-0cf3-497a-a0dc-f08fdc1fae29" alt= "Form" width=800>
+</div>
+
+
+
+
+## General description
+The April 11th meeting of the TikTrack software project focused on:
+- Closing final pending tasks for Sprint 2.
+- Validating that all major functionalities were successfully implemented.
+- Confirming significant improvements in communication, code quality, and workflow efficiency across the team.
+
+## Checkpoint
+Each team member answered the agile methodology checkpoint questions:
+
+### Kristian
+- **What did I do?**  
+I completed the validation of the invalid influencer management flow, ensuring data consistency and restoring functionalities.  
+- **What am I going to do?**  
+I will assist in reviewing any final feedback or polishing tasks if necessary.  
+- **What are the obstacles in my way?**  
+None at the moment; work is stable.
+
+### Evelyn
+- **What did I do?**  
+I finalized all validations and testing for the influencer comparison and TikTok messaging functionalities, ensuring full usability.  
+- **What am I going to do?**  
+I will focus on polishing minor UX details identified during final tests.  
+- **What are the obstacles in my way?**  
+No blockers; only proactive refinements.
+
+### Paulina
+- **What did I do?**  
+I finished and validated the influencer search and filter system, ensuring correct behavior even in no-results cases.  
+- **What am I going to do?**  
+I will ensure all feedback from functional testing is addressed.  
+- **What are the obstacles in my way?**  
+No major obstacles remain; everything is aligned.
+
+### Sebastián
+- **What did I do?**  
+I completed the user management panel, including edit, update, and deactivate functionalities, and finalized password security improvements.  
+- **What am I going to do?**  
+I will polish minor UX elements and prepare for potential optimizations based on upcoming feedback.  
+- **What are the obstacles in my way?**  
+No obstacles; the flow is solid and ready.
