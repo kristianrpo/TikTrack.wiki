@@ -114,3 +114,65 @@ Sprint 1 focused on developing the core functionalities of **TikTrack**, resulti
 
 ## **8. Conclusion**
 Sprint 1 successfully delivered an **MVP** with core functionalities in place. However, improvements in **team communication, time estimation, and adherence to guidelines** will be critical for the success of the upcoming sprint. By addressing these challenges, the team can work more efficiently and deliver even better results in **Sprint 2**.  
+
+---
+
+# Sprint 2
+
+## **1. Retrospective Objective**
+This document summarizes the lessons learned, challenges, and improvements identified during **Sprint 2** of the **TikTrack project**. The ceremony took place on **27/04/2025**.
+
+## **2. Participants**
+- **Paulina Cerón Mancipe** – Scrum Master  
+- **Sebastian Jimenez Mercado** – Product Designer  
+- **Kristian Restrepo Osorio** – Architect  
+- **Evelyn Zapata Tobón** – Tester  
+- **Humberto** – Developer
+
+## **3. General Reflection on Sprint**
+Sprint 2 focused on expanding **TikTrack**'s functionalities with advanced user management, influencer classification controls, AI-based message improvements, influencer comparison features, and messaging automation.  
+The team made strong progress delivering complex user stories, although communication, time management, and adherence to technical standards remain important areas for continuous improvement.
+
+## **4. What Went Well**
+- **Successful delivery of advanced functionalities** – New features such as **user management**, **invalid influencer management**, **AI-assisted messaging**, **influencer comparison**, and **message automation** were implemented.
+- **Smooth collaboration during feature integration** – The team effectively merged developments from different areas without major code conflicts.
+- **Enhanced user experience in key flows** – Several interfaces were improved for better usability, particularly in user management and messaging flows.
+- **Timely execution of core tasks** – Despite sprint complexity, most key functionalities were completed as planned.
+
+## **5. Areas for Improvement**
+- **Team communication** – Some members still faced challenges without reporting them early, causing minor last-minute rushes.
+- **Time management** – Deadlines were again tight for certain tasks, highlighting the need for more precise time estimates and better task distribution.
+- **Consistency with coding standards** – Minor issues in naming conventions, component structuring, and adherence to agreed practices appeared during code reviews.
+- **Further UX refinement** – Some parts, especially in new sections like user management and modals, could benefit from additional design polish for consistency across the platform.
+
+## **6. Feedback from Each Member**
+
+### **Kristian Restrepo Osorio (Architect)**
+- **Positive:** We completed challenging user stories, and influencer management is now much more robust.  
+- **To Improve:** Stronger communication is still needed to avoid last-minute fixes.  
+- **Comments:**  
+  _"We are growing in functionality, but we must maintain quality by strengthening early communication and reinforcing coding discipline."_
+
+### **Anderson Sebastian Jimenez Mercado (Product Designer)**
+- **Positive:** Important user flows such as messaging and influencer management were polished and significantly enhanced.  
+- **To Improve:** There is still room to improve UI/UX consistency between older and newer sections.  
+- **Comments:**  
+  _"The progress is strong, but maintaining UX uniformity across modules must be a priority moving forward."_
+
+### **Evelyn Alejandra Zapata Tobón (Tester)**
+- **Positive:** Testing coverage was broader thanks to new scenarios like user editing and influencer comparison.  
+- **To Improve:** Minor bugs detected could have been avoided with tighter coding standards and more controlled testing during development.  
+- **Comments:**  
+  _"More preventive checks while developing would help us reduce small bugs before the testing stage."_  
+
+## **7. Action Items for the Next Sprint**
+- **Promote earlier communication of blockers:** Foster an environment where any challenges are shared immediately to avoid last-minute issues.
+- **Improve time estimation accuracy:** Allocate more realistic times to tasks, considering buffer periods for testing and unexpected issues.
+- **Enforce coding best practices:** Continue reviewing and standardizing code to avoid inconsistencies and technical debt.
+- **Enhance UX consistency:** Focus more on ensuring that new features match the visual language and usability standards of the platform.
+- **Strengthen early bug detection:** Encourage lightweight self-testing of features before they reach formal QA.
+
+## **8. Conclusion**
+Sprint 2 was a major step forward in enhancing **TikTrack**'s functionality and user experience.  
+The team demonstrated strong execution capabilities by delivering complex features. Nonetheless, there is a clear path for growth regarding **communication**, **time management**, and **adherence to standards**. Addressing these points will enable even greater success in **Sprint 3**.
+
