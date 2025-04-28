@@ -612,6 +612,39 @@ After completing the usability test, data will be collected and analyzed to eval
 
 
 # 3. Automatic software testing
+As part of the TikTrack Application development, we established a comprehensive suite of automated tests to validate the functionalities outlined in the backlog. For this, we employed End-to-End (E2E) testing to simulate real user interactions across the entire system. This approach was chosen because E2E tests are ideal for verifying complete workflows, as they assess the entire system—from the frontend to the backend—and ensure that all components work together seamlessly. By covering both user interfaces and data flows, these tests provide confidence that the system operates correctly and that the integrated features perform as expected in real-world scenarios.
+
+## 3.1. Selected Testing Tools
+We chose Cypress as our testing framework because it allows for fast, reliable, and scalable testing of modern web applications. Cypress provides a powerful API for interacting with the application in the same way a user would, making it easy to simulate complex scenarios and catch bugs early. Furthermore, we integrated Cypress with GitHub Actions, automating the testing process so that the tests are triggered on every pull request made to the staging and main branches. This ensures that any changes made to the application are automatically validated, helping us maintain the stability and quality of the system throughout development.
+
+## 3.2. Test Format and Fixtures
+Each Cypress test includes not only the test steps but also fixtures to guarantee a reliable interaction with the backend endpoints. These fixtures ensure that data required for the tests is provided consistently and accurately, allowing us to simulate real-world conditions while minimizing the risk of inconsistent results. By utilizing predefined data in the fixtures, we can control the flow of the application and ensure the correctness of the backend responses, which is crucial for verifying complex features like user authentication, data retrieval, and user interactions.
+
+## 3.3.  Test Descriptions and Justifications
+
+| **Test** | **Type** | **Justification** | **Covered Requirements** |
+|-------------------|---------------|-------------------|--------------------------|
+| **Login and Registration Page Tests**: Validation of the login and registration functionality and its interactions with the backend, ensuring authentication flows work correctly. | **E2E (End-to-End)**: This test type is selected to simulate real user behavior across the entire application flow, from the frontend to the database. | The need to verify login and registration as a critical part of system authentication. These tests ensure that routes and form validations behave correctly across different scenarios, considering both the database and backend as well as the user interface and its redirections. | FR19. Login user/supervisor accounts <br> FR15. Create supervisor/user account |
+| **Influencer Detail Page Tests**: Verification that the details of an influencer are displayed correctly when accessing their profile. This includes validating the displayed information, video loading, and account status. | **E2E**: The E2E test simulates the real user interaction with the influencer detail page, ensuring that all elements and data load correctly and include all necessary metrics for analyzing the profile, as well as validating redirections to other features like message sending. | Guaranteeing that the influencer's content is displayed correctly is essential since this is a core use case for users on the platform. Using E2E ensures that the data is retrieved from the database correctly and displayed to the user consistently. | FR02. Detail influencer |
+| **Influencer Index Page Tests**: Verification that the list of influencers and the comparison option work as expected, allowing users to select influencers and activate the comparison feature. | **E2E**: An E2E test is performed to ensure that the functionality for listing influencers and comparing them works correctly, verifying the interaction between components across the full flow. | It is crucial to verify that users can interact with influencer cards and perform comparisons smoothly. The E2E test guarantees that backend logic, from scraping to storage, is functioning correctly and that the frontend interacts properly with the backend logic. | FR03. List Influencers <br> FR13. Compare Metrics Between Influencers <br> FR01. Identify TikTok influencer <br> FR12. Scraping TikTok Users |
+| **Message Tests**: Verification that user-created message templates are displayed correctly and have proper interaction, allowing sending them both to influencers and to the message enhancement service. | **E2E**: This test type covers the entire message flow, from loading to user interactions, including template customization and sending. | Ensuring that messages are displayed correctly is essential for maintaining internal communication on the platform. In this specific case, E2E works well since it covers the interaction of both the user and external services. | FR05. Enhance message with AI <br> FR14. Write Influencer Messages <br> FR20. Send Message to Influencer |
+
+---
+
+## 3.4. Test Evidence
+
+### 3.4.1. Development Environment Results
+The screenshot below shows the successful execution of these tests, verifying that all functionalities are integrated correctly and behave as intended in the development environment.
+
+<img src="https://github.com/user-attachments/assets/52bd7f31-1d01-4111-abd8-82fc3d6a62cc" width="800"/>
+
+### 3.4.2. GitHub Actions Results
+
+This is the overview of the process and results of running the automated Cypress tests through GitHub Actions. 
+
+<img src="https://github.com/user-attachments/assets/5cfed198-3859-4760-8816-e41ee45bf3fe" width="800"/>
+<img src="https://github.com/user-attachments/assets/5f7795f3-3ef5-4d4b-8959-c05c8a5ebbc4" width="800"/>
+
 # 4. Test cases
 As part of the **TikTrack Application** development, we continued conducting **functionality tests** to validate the new and refined system features implemented during **Sprint 2**.  
 The testing strategy remained aligned with **Sprint 1**, but in this cycle, we **expanded the coverage** to include more detailed **UX, security**, and **performance validations**.
