@@ -458,11 +458,11 @@ Compared to Sprint 1, **testing efforts were expanded**, uncovering more complex
 
 Each bug was properly reported and tracked in the **[Test Project Board](https://github.com/users/kristianrpo/projects/4/views/5)**.
 
-## 5.1 Here are the major bugs reported:
+## 5.1. Here are the major bugs reported:
 
 ---
 
-### 5.1.1 🐞 Bug: Users Cannot Log In After Password Change
+### 5.1.1. 🐞 Bug: Users Cannot Log In After Password Change
 - **Reported By:** Kristian Restrepo Osorio  
 - **Date:** 26/04/2025  
 - **Severity:** High  
@@ -476,7 +476,7 @@ Scheduled for hotfix in Sprint 3.
 
 ---
 
-### 5.1.2 🐞 Bug: Insecure Login and Register Functionalities
+### 5.1.2. 🐞 Bug: Insecure Login and Register Functionalities
 - **Reported By:** Kristian Restrepo Osorio  
 - **Date:** 26/04/2025  
 - **Severity:** High  
@@ -490,7 +490,7 @@ Security policies were defined and will be enforced during Sprint 3.
 
 ---
 
-### 5.1.3 🐞 Bug: Functionalities Without Notifications
+### 5.1.3. 🐞 Bug: Functionalities Without Notifications
 - **Reported By:** Kristian Restrepo Osorio  
 - **Date:** 26/04/2025  
 - **Severity:** Medium  
@@ -504,7 +504,7 @@ Toast notification system integration scheduled for final polish.
 
 ---
 
-### 5.1.4 🐞 Bug: Unauthorized Users Can Manage Message Templates
+### 5.1.4. 🐞 Bug: Unauthorized Users Can Manage Message Templates
 - **Reported By:** Kristian Restrepo Osorio  
 - **Date:** 16/03/2025  
 - **Severity:** High  
@@ -518,7 +518,7 @@ Authentication validation for templates was prioritized and secured.
 
 ---
 
-### 5.1.5 🐞 Bug: Influencer Card When Comparison Is Activated
+### 5.1.5. 🐞 Bug: Influencer Card When Comparison Is Activated
 - **Reported By:** Kristian Restrepo Osorio  
 - **Date:** 26/04/2025  
 - **Severity:** Medium  
@@ -532,7 +532,7 @@ Improved interaction logic between selection mode and detail navigation.
 
 ---
 
-### 5.1.6 🐞 Bug: Scrapper and Sending Message Error When They Run Simultaneously
+### 5.1.6. 🐞 Bug: Scrapper and Sending Message Error When They Run Simultaneously
 - **Reported By:** Kristian Restrepo Osorio  
 - **Date:** 26/04/2025  
 - **Severity:** High  
@@ -546,7 +546,7 @@ Resource isolation strategies will be applied in Sprint 3.
 
 ---
 
-### 5.1.7 🐞 Bug: General Responsive Errors
+### 5.1.7. 🐞 Bug: General Responsive Errors
 - **Reported By:** Kristian Restrepo Osorio  
 - **Date:** 26/04/2025  
 - **Severity:** Medium  
