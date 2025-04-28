@@ -398,4 +398,162 @@ After completing the usability test, data will be collected and analyzed to eval
 
 
 # 3. Automatic software testing
-# 4. Designed test cases
+# 4. Test cases
+As part of the **TikTrack Application** development, we continued conducting **functionality tests** to validate the new and refined system features implemented during **Sprint 2**.  
+The testing strategy remained aligned with **Sprint 1**, but in this cycle, we **expanded the coverage** to include more detailed **UX, security**, and **performance validations**.
+
+All test cases were documented and tracked using **GitHub Projects** in **[TikTrack Tests Board](https://github.com/users/kristianrpo/projects/4/views/5)**, maintaining the structured format established previously.
+
+
+
+
+## 6.1. **Approach to Functional Testing**
+The **functional testing process** for Sprint 2 followed these steps:
+
+1. **Requirement Analysis:**  
+   - Reviewed all new user stories and updated acceptance criteria.  
+   - Focused heavily on **admin functionalities**, **user management**, and **messaging improvements**.
+
+2. **Test Case Design:**  
+   - Each test case included:  
+     - **Preconditions** (required initial state)  
+     - **Step-by-step instructions**  
+     - **Expected results**  
+     - **Evidence** (screenshots, logs)
+
+3. **Test Execution:**  
+   - Each functionality was tested across **multiple scenarios**, including **edge cases**.  
+   - Each case received a status:  
+     - **Passed** – Functionality worked correctly.  
+     - **Failed** – A defect was detected.  
+     - **In Progress** – Still under validation.
+
+4. **Regression Testing:**  
+   - After identifying major bugs, **regression tests** were performed to verify the stability of fixes across critical paths.
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/53690940-4e3b-4c59-a4c4-e96f1d3ee94b" alt="Test Evidence" width=1000> 
+</div>
+
+
+## 4.2. **Example Functional Test Execution**
+One example of a completed functional test from Sprint 2:  
+<div align="center">
+ <img src="https://github.com/user-attachments/assets/83d304c7-e7ba-46e2-a908-1fe366bcabae" alt="Test Evidence" width=700>
+</div>
+
+
+This case validated **the user management functionality** where administrators can edit user data securely.
+
+## 4.3. **Next Steps**
+**Continuous Testing:**  
+- Continue applying **regression testing** after each major update to maintain stability.  
+- Expand **security testing** especially on critical flows like user management, login, and messaging.
+
+---
+
+# 7. Bug Report
+During **Sprint 2**, several bugs were identified during functional, security, and UX testing.  
+Compared to Sprint 1, **testing efforts were expanded**, uncovering more complex issues related to user authentication, system responsiveness, and concurrent task management.
+
+Each bug was properly reported and tracked in the **[Test Project Board](https://github.com/users/kristianrpo/projects/4/views/5)**.
+
+Here are the major bugs reported:
+
+---
+
+### 🐞 Bug: Users Cannot Log In After Password Change
+- **Reported By:** Kristian Restrepo Osorio  
+- **Date:** 26/04/2025  
+- **Severity:** High  
+- **Affected Feature:** User Management / Password Reset  
+
+**Description:**  
+After an administrator changes a user’s password, the user is unable to log in with the new password due to missing re-hashing during update.
+
+**Status:**  
+Scheduled for hotfix in Sprint 3.
+
+---
+
+### 🐞 Bug: Insecure Login and Register Functionalities
+- **Reported By:** Kristian Restrepo Osorio  
+- **Date:** 26/04/2025  
+- **Severity:** High  
+- **Affected Feature:** User Authentication (Register & Login)  
+
+**Description:**  
+Weak password validation, duplicate email/username allowance, and lack of proper error feedback were identified.
+
+**Status:**  
+Security policies were defined and will be enforced during Sprint 3.
+
+---
+
+### 🐞 Bug: Functionalities Without Notifications
+- **Reported By:** Kristian Restrepo Osorio  
+- **Date:** 26/04/2025  
+- **Severity:** Medium  
+- **Affected Feature:** User Management, Login, Registration  
+
+**Description:**  
+Lack of success/error notifications during critical flows like user edits, registration, and login, reducing user feedback clarity.
+
+**Status:**  
+Toast notification system integration scheduled for final polish.
+
+---
+
+### 🐞 Bug: Unauthorized Users Can Manage Message Templates
+- **Reported By:** Kristian Restrepo Osorio  
+- **Date:** 16/03/2025  
+- **Severity:** High  
+- **Affected Feature:** Message Templates  
+
+**Description:**  
+Non-logged-in users could access and modify message templates.
+
+**Status:**  
+Authentication validation for templates was prioritized and secured.
+
+---
+
+### 🐞 Bug: Influencer Card When Comparison Is Activated
+- **Reported By:** Kristian Restrepo Osorio  
+- **Date:** 26/04/2025  
+- **Severity:** Medium  
+- **Affected Feature:** Compare Metrics Between Influencers  
+
+**Description:**  
+After cancelling comparison mode, influencer cards remained visually selected, and clicking outside selection areas triggered unexpected navigation.
+
+**Status:**  
+Improved interaction logic between selection mode and detail navigation.
+
+---
+
+### 🐞 Bug: Scrapper and Sending Message Error When They Run Simultaneously
+- **Reported By:** Kristian Restrepo Osorio  
+- **Date:** 26/04/2025  
+- **Severity:** High  
+- **Affected Feature:** Scrapper (Influencers & Messaging)  
+
+**Description:**  
+Concurrent tasks using the same WebDriver instance caused failures.
+
+**Status:**  
+Resource isolation strategies will be applied in Sprint 3.
+
+---
+
+### 🐞 Bug: General Responsive Errors
+- **Reported By:** Kristian Restrepo Osorio  
+- **Date:** 26/04/2025  
+- **Severity:** Medium  
+- **Affected Feature:** UI/UX Responsiveness (Various Pages)  
+
+**Description:**  
+UI/UX inconsistencies identified on mobile views, including carousel misalignments, unnecessary scrolls, and input width inconsistencies.
+
+**Status:**  
+Responsive fixes are scheduled for completion early in Sprint 3.
