@@ -1,17 +1,16 @@
 # 1. Second version of the business plan
-# 6. Marketing and Sales Strategy
-
-## 6.1 Market Positioning
+## 1.6. Marketing and Sales Strategy
+### 1.6.1. Market Positioning
 TikTrack will position itself as a specialized solution for recruiters seeking to expand job visibility in underserved Colombian regions through social media influencers. The platform bridges the employment gap between urban centers and remote areas by leveraging the reach and credibility of local TikTok creators.
 
-## 6.2 Target Audience
+### 1.6.2. Target Audience
 - **Primary:** Magneto employees (recruiters and marketing analysts)
 - **Secondary:** Magneto administrators and supervisors
 - **Tertiary:** Companies using Magneto's platform for recruitment in underserved regions
 
-## 6.3 Marketing Channels and Tactics
+### 1.6.3. Marketing Channels and Tactics
 
-### 6.3.1 Internal Marketing
+#### 1.6.3.1. Internal Marketing
 1. **Product Demonstrations**
    - Executive presentations showcasing TikTrack's capabilities and ROI potential
    - Live demonstrations for recruitment teams highlighting specific use cases
@@ -27,7 +26,7 @@ TikTrack will position itself as a specialized solution for recruiters seeking t
    - Advanced feature workshops for power users
    - Certification program for platform specialists
 
-### 6.3.2 External Marketing
+####  1.6.3.2. External Marketing
 1. **Content Marketing**
    - Blog posts on innovative recruitment techniques
    - White papers on social media's impact on talent acquisition
@@ -43,9 +42,9 @@ TikTrack will position itself as a specialized solution for recruiters seeking t
    - Social media content highlighting success stories
    - Email campaigns targeting decision-makers
 
-## 6.4 Sales Strategy
+### 1.6.4. Sales Strategy
 
-### 6.4.1 Adoption Phases
+#### 1.6.4.1. Adoption Phases
 1. **Phase 1 (Months 1-3): Pilot Program**
    - Target: 5-7 users from Magneto's recruitment team
    - Focus: Core functionality testing and feedback collection
@@ -61,7 +60,7 @@ TikTrack will position itself as a specialized solution for recruiters seeking t
    - Focus: Maximizing platform value and measuring ROI
    - Key metric: Recruitment outcomes in underserved regions
 
-### 6.4.2 Subscription Model Implementation
+#### 1.6.4.2. Subscription Model Implementation
 TikTrack will implement a tiered subscription model:
 
 1. **Basic Package ($3,500/month)**
@@ -76,15 +75,15 @@ TikTrack will implement a tiered subscription model:
    - Strategic upsell opportunity after demonstrating value
    - Positioned as comprehensive solution for organization-wide adoption
 
-### 6.4.3 User Retention Strategy
+#### 1.6.4.3. User Retention Strategy
 - Regular check-ins with active users
 - Continuous feature improvements based on feedback
 - Performance analysis workshops showing recruitment gains
 - Recognition program for power users and champions
 
-# 7. Finances
+## 1.7. Finances
 
-## 7.1 Pre-operational Budget
+### 1.7.1. Pre-operational Budget
 
 | CATEGORY | SOURCES | TOTAL |
 |---|---|---|
@@ -116,9 +115,9 @@ TikTrack will implement a tiered subscription model:
 
 **Note**: The total pre-operational investment is $81,500, which exceeds the initial development estimate ($61,500) in the financial projections due to additional marketing expenses and expanded personnel costs to ensure quality implementation.
 
-## 7.2 Operational Budget
+### 1.7.2. Operational Budget
 
-### 7.2.1 Fixed Costs (Monthly)
+#### 1.7.2.1. Fixed Costs (Monthly)
 
 | Item | Monthly Cost |
 |---|---|
@@ -129,7 +128,7 @@ TikTrack will implement a tiered subscription model:
 | Administrative overhead | $1,100 |
 | **TOTAL FIXED COSTS** | **$11,800** |
 
-### 7.2.2 Variable Costs
+#### 1.7.2.2. Variable Costs
 
 | Item | Cost per Unit/Client |
 |---|---|
@@ -139,7 +138,7 @@ TikTrack will implement a tiered subscription model:
 | Technical support tickets (per resolution) | $25 |
 | Marketing materials for specific campaigns | $150 |
 
-## 7.3 Products and Services
+### 1.7.3. Products and Services
 
 | Product/Service | Value per Unit/Client |
 |---|---|
@@ -150,7 +149,7 @@ TikTrack will implement a tiered subscription model:
 | Custom influencer campaign setup | $1,500/campaign |
 | Advanced analytics package (add-on) | $800/month |
 
-## 7.4 First Year Operation Projection
+### 1.7.4. First Year Operation Projection
 
 | Month | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -179,7 +178,7 @@ TikTrack will implement a tiered subscription model:
 ![image](https://github.com/user-attachments/assets/39fc3790-637a-4acf-ac3e-410bfef211e8)
 
 
-## 7.5 Five-Year Financial Projection
+### 1.7.5. Five-Year Financial Projection
 
 | Year | Subscribers | Package Distribution | Annual Revenue | Operating Expenses | Net Profit/Loss | Cumulative Profit/Loss |
 |------|------------|---------------------|----------------|-------------------|-----------------|------------------------|
@@ -189,7 +188,7 @@ TikTrack will implement a tiered subscription model:
 | 4    | 12         | 4 Basic, 6 Pro, 2 Ent | $979,200     | $234,000          | $745,200        | $1,157,800             |
 | 5    | 18         | 6 Basic, 9 Pro, 3 Ent | $1,468,800   | $320,400          | $1,148,400      | $2,306,200             |
 
-## 7.6 Break-even Analysis
+### 1.7.6. Break-even Analysis
 
 The break-even point for TikTrack is projected to occur during Month 16 (Q2 of Year 2), when cumulative revenue surpasses the cumulative expenses. This timing aligns with the growth phase of the product lifecycle, where more advanced features will be implemented based on user feedback.
 
@@ -200,7 +199,7 @@ The break-even point for TikTrack is projected to occur during Month 16 (Q2 of Y
 - Return on Initial Investment by End of Year 2: 30.7% ($25,000/$81,500)
 - Return on Initial Investment by End of Year 3: 506% ($412,600/$81,500)
 
-## 7.7 Financial Analysis
+### 1.7.7. Financial Analysis
 
 TikTrack's financial strategy is built on a progressive adoption model with initially conservative revenue projections. While the first year shows a planned operating loss, this is expected for SaaS platforms during their establishment phase. The financial viability becomes clear in Year 2 with the addition of new subscribers and increased adoption of premium features and add-ons.
 
