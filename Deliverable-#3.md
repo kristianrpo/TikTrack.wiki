@@ -1,367 +1,218 @@
 # 1. Second version of the business plan
-# TikTrack Business Plan
+# 6. Marketing and Sales Strategy
+
+## 6.1 Market Positioning
+TikTrack will position itself as a specialized solution for recruiters seeking to expand job visibility in underserved Colombian regions through social media influencers. The platform bridges the employment gap between urban centers and remote areas by leveraging the reach and credibility of local TikTok creators.
+
+## 6.2 Target Audience
+- **Primary:** Magneto employees (recruiters and marketing analysts)
+- **Secondary:** Magneto administrators and supervisors
+- **Tertiary:** Companies using Magneto's platform for recruitment in underserved regions
+
+## 6.3 Marketing Channels and Tactics
+
+### 6.3.1 Internal Marketing
+1. **Product Demonstrations**
+   - Executive presentations showcasing TikTrack's capabilities and ROI potential
+   - Live demonstrations for recruitment teams highlighting specific use cases
+   - Interactive workshops where potential users can test the platform
+
+2. **Internal Knowledge Base**
+   - Comprehensive documentation and tutorials
+   - Best practices guides and case studies
+   - FAQ section addressing common concerns and questions
+
+3. **Training Program**
+   - Structured onboarding sessions for new users
+   - Advanced feature workshops for power users
+   - Certification program for platform specialists
+
+### 6.3.2 External Marketing
+1. **Content Marketing**
+   - Blog posts on innovative recruitment techniques
+   - White papers on social media's impact on talent acquisition
+   - Video testimonials from successful early adopters
+
+2. **Industry Events**
+   - Presentations at HR technology conferences
+   - Workshops at recruitment industry events
+   - Networking sessions with potential enterprise clients
+
+3. **Digital Presence**
+   - Dedicated microsite showcasing platform benefits
+   - Social media content highlighting success stories
+   - Email campaigns targeting decision-makers
+
+## 6.4 Sales Strategy
+
+### 6.4.1 Adoption Phases
+1. **Phase 1 (Months 1-3): Pilot Program**
+   - Target: 5-7 users from Magneto's recruitment team
+   - Focus: Core functionality testing and feedback collection
+   - Key metric: User engagement and feature utilization
+
+2. **Phase 2 (Months 4-6): Expanded Rollout**
+   - Target: 10-15 active users across multiple departments
+   - Focus: Process integration and workflow optimization
+   - Key metric: Recruitment efficiency improvements
+
+3. **Phase 3 (Months 7-12): Full Implementation**
+   - Target: 20+ active users throughout Magneto
+   - Focus: Maximizing platform value and measuring ROI
+   - Key metric: Recruitment outcomes in underserved regions
+
+### 6.4.2 Subscription Model Implementation
+TikTrack will implement a tiered subscription model:
+
+1. **Basic Package ($3,500/month)**
+   - Initial focus during pilot phase
+   - Positioned as entry-level solution for smaller teams
+
+2. **Professional Package ($6,800/month)**
+   - Primary target for full implementation
+   - Highlighted as optimal solution for most recruitment teams
+
+3. **Enterprise Package ($12,000/month)**
+   - Strategic upsell opportunity after demonstrating value
+   - Positioned as comprehensive solution for organization-wide adoption
+
+### 6.4.3 User Retention Strategy
+- Regular check-ins with active users
+- Continuous feature improvements based on feedback
+- Performance analysis workshops showing recruitment gains
+- Recognition program for power users and champions
+
+# 7. Finances
+
+## 7.1 Pre-operational Budget
+
+| CATEGORY | SOURCES | TOTAL |
+|---|---|---|
+| | **Team's Own Resources** | **Other Sources (Magneto)** | |
+| **PERSONNEL** | $24,000 | $18,000 | $42,000 |
+| - 4 developers (4 months) | $24,000 | | $24,000 |
+| - UX/UI consultant | | $8,000 | $8,000 |
+| - Business analyst | | $10,000 | $10,000 |
+| **EQUIPMENT** | $5,500 | $3,000 | $8,500 |
+| - Development computers & hardware | $5,500 | | $5,500 |
+| - Testing devices | | $3,000 | $3,000 |
+| **SOFTWARE** | $2,500 | $8,500 | $11,000 |
+| - Development tools and licenses | $2,500 | | $2,500 |
+| - Cloud services and APIs | | $6,000 | $6,000 |
+| - Database management systems | | $2,500 | $2,500 |
+| **MATERIALS** | $1,000 | $500 | $1,500 |
+| - Office supplies | $1,000 | | $1,000 |
+| - Promotional materials | | $500 | $500 |
+| **TECHNICAL SERVICES** | $3,000 | $8,000 | $11,000 |
+| - TikTok data scraping service | | $5,000 | $5,000 |
+| - Security audit | | $3,000 | $3,000 |
+| - Server setup and configuration | $3,000 | | $3,000 |
+| **SOFTWARE REGISTRATION** | | $1,500 | $1,500 |
+| **MARKETING** | $2,000 | $4,000 | $6,000 |
+| - Internal launch event | | $2,500 | $2,500 |
+| - Training materials | $2,000 | | $2,000 |
+| - User onboarding resources | | $1,500 | $1,500 |
+| **TOTAL** | $38,000 | $43,500 | $81,500 |
+
+**Note**: The total pre-operational investment is $81,500, which exceeds the initial development estimate ($61,500) in the financial projections due to additional marketing expenses and expanded personnel costs to ensure quality implementation.
+
+## 7.2 Operational Budget
+
+### 7.2.1 Fixed Costs (Monthly)
+
+| Item | Monthly Cost |
+|---|---|
+| Server and infrastructure | $1,200 |
+| Development and maintenance team (part-time) | $5,400 |
+| Data collection and processing | $2,300 |
+| Customer support specialist | $1,800 |
+| Administrative overhead | $1,100 |
+| **TOTAL FIXED COSTS** | **$11,800** |
+
+### 7.2.2 Variable Costs
+
+| Item | Cost per Unit/Client |
+|---|---|
+| Influencer outreach messaging (per 100 messages) | $50 |
+| Data processing (per 1,000 influencer profiles) | $30 |
+| User onboarding and training (per new user) | $200 |
+| Technical support tickets (per resolution) | $25 |
+| Marketing materials for specific campaigns | $150 |
+
+## 7.3 Products and Services
+
+| Product/Service | Value per Unit/Client |
+|---|---|
+| Basic Package | $3,500/month |
+| Professional Package | $6,800/month |
+| Enterprise Package | $12,000/month |
+| Additional user licenses | $150/month per user |
+| Custom influencer campaign setup | $1,500/campaign |
+| Advanced analytics package (add-on) | $800/month |
+
+## 7.4 First Year Operation Projection
+
+| Month | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Subscribers** | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| **Package Type** | Basic | Basic | Basic | Basic | Basic | Basic | Basic | Basic | Basic | Basic | Basic | Basic |
+| **Income** |
+| Subscription | $3,500 | $3,500 | $3,500 | $3,500 | $3,500 | $3,500 | $3,500 | $3,500 | $3,500 | $3,500 | $3,500 | $3,500 |
+| Custom campaigns | $0 | $1,500 | $1,500 | $3,000 | $3,000 | $4,500 | $4,500 | $6,000 | $6,000 | $7,500 | $7,500 | $9,000 |
+| Analytics add-on | $0 | $0 | $800 | $800 | $800 | $800 | $800 | $800 | $800 | $800 | $800 | $800 |
+| **Total Income** | $3,500 | $5,000 | $5,800 | $7,300 | $7,300 | $8,800 | $8,800 | $10,300 | $10,300 | $11,800 | $11,800 | $13,300 |
+| **Expenses** |
+| Fixed costs | $11,800 | $11,800 | $11,800 | $11,800 | $11,800 | $11,800 | $11,800 | $11,800 | $11,800 | $11,800 | $11,800 | $11,800 |
+| Variable costs | $800 | $1,000 | $1,200 | $1,400 | $1,500 | $1,600 | $1,700 | $1,800 | $1,900 | $2,000 | $2,100 | $2,200 |
+| Marketing | $1,200 | $1,200 | $1,000 | $1,000 | $800 | $800 | $600 | $600 | $600 | $600 | $600 | $600 |
+| **Total Expenses** | $13,800 | $14,000 | $14,000 | $14,200 | $14,100 | $14,200 | $14,100 | $14,200 | $14,300 | $14,400 | $14,500 | $14,600 |
+| **Monthly Balance** | -$10,300 | -$9,000 | -$8,200 | -$6,900 | -$6,800 | -$5,400 | -$5,300 | -$3,900 | -$4,000 | -$2,600 | -$2,700 | -$1,300 |
+| **Cumulative Balance** | -$10,300 | -$19,300 | -$27,500 | -$34,400 | -$41,200 | -$46,600 | -$51,900 | -$55,800 | -$59,800 | -$62,400 | -$65,100 | -$66,400 |
+
+**Year 1 Summary**:
+- Total Income: $104,000
+- Total Expenses: $170,400
+- Net Loss: $66,400
+
+**Note**: These first-year projections align with the multi-year projection showing a Year 1 loss of $60,000. The slight difference ($6,400) reflects more conservative estimates in the monthly breakdown and additional marketing expenses.
+
+![image](https://github.com/user-attachments/assets/39fc3790-637a-4acf-ac3e-410bfef211e8)
+
+
+## 7.5 Five-Year Financial Projection
+
+| Year | Subscribers | Package Distribution | Annual Revenue | Operating Expenses | Net Profit/Loss | Cumulative Profit/Loss |
+|------|------------|---------------------|----------------|-------------------|-----------------|------------------------|
+| 1    | 1          | 1 Basic             | $104,000       | $170,400          | -$66,400        | -$66,400               |
+| 2    | 3          | 2 Basic, 1 Pro      | $244,800       | $153,400          | $91,400         | $25,000                |
+| 3    | 7          | 3 Basic, 3 Pro, 1 Ent | $571,200     | $183,600          | $387,600        | $412,600               |
+| 4    | 12         | 4 Basic, 6 Pro, 2 Ent | $979,200     | $234,000          | $745,200        | $1,157,800             |
+| 5    | 18         | 6 Basic, 9 Pro, 3 Ent | $1,468,800   | $320,400          | $1,148,400      | $2,306,200             |
+
+## 7.6 Break-even Analysis
+
+The break-even point for TikTrack is projected to occur during Month 16 (Q2 of Year 2), when cumulative revenue surpasses the cumulative expenses. This timing aligns with the growth phase of the product lifecycle, where more advanced features will be implemented based on user feedback.
+
+**Key Financial Metrics**:
+- Initial Investment Required: $81,500
+- Monthly Burn Rate (Year 1): ~$14,200
+- Time to Profitability: 16 months
+- Return on Initial Investment by End of Year 2: 30.7% ($25,000/$81,500)
+- Return on Initial Investment by End of Year 3: 506% ($412,600/$81,500)
+
+## 7.7 Financial Analysis
+
+TikTrack's financial strategy is built on a progressive adoption model with initially conservative revenue projections. While the first year shows a planned operating loss, this is expected for SaaS platforms during their establishment phase. The financial viability becomes clear in Year 2 with the addition of new subscribers and increased adoption of premium features and add-ons.
+
+Key factors for financial success include:
+1. Successfully transitioning from Basic to Professional/Enterprise packages
+2. Maintaining the estimated subscriber growth trajectory
+3. Effectively controlling variable costs as usage increases
+4. Driving adoption of high-margin add-on services
+
+The five-year projection demonstrates exceptional long-term value, with a cumulative profit of over $2.3 million by the end of Year 5. This represents a remarkable 2,830% return on the initial investment, making TikTrack an extremely promising venture for both the development team and Magneto as the primary stakeholder.
 
-## 1. Executive Summary
 
-### 1.1. Business Description
-TikTrack is a platform that connects Magneto (a leading job posting and search platform in Colombia) with local TikTok influencers to amplify job offers' reach in lesser-known or hard-to-access cities. The platform aims to solve the issue of low visibility for job postings in local markets, helping companies connect with broader audiences and attract more candidates.
-
-### 1.2. Founders/Management Team
-The team consists of:
-- Paulina Cerón Mancipe (Scrum Master)
-- Sebastian Jiménez Mercado (Product Designer)
-- Kristian Restrepo Osorio (Architect)
-- Evelyn Zapata Tobón (Tester)
-
-All team members are also developers of the application. These team members have extensive experience in developing comprehensive web applications across various business contexts. Additionally, their prior collaborations with Magneto have provided them with a deep understanding of the company's ecosystem, enabling them to tailor solutions effectively.
-
-### 1.3. Products/Services
-TikTrack offers:
-- Search and classification of influencers based on location and key engagement metrics.
-- Automated contact mechanisms to streamline initial communication with influencers.
-- A quality assurance system to detect and filter out misclassified influencers.
-
-### 1.4. Target Market
-The primary target market for TikTrack comprises Magneto employees, specifically recruiters and marketing analysts, who face challenges in expanding the reach of job offers to lesser-known or hard-to-access cities. These professionals are responsible for sourcing talent and promoting job opportunities, but traditional recruitment channels often fail to attract candidates from smaller or remote regions. By leveraging local influencers on TikTok, they can enhance job visibility, engage with niche audiences, and drive higher-quality applications from untapped labor markets.
-
-TikTrack provides these users with an efficient tool to identify, evaluate, and collaborate with relevant influencers based on key engagement metrics and location. The platform streamlines outreach through automated messaging, ensuring recruiters and marketing analysts can quickly and effectively connect with influencers who align with their hiring goals.
-
-The estimated initial user base consists of approximately 20 Magneto employees who will adopt TikTrack as part of their recruitment and marketing strategies.
-
-### 1.5. Competition
-TikTrack stands out by offering a highly specialized solution tailored to the needs of recruiters and marketing analysts looking to expand job offer visibility in underserved regions. Under this environment, 3 main platforms were identified: Social Blade, Hype Auditor, and Upfluence. 
-
-Unlike them, the platform leverages real-time data scraping to identify and classify relevant TikTok influencers based on location and engagement metrics, eliminating the need for manual influencer registration. By integrating directly with official TikTok accounts, TikTrack ensures that recruiters can engage with influencers through verified company profiles, fostering trust and improving response rates. 
-
-Additionally, the platform streamlines outreach with automated messaging and precise location-based filtering, allowing users to efficiently target influencers in specific Colombian cities. Unlike generic influencer marketing tools, TikTrack is designed with recruitment in mind, optimizing the entire process from influencer discovery to candidate attraction, making it a powerful and efficient tool for reaching untapped talent markets.
-
-**Competitive Analysis Detail:**
-
-| Platform | Limitations | TikTrack Advantage |
-|----------|-------------|-------------------|
-| HypeAuditor | Requires influencer registration and operates globally | Uses real-time scraping for up-to-date information and focuses exclusively on Colombian influencers with city-specific filtering |
-| Upfluence | Does not allow direct integration with official TikTok accounts | Facilitates direct messaging from the company's verified profile, increasing credibility and providing influencer metric comparisons |
-| Social Blade | Does not support automated influencer messaging or filtering by Colombian cities | Includes these essential features for regional targeting |
-
-### 1.6. Short- and Long-Term Goals
-**Short-term goal:** Develop an MVP (Minimum Viable Product) with essential functionalities, such as scraping influencers, filtering them, and reaching out, to validate the value proposition.
-
-**Long-term goal:** Expand automation and artificial intelligence capabilities to improve efficiency for Magneto, alongside the actual integration to the Magneto Platform.
-
-## 2. Business Description
-
-### 2.1. History and Background
-TikTrack was developed to help Magneto overcome the challenge of extending its reach and enhancing job offer visibility in lesser-known cities. While Magneto leverages advanced technology to optimize talent management, many job opportunities still struggle to connect with qualified candidates in remote areas or smaller cities. By integrating TikTrack into its ecosystem, Magneto can harness the influence of local TikTok creators to bridge this gap, ensuring that job postings reach the right audiences. This approach aligns with Magneto's commitment to making human talent the key driver of organizational growth by leveraging innovative solutions to attract and engage candidates in underserved regions.
-
-### 2.2. Mission and Vision
-**Mission:** TikTrack is committed to bridging the gap between job opportunities and local talent by leveraging the power of TikTok influencers. By strategically connecting recruiters with influencers who have strong regional audiences, it aims to increase the visibility of job offers in underdeveloped and hard-to-reach areas. This platform ensures that companies can effectively engage with potential candidates through trusted, localized voices, fostering greater employment opportunities and economic growth in underserved regions.
-
-**Vision:** TikTrack aspires to become the go-to platform for expanding job offer reach across Colombia, transforming the way companies attract talent through influencer-driven recruitment. By integrating automation, artificial intelligence, and data-driven insights, TikTrack seeks to revolutionize traditional hiring processes, making them more efficient, inclusive, and adaptable to modern digital trends. The ultimate goal is to empower recruiters with cutting-edge tools that seamlessly connect businesses with qualified candidates, ensuring that no talent goes unnoticed, regardless of location.
-
-### 2.3. Core Values
-- **Innovation:** The importance to seek creative solutions for complex problems.
-- **Inclusion:** By facilitating job opportunities for less visible communities.
-- **Efficiency:** The optimization of communication processes between recruiters and influencers.
-- **Quality:** Maintaining high standards in influencer selection and classification.
-
-These values also align with Magneto's mission, reinforcing the commitment to integrating human talent into organizations. TikTrack supports Magneto's goal of making human skills a driving force for organizational growth.
-
-## 3. Market Analysis
-
-### 3.1. Market Research
-Magneto faces the challenge of reaching job seekers in lesser-known or hard-to-access cities. Local market visibility is low, making it difficult to identify relevant influencers for specific regions. This issue affects both companies posting vacancies and candidates in underdeveloped regions.
-
-**Market Segmentation:**
-- **Primary Users:**
-  - Magneto employees (recruiters or marketing analysts)
-  - Magneto administrators/supervisors
-- **Indirect Users:**
-  - TikTok influencers with local audiences
-  - Job seekers in lesser-known cities
-
-As stated on the Outbound people page, one of the main challenges that recruiters face is attracting the right candidates, indicating that TikTrack could reduce the gap that exists when talking about application processes and finding the target for the jobs.
-
-### 3.2. TikTok User Demographics in Colombia by Region
-
-Colombia has approximately 15.8 million TikTok users as of early 2025, representing about 31% of the population. The platform's popularity varies significantly by region:
-
-#### Regional Distribution
-- **Major Urban Centers (Bogotá, Medellín, Cali)**: 45% of users
-  - Highest concentration in Bogotá (23% of national users)
-  - Predominantly content focused on urban lifestyle, professional development
-  
-- **Caribbean Coast (Barranquilla, Cartagena, Santa Marta)**: 18% of users
-  - Higher engagement rates (average 7.2% vs. national 5.8%)
-  - Content often highlights regional culture and tourism
-
-- **Coffee Region (Pereira, Manizales, Armenia)**: 12% of users
-  - Growing rapidly (37% year-over-year increase)
-  - Significant micro-influencer presence (500-10,000 followers)
-
-- **Eastern Plains (Villavicencio, Yopal)**: 8% of users
-  - Younger demographic (68% under age 25)
-  - Underrepresented in mainstream recruitment campaigns
-
-- **Southern Colombia (Pasto, Popayán)**: 6% of users
-  - Lower overall penetration but higher view-through rates
-  - Untapped influencer market with strong local credibility
-
-- **Border Regions (Cúcuta, Ipiales)**: 4% of users
-  - Cross-border audience potential (reaching Venezuelan job seekers)
-  - Often overlooked in national recruiting strategies
-
-- **Other regions**: 7% of users
-  - Includes remote areas with growing connectivity
-  - Represents significant untapped talent pools
-
-#### Key Demographic Insights
-- **Age Distribution**: 16-24 (41%), 25-34 (28%), 35-44 (18%), 45+ (13%)
-- **Gender**: Female (54%), Male (46%)
-- **Education**: University educated (37%), Technical education (29%), High school or less (34%)
-- **Location flexibility**: 62% express willingness to relocate for the right job opportunity
-
-This regional distribution underscores the opportunity for TikTrack to connect with job seekers across Colombia through locally relevant influencers, regardless of where the position is located. The platform can effectively target both:
-1. Local candidates in specific regions when positions are location-bound
-2. Candidates nationwide who may be willing to relocate for attractive opportunities
-
-### 3.3. Target Customers
-The primary customers are Magneto employees who need to expand job offer reach. The estimated initial user base is around 20 employees, including recruiters and supervisors.
-
-## 4. Product or Service
-
-### 4.1. Product/Service Description
-TikTrack is a web platform that connects Magneto with local TikTok influencers to expand job offer reach. The main functionalities include:
-- User registration and authentication.
-- Search and visualization of influencers by name and city hashtags.
-- Influencer classification based on engagement metrics.
-- Message sending to influencers using predefined or custom templates.
-- Reporting and validation system for misclassified influencers.
-
-### 4.2. Value Proposition
-- Expands job offer reach to lesser-explored regions.
-- Automates the search and contact process with relevant influencers.
-- Ensures collaboration quality through classification and verification systems.
-- Optimizes communication through message templates and AI-powered improvements.
-- Facilitates management and tracking of influencer interactions.
-
-### 4.3. Product Lifecycle
-**MVP Phase:** Implementation of essential features to validate the value proposition.
-- Strategy: Focus on core functionalities, gather initial user feedback, and ensure smooth integration with Magneto's existing systems.
-
-**Growth Phase:** Integration of advanced AI and automation capabilities based on user feedback.
-- Strategy: Optimize user experience, enhance influencer classification accuracy, and introduce features that improve efficiency and engagement.
-
-**Maturity Phase:** Refinement of classification algorithms and potential expansion to other influencer platforms.
-- Strategy: Strengthen market positioning, explore new partnerships, and ensure scalability to accommodate growing demand.
-
-**Evolution Phase:** Integration with result-tracking systems to measure recruitment impact.
-- Strategy: Leverage data insights to refine processes, improve ROI for recruiters, and continuously adapt to industry trends to maintain relevance and effectiveness.
-
-## 5. Financial Projections
-
-### 5.1. Revenue Model
-TikTrack will generate revenue through a tiered subscription model for Magneto:
-
-1. **Basic Package**: $3,500/month
-   - Access to platform for up to 10 users
-   - Monthly influencer outreach limit: 50
-   - Basic analytics and reporting
-
-2. **Professional Package**: $6,800/month
-   - Access for up to 25 users
-   - Monthly influencer outreach limit: 150
-   - Advanced analytics and custom reporting
-   - Priority technical support
-
-3. **Enterprise Package**: $12,000/month
-   - Unlimited users
-   - Unlimited influencer outreach
-   - Full API access
-   - Dedicated account manager
-   - Custom integration solutions
-
-### 5.2. Development and Operational Costs
-
-**One-time Development Costs**:
-- MVP Development: $42,000
-- Platform Testing and Quality Assurance: $8,500
-- Initial Data Collection and Algorithm Training: $11,000
-- Total Initial Investment: $61,500
-
-**Monthly Operating Expenses**:
-- Server and Infrastructure: $1,200/month
-- Ongoing Development and Maintenance: $5,400/month
-- Data Collection and Processing: $2,300/month
-- Customer Support: $1,800/month
-- Administrative Overhead: $1,100/month
-- Total Monthly Operating Costs: $11,800/month
-
-### 5.3. Five-Year Projection
-
-| Year | Subscribers | Annual Revenue | Operating Expenses | Net Profit/Loss |
-|------|------------|----------------|-------------------|-----------------|
-| 1    | 1          | $81,600        | $141,600          | -$60,000        |
-| 2    | 3          | $244,800       | $153,400          | $91,400         |
-| 3    | 7          | $571,200       | $183,600          | $387,600        |
-| 4    | 12         | $979,200       | $234,000          | $745,200        |
-| 5    | 18         | $1,468,800     | $320,400          | $1,148,400      |
-
-**Breakeven Point**: Expected in Month 16 (Q2 of Year 2)
-
-**Return on Initial Investment**: 149% by end of Year 2
-
-## 6. Key Performance Indicators (KPIs)
-
-### 6.1. Platform Performance
-1. **Monthly Active Users (MAU)**
-   - Target: 80% of registered users active monthly
-   - Measurement: User logins and engagement metrics
-
-2. **Influencer Database Growth**
-   - Target: 5,000 classified influencers by end of Year 1
-   - Regional coverage: Influencers in 90% of Colombian municipalities
-
-3. **Platform Uptime**
-   - Target: 99.7% availability
-   - Maximum allowed downtime: 2.2 hours/month
-
-### 6.2. Recruitment Effectiveness
-1. **Influencer Response Rate**
-   - Target: 65% of contacted influencers respond
-   - Premium target: 80% response rate for high-quality influencers
-
-2. **Job Posting Amplification**
-   - Target: Average 5x increase in job posting views
-   - Measurement: Comparative traffic analysis pre/post influencer promotion
-
-3. **Application Conversion Rate**
-   - Target: 3% conversion from viewers to applicants
-   - Quality benchmark: 40% of applications meet minimum qualifications
-
-4. **Geographic Diversity**
-   - Target: 50% increase in applications from previously underrepresented regions
-   - Measurement: Regional application distribution compared to historical data
-
-### 6.3. Business Impact
-1. **Cost per Qualified Applicant**
-   - Target: 30% reduction compared to traditional methods
-   - Measurement: Total recruitment costs divided by qualified applicants
-
-2. **Time-to-Fill Reduction**
-   - Target: 25% decrease in average days to fill positions
-   - Specialized focus: 40% reduction for hard-to-fill positions
-
-3. **Client Satisfaction**
-   - Target: 85% of Magneto users rate the platform 4+ out of 5
-   - Net Promoter Score (NPS): Target +40
-
-4. **ROI Measurement**
-   - Target: 3x return on platform investment for recruitment campaigns
-   - Calculation: (Value of positions filled - Cost of platform) ÷ Cost of platform
-
-## 7. Implementation
-
-### 7.1. Timeline
-MVP development will be organized into sprints, starting with essential functionalities:
-
-- **Sprint 1 (Current)**: Architecture design, business plan, functional prototype, implementation of login/signup, basic scrapper integration.
-- **Sprint 2**: Basic influencer search, and data visualization.
-- **Sprint 3**: Reporting system, basic classification system, and messaging feature.
-- **Sprint 4**: Messaging improvement, improvements based on user feedback, and launch preparation.
-
-### 7.2. Key Milestones
-- Completion of functional prototype (Sprint 1)
-- Fully operational influencer search and classification system (Sprint 2)
-- Scraper integration with classification system (Sprint 3)
-- MVP launch with all essential functionalities (Sprint 4)
-- First evaluation of recruitment effectiveness (post-launch)
-
-### 7.3. Required Resources
-- **Development team**: 4 current team members (Scrum Master, Product Designer, Architect, Tester)
-- **Technological infrastructure**: Servers for web application, databases, and external services
-- **Integrations**: APIs for TikTok data scraping and AI-enhanced messaging
-- **Development tools**: Project management system, code repositories, static analysis tools
-- **Previous information**: Intellectual goods from Magneto's team.
-
-## 8. Risks and Contingencies
-
-### 8.1. Risk Analysis
-
-| Risk | Probability | Impact |
-|------|------------|--------|
-| TikTok API Restrictions: Changes in TikTok's policies could limit data access. | Medium | High |
-| Classification System Accuracy: Errors in identifying relevant influencers. | Medium | Medium |
-| System Scalability: Performance issues as users and queries increase. | Low | Medium |
-| Influencer Resistance: Influencers may not be interested in collaboration. | Medium | High |
-| Regulatory Changes: Privacy or data protection laws could affect scraping. | Low | High |
-
-### 8.2. Contingency Strategies
-- **For API restrictions**: Develop multiple data collection methods and maintain an influencer buffer for continuity.
-- **For classification accuracy**: Implement a reporting system for continuous correction and periodic algorithm reviews.
-- **For scalability**: Design a modular architecture and optimize database indexing and caching.
-- **For influencer resistance**: Improve message templates to clearly communicate benefits and identify receptive influencers.
-- **For regulatory changes**: Continuously monitor laws and design the system with flexibility to adapt to new privacy requirements.
-
-## 9. Long-term Vision
-
-### 9.1. 5-Year Roadmap
-1. **Year 1-2: Establishment Phase**
-   - Refine core functionality for Magneto
-   - Develop robust influencer relationship management
-   - Implement initial AI-powered features for message optimization
-
-2. **Year 2-3: Expansion Phase**
-   - Extend platform capabilities to other key social media platforms (Instagram, LinkedIn)
-   - Develop specialized modules for industry-specific recruitment
-   - Incorporate advanced analytics with predictive capabilities
-
-3. **Year 3-5: Transformation Phase**
-   - Implement complete AI-driven automation for influencer matching
-   - Develop comprehensive talent intelligence capabilities
-   - Position as an essential recruitment technology across Latin America
-
-### 9.2. Strategic Expansion Opportunities
-1. **Geographic Expansion**
-   - Initial expansion to neighboring countries (Ecuador, Peru, Panama)
-   - Secondary expansion to major Latin American markets (Mexico, Brazil, Argentina)
-   - Long-term potential for adaptation to other emerging markets worldwide
-
-2. **Platform Diversification**
-   - Develop direct candidate engagement tools beyond influencer marketing
-   - Create complementary modules for employer branding and recruitment marketing
-   - Establish a comprehensive talent marketplace ecosystem
-
-3. **Data Intelligence Services**
-   - Develop specialized labor market insights based on platform data
-   - Create talent mapping services for strategic workforce planning
-   - Offer predictive analytics for recruitment trend forecasting
-
-### 9.3. Technological Evolution
-1. **Advanced AI Integration**
-   - Implement predictive algorithms for optimal influencer selection
-   - Develop sentiment analysis for influencer content evaluation
-   - Create personalized messaging based on influencer communication patterns
-
-2. **Autonomous Recruitment Campaigns**
-   - Develop fully automated campaign creation and execution
-   - Implement real-time optimization based on performance metrics
-   - Create self-learning systems that improve over time
-
-3. **Expanded Integration Ecosystem**
-   - Develop partnerships with major HR technology providers
-   - Create open API architecture for custom integrations
-   - Establish TikTrack as a central hub in the recruitment technology stack
-
-### 9.4. Social Impact Vision
-TikTrack aims to fundamentally democratize access to employment opportunities across Colombia and eventually Latin America by:
-
-1. Increasing visibility of opportunities in underserved communities
-2. Reducing geographical barriers to quality employment
-3. Enabling companies to discover diverse talent pools
-4. Providing economic opportunities for content creators as recruitment partners
-5. Reducing bias in recruiting by focusing on skills and potential rather than traditional credentials
-
-The platform will serve as not just a recruitment tool but a catalyst for economic inclusion and mobility across regions, ultimately helping to reduce unemployment and economic inequality in Colombia.
 
 # 2. Usability testing protocol
 ## 2.1. Objective
