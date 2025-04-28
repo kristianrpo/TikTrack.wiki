@@ -538,3 +538,12 @@ I completed the user management panel, including edit, update, and deactivate fu
 I will polish minor UX elements and prepare for potential optimizations based on upcoming feedback.  
 - **What are the obstacles in my way?**  
 No obstacles; the flow is solid and ready.
+
+# April 21st
+## General description
+
+This week, the Scrum Master and Product Owner met to align on identifying the most critical cities for the initial stages of the project rollout. When consulted, the Product Owner, supported by insights from the analytical team, clarified that the criticality is highly dependent on the job position rather than a specific geographical region. Therefore, for testing purposes, influencers' profiles could be selected from any location where TikTrack will be used.
+
+Given this context, both parties agreed on a more real-life interaction approach: organizing an on-site testing session directly with the marketing and recruiting team. The goal is to validate the platform’s functionality and usability with real users in their actual work environment, ensuring that feedback is practical, relevant, and actionable.
+
+This decision aligns with the commitment towards iterative development and continuous improvement based on real-world user input, helping the team prioritize enhancements that bring the most value.
