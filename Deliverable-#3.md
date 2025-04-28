@@ -407,28 +407,28 @@ All test cases were documented and tracked using **GitHub Projects** in **[TikTr
 
 
 
-## 6.1. **Approach to Functional Testing**
+## 4.1. **Approach to Functional Testing**
 The **functional testing process** for Sprint 2 followed these steps:
 
-1. **Requirement Analysis:**  
+4.1.1. **Requirement Analysis:**  
    - Reviewed all new user stories and updated acceptance criteria.  
    - Focused heavily on **admin functionalities**, **user management**, and **messaging improvements**.
 
-2. **Test Case Design:**  
+4.1.2. **Test Case Design:**  
    - Each test case included:  
      - **Preconditions** (required initial state)  
      - **Step-by-step instructions**  
      - **Expected results**  
      - **Evidence** (screenshots, logs)
 
-3. **Test Execution:**  
+4.1.3. **Test Execution:**  
    - Each functionality was tested across **multiple scenarios**, including **edge cases**.  
    - Each case received a status:  
      - **Passed** – Functionality worked correctly.  
      - **Failed** – A defect was detected.  
      - **In Progress** – Still under validation.
 
-4. **Regression Testing:**  
+4.1.4. **Regression Testing:**  
    - After identifying major bugs, **regression tests** were performed to verify the stability of fixes across critical paths.
 
 <div align="center">
@@ -458,11 +458,11 @@ Compared to Sprint 1, **testing efforts were expanded**, uncovering more complex
 
 Each bug was properly reported and tracked in the **[Test Project Board](https://github.com/users/kristianrpo/projects/4/views/5)**.
 
-Here are the major bugs reported:
+7.1 Here are the major bugs reported:
 
 ---
 
-### 🐞 Bug: Users Cannot Log In After Password Change
+7.1.1 ### 🐞 Bug: Users Cannot Log In After Password Change
 - **Reported By:** Kristian Restrepo Osorio  
 - **Date:** 26/04/2025  
 - **Severity:** High  
@@ -476,7 +476,7 @@ Scheduled for hotfix in Sprint 3.
 
 ---
 
-### 🐞 Bug: Insecure Login and Register Functionalities
+7.1.2 ### 🐞 Bug: Insecure Login and Register Functionalities
 - **Reported By:** Kristian Restrepo Osorio  
 - **Date:** 26/04/2025  
 - **Severity:** High  
@@ -490,7 +490,7 @@ Security policies were defined and will be enforced during Sprint 3.
 
 ---
 
-### 🐞 Bug: Functionalities Without Notifications
+7.1.3 ### 🐞 Bug: Functionalities Without Notifications
 - **Reported By:** Kristian Restrepo Osorio  
 - **Date:** 26/04/2025  
 - **Severity:** Medium  
@@ -504,7 +504,7 @@ Toast notification system integration scheduled for final polish.
 
 ---
 
-### 🐞 Bug: Unauthorized Users Can Manage Message Templates
+7.1.4 ### 🐞 Bug: Unauthorized Users Can Manage Message Templates
 - **Reported By:** Kristian Restrepo Osorio  
 - **Date:** 16/03/2025  
 - **Severity:** High  
@@ -518,7 +518,7 @@ Authentication validation for templates was prioritized and secured.
 
 ---
 
-### 🐞 Bug: Influencer Card When Comparison Is Activated
+7.1.5 ### 🐞 Bug: Influencer Card When Comparison Is Activated
 - **Reported By:** Kristian Restrepo Osorio  
 - **Date:** 26/04/2025  
 - **Severity:** Medium  
@@ -532,7 +532,7 @@ Improved interaction logic between selection mode and detail navigation.
 
 ---
 
-### 🐞 Bug: Scrapper and Sending Message Error When They Run Simultaneously
+7.1.6 ### 🐞 Bug: Scrapper and Sending Message Error When They Run Simultaneously
 - **Reported By:** Kristian Restrepo Osorio  
 - **Date:** 26/04/2025  
 - **Severity:** High  
@@ -546,7 +546,7 @@ Resource isolation strategies will be applied in Sprint 3.
 
 ---
 
-### 🐞 Bug: General Responsive Errors
+7.1.1 ### 🐞 Bug: General Responsive Errors
 - **Reported By:** Kristian Restrepo Osorio  
 - **Date:** 26/04/2025  
 - **Severity:** Medium  
