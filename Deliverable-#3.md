@@ -546,7 +546,7 @@ Resource isolation strategies will be applied in Sprint 3.
 
 ---
 
-### 5.1.1 🐞 Bug: General Responsive Errors
+### 5.1.7 🐞 Bug: General Responsive Errors
 - **Reported By:** Kristian Restrepo Osorio  
 - **Date:** 26/04/2025  
 - **Severity:** Medium  
